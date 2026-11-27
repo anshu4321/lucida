@@ -37,6 +37,42 @@ fact-check, voice, animate and review the film, and you get:
 The name means clear, as in *lucid*. It also nods to the *camera lucida*, the drawing aid that lets an artist see the
 subject and the page at once and trace exactly what is there.
 
+## Gallery
+Small loops from the three example films. Every frame is rendered from the code in [`examples/`](examples).
+
+<table>
+<tr>
+<td width="33%"><img src="docs/images/gallery/pentagons.gif" alt="Arrows laid tip to tail curl into a spiral that closes on one point: a finite sum." width="100%"></td>
+<td width="33%"><img src="docs/images/gallery/interference.gif" alt="Many sources: a sum of kernel × envelope terms, each gated in space." width="100%"></td>
+<td width="33%"><img src="docs/images/gallery/delay.gif" alt="A reference wave adds a cross term, so the pixel sees the field's sign." width="100%"></td>
+</tr>
+<tr>
+<td><sub>Arrows laid tip to tail curl into a spiral that closes on one point: a finite sum. <i>A Clock Made of Light</i></sub></td>
+<td><sub>Many sources: a sum of kernel × envelope terms, each gated in space. <i>Learning Waves by Reuse</i></sub></td>
+<td><sub>A reference wave adds a cross term, so the pixel sees the field's sign. <i>A Ripple Tank for Light</i></sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/images/gallery/tank.gif" alt="The opening image: a school ripple tank, water slow enough to watch." width="100%"></td>
+<td width="33%"><img src="docs/images/gallery/lattice.gif" alt="Neighbouring diamonds of spacetime that agree, tiled into one geometry." width="100%"></td>
+<td width="33%"><img src="docs/images/gallery/carrier.gif" alt="A known oscillation times a learned envelope gives the field." width="100%"></td>
+</tr>
+<tr>
+<td><sub>The opening image: a school ripple tank, water slow enough to watch. <i>A Ripple Tank for Light</i></sub></td>
+<td><sub>Neighbouring diamonds of spacetime that agree, tiled into one geometry. <i>A Clock Made of Light</i></sub></td>
+<td><sub>A known oscillation times a learned envelope gives the field. <i>Learning Waves by Reuse</i></sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="docs/images/gallery/training.gif" alt="Trained for the film: a plain network fails on a fast wave; one with the wave built in fits it." width="100%"></td>
+<td width="33%"><img src="docs/images/gallery/setup.gif" alt="The real instrument: two copies of one laser pulse meet in a thin crystal." width="100%"></td>
+<td width="33%"><img src="docs/images/gallery/focusing.gif" alt="A gravitational wave pulls each ring of a light cone into an oval and back." width="100%"></td>
+</tr>
+<tr>
+<td><sub>Trained for the film: a plain network fails on a fast wave; one with the wave built in fits it. <i>Learning Waves by Reuse</i></sub></td>
+<td><sub>The real instrument: two copies of one laser pulse meet in a thin crystal. <i>A Ripple Tank for Light</i></sub></td>
+<td><sub>A gravitational wave pulls each ring of a light cone into an oval and back. <i>A Clock Made of Light</i></sub></td>
+</tr>
+</table>
+
 ## Quick start
 **You need** macOS on Apple Silicon (tested; Linux should work but is untested), an
 [ElevenLabs](https://elevenlabs.io) API key on a plan with the Music API, and either

@@ -63,5 +63,5 @@ else
 fi
 unset KEY
 
-if [ $MISSING = 0 ]; then echo "${G}Ready.${N}  Open Claude Code in this folder and run:  /lucida <paper link>"
-else echo "${Y}Fix the ✗ items above, then run scripts/setup.sh again.${N}"; fi
+if [ $MISSING = 0 ]; then echo "${G}Ready.${N}  In Claude Code:  /lucida <paper link>    or step by step:  ./lucida new <paper link>"
+else echo "${Y}Fix the ✗ items above, then run ./lucida setup again.${N}"; fi

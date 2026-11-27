@@ -20,4 +20,4 @@ if [ -n "$src" ]; then
   if [ -f "$src" ]; then src=$(cd "$(dirname "$src")" && pwd)/$(basename "$src"); fi
   (cd "$dir" && .venv/bin/python -I tools/fetch_paper.py "$src")
 fi
-echo "next: open Claude Code in this repo and run  /lucida ${src:-<paper link>}   (it will use $dir)"
+[ -n "${LUCIDA_CLI:-}" ] || echo "next: in Claude Code, /lucida $dir   ·   progress: ./lucida status $slug"

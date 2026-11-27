@@ -42,7 +42,7 @@ def ask(prompt, default=None, choices=None):
 
 def run(cmd, cwd=ROOT, check=True):
     say(dim("$ " + " ".join(str(c) for c in cmd)))
-    r = subprocess.run([str(c) for c in cmd], cwd=cwd)
+    r = subprocess.run([str(c) for c in cmd], cwd=cwd, env={**os.environ, "LUCIDA_CLI": "1"})
     if check and r.returncode: die(f"failed ({r.returncode}): {' '.join(str(c) for c in cmd)}")
     return r.returncode
 
@@ -163,7 +163,7 @@ def stages(d):
         ("facts", "FACTS.md written", (d / "FACTS.md").exists() and not same_as_template(d / "FACTS.md", "FACTS.md"), "",
          "write FACTS.md: every claim with its source line (film-script skill, §1)"),
         ("script", "script written", bool(S.get("segments")) and S.get("segments") != load(TEMPLATE / "script.json", {}).get("segments"),
-         f"{len(S.get('segments', []))} lines" if S.get("segments") else "",
+         "",
          f"write script.json, then: python3 tools/tiers.py script.json  ·  {lint}"),
         ("gates", "comprehension gate + referee", gates >= need_g and refs >= need_r,
          f"{gates}/{need_g} gate rounds, {refs}/{need_r} referee passes",
@@ -200,13 +200,14 @@ def status(args):
         print(json.dumps({"film": str(d), "stages": [{"key": k, "name": n, "done": ok, "detail": det} for k, n, ok, det, _ in st],
                           "next": None if not nxt else {"stage": nxt[0], "do": nxt[4], "run_in": str(d)}}, indent=1))
         return
-    S = load(d / "script.json", {})
-    say(bold(f"{S.get('title', d.name)}") + dim(f"   {d}"))
+    S = load(d / "script.json", {}); title = S.get("title", "")
+    where = d.relative_to(ROOT) if d.is_relative_to(ROOT) else d
+    say(bold(title if title and title != "Working Title" else d.name) + dim(f"   {where}"))
     for k, n, ok, det, _ in st:
         mark = OK if ok else (BAD if nxt and k == nxt[0] else TODO)
         say(f"  {mark} {n}" + (dim(f"   {det}") if det else ""))
     say()
-    if nxt: say(f"{bold('next')}: {nxt[4]}\n{dim('run it in ' + str(d))}")
+    if nxt: say(f"{bold('next')}: {nxt[4]}\n{dim('run it in ' + str(where))}")
     else: say(f"{OK} finished: the films and the critic report are in {d}")
 
 
@@ -260,7 +261,8 @@ def render(args):
     d = film_dir(args.film)
     acts = [a.upper() for a in args.acts] or sorted(p.stem[3:] for p in (d / "acts").glob("act[A-Z].py"))
     failed = [a for a in acts if run(["./render.sh", a] + (["-q"] if args.quick else []), cwd=d, check=False)]
-    if len(failed) < len(acts): say(f"{OK} rendered act {', '.join(a for a in acts if a not in failed)} → {d / 'build'}")
+    where = (d / "build").relative_to(ROOT) if d.is_relative_to(ROOT) else d / "build"
+    if len(failed) < len(acts): say(f"{OK} rendered act {', '.join(a for a in acts if a not in failed)} → {where}")
     if failed: die(f"failed: act {', '.join(failed)} (see build/act<X>_render.log)")
 
 
