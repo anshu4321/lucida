@@ -30,3 +30,6 @@ examples/*/critic/frames/
 examples/*/critic/sync*/
 examples/*/critic/*.jpg
 examples/*/critic/*.wav
+
+# generated field arrays (examples/learning-waves-by-reuse/data/fields.py)
+examples/*/data/*.npy

@@ -57,7 +57,7 @@ The budgets come from films we finished with this pipeline (narrator James, Elev
 Across all of them, the narration averages about 130 words per minute of finished film, pauses and end card included.
 
 ## Calibration: does the reader choose the right length?
-Before release we checked the reader on the two papers in `examples/`. We had already made and reviewed films of both,
+Before release we checked the reader on two of the papers in `examples/`. We had already made and reviewed films of both,
 so we knew roughly how long each needed.
 
 **How it was run:**
@@ -123,6 +123,7 @@ Then reviewers look at what only eyes can judge:
 a written reason. Only the latest report counts.
 
 ## Resuming
-Every stage is a file, so a film can be resumed from any point. Open Claude Code in the repo and say "continue the film
-in films/<slug>". The session reads `READING.md`, `FACTS.md`, `STORYBOARD.md`, the critic reports and the state of
+Every stage is a file, so a film can be resumed from any point. `./lucida status <slug>` reads the folder and prints
+which stages are done and the exact next step (`--json` for scripts and agents). In Claude Code, `/lucida films/<slug>`
+picks the film up from there. The session reads `READING.md`, `FACTS.md`, `STORYBOARD.md`, the critic reports and the state of
 `build/`, and carries on.

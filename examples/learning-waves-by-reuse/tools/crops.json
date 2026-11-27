@@ -1,0 +1,330 @@
+{
+ "_doc": "Boxes (x0, y0, x1, y1) in pixels of each figure rendered at 400 dpi with pdftoppm. Used by tools/make_crops.py.",
+ "dpi": 400,
+ "crops": {
+  "cross_error": {
+   "figure": "linesource",
+   "box": [
+    4048,
+    1371,
+    4611,
+    1931
+   ]
+  },
+  "cross_exact": {
+   "figure": "linesource",
+   "box": [
+    849,
+    1371,
+    1407,
+    1931
+   ]
+  },
+  "cross_peek": {
+   "figure": "linesource",
+   "box": [
+    1649,
+    1371,
+    2207,
+    1931
+   ]
+  },
+  "d16_error": {
+   "figure": "dipolearray",
+   "box": [
+    4048,
+    3652,
+    4611,
+    4213
+   ]
+  },
+  "d16_exact": {
+   "figure": "dipolearray",
+   "box": [
+    849,
+    3652,
+    1407,
+    4213
+   ]
+  },
+  "d16_peek": {
+   "figure": "dipolearray",
+   "box": [
+    1649,
+    3652,
+    2207,
+    4213
+   ]
+  },
+  "d1_error": {
+   "figure": "dipolearray",
+   "box": [
+    4048,
+    612,
+    4611,
+    1173
+   ]
+  },
+  "d1_exact": {
+   "figure": "dipolearray",
+   "box": [
+    849,
+    612,
+    1407,
+    1173
+   ]
+  },
+  "d1_peek": {
+   "figure": "dipolearray",
+   "box": [
+    1649,
+    612,
+    2207,
+    1173
+   ]
+  },
+  "d2_error": {
+   "figure": "dipolearray",
+   "box": [
+    4048,
+    1376,
+    4611,
+    1933
+   ]
+  },
+  "d2_exact": {
+   "figure": "dipolearray",
+   "box": [
+    849,
+    1376,
+    1407,
+    1933
+   ]
+  },
+  "d2_peek": {
+   "figure": "dipolearray",
+   "box": [
+    1649,
+    1376,
+    2207,
+    1933
+   ]
+  },
+  "d4_error": {
+   "figure": "dipolearray",
+   "box": [
+    4048,
+    2132,
+    4611,
+    2693
+   ]
+  },
+  "d4_exact": {
+   "figure": "dipolearray",
+   "box": [
+    849,
+    2132,
+    1407,
+    2693
+   ]
+  },
+  "d4_peek": {
+   "figure": "dipolearray",
+   "box": [
+    1649,
+    2132,
+    2207,
+    2693
+   ]
+  },
+  "d8_error": {
+   "figure": "dipolearray",
+   "box": [
+    4048,
+    2892,
+    4611,
+    3453
+   ]
+  },
+  "d8_exact": {
+   "figure": "dipolearray",
+   "box": [
+    849,
+    2892,
+    1407,
+    3453
+   ]
+  },
+  "d8_peek": {
+   "figure": "dipolearray",
+   "box": [
+    1649,
+    2892,
+    2207,
+    3453
+   ]
+  },
+  "line_error": {
+   "figure": "linesource",
+   "box": [
+    4048,
+    611,
+    4611,
+    1171
+   ]
+  },
+  "line_exact": {
+   "figure": "linesource",
+   "box": [
+    849,
+    611,
+    1407,
+    1171
+   ]
+  },
+  "line_peek": {
+   "figure": "linesource",
+   "box": [
+    1649,
+    611,
+    2207,
+    1171
+   ]
+  },
+  "star_error": {
+   "figure": "linesource",
+   "box": [
+    4048,
+    2131,
+    4611,
+    2691
+   ]
+  },
+  "star_exact": {
+   "figure": "linesource",
+   "box": [
+    849,
+    2131,
+    1407,
+    2691
+   ]
+  },
+  "star_peek": {
+   "figure": "linesource",
+   "box": [
+    1649,
+    2131,
+    2207,
+    2691
+   ]
+  },
+  "x2_error": {
+   "figure": "crossarray",
+   "box": [
+    4048,
+    2132,
+    4611,
+    2693
+   ]
+  },
+  "x2_exact": {
+   "figure": "crossarray",
+   "box": [
+    849,
+    2132,
+    1407,
+    2693
+   ]
+  },
+  "x2_peek": {
+   "figure": "crossarray",
+   "box": [
+    1649,
+    2132,
+    2207,
+    2693
+   ]
+  },
+  "x4_error": {
+   "figure": "crossarray",
+   "box": [
+    4048,
+    2892,
+    4611,
+    3453
+   ]
+  },
+  "x4_exact": {
+   "figure": "crossarray",
+   "box": [
+    849,
+    2892,
+    1407,
+    3453
+   ]
+  },
+  "x4_peek": {
+   "figure": "crossarray",
+   "box": [
+    1649,
+    2892,
+    2207,
+    3453
+   ]
+  },
+  "xcross_error": {
+   "figure": "crossarray",
+   "box": [
+    4048,
+    1372,
+    4611,
+    1933
+   ]
+  },
+  "xcross_exact": {
+   "figure": "crossarray",
+   "box": [
+    849,
+    1372,
+    1407,
+    1933
+   ]
+  },
+  "xcross_peek": {
+   "figure": "crossarray",
+   "box": [
+    1649,
+    1372,
+    2207,
+    1933
+   ]
+  },
+  "xline_error": {
+   "figure": "crossarray",
+   "box": [
+    4048,
+    612,
+    4611,
+    1173
+   ]
+  },
+  "xline_exact": {
+   "figure": "crossarray",
+   "box": [
+    849,
+    612,
+    1407,
+    1173
+   ]
+  },
+  "xline_peek": {
+   "figure": "crossarray",
+   "box": [
+    1649,
+    612,
+    2207,
+    1173
+   ]
+  }
+ }
+}

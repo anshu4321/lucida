@@ -21,6 +21,8 @@ You are given a film folder (`films/<slug>/`). The paper has been fetched into `
   Read files only.
 
 ## 1. Read everything
+1. **`BRIEF.md`, if it exists:** what the user asked for (a length, an audience, notes). A length given there is
+   binding (see section 4).
 1. **`sources/meta.json`:** title, authors, date, licence and the licence verdict.
 2. **`sources/paper.tex`, when it exists.** It is the LaTeX source, flattened, and is your primary text: cite it as
    `tex L123` (line numbers). Otherwise use `sources/paper.txt` and cite it as `p4 ¶2` (page and paragraph).

@@ -10,7 +10,8 @@ This repo turns a scientific paper into a finished **explainer film of 5, 10 or 
 
 Every film must be good enough to show the paper's authors.
 
-**Entry point:** `/lucida <paper>`, which runs the `paper-film` skill. Read that skill before starting and follow it
+**Entry point:** `/lucida <paper>` (or `/lucida films/<slug>` to continue a film), which runs the `paper-film`
+skill. `./lucida status <slug>` shows which stages are done and the next step. Read that skill before starting and follow it
 stage by stage. Each film lives in `films/<slug>/`, created from `template/` by `scripts/new_film.sh`.
 
 **Roles** are agents in `.claude/agents/`:

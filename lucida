@@ -1,0 +1,304 @@
+#!/usr/bin/env python3
+"""lucida: the guided front door to the pipeline, for people and for agents.
+
+    ./lucida doctor                      check this machine (tools, LaTeX, GPU, keys)
+    ./lucida setup                       build .venv, test the GPU, store your ElevenLabs key
+    ./lucida new [paper] [options]       start a film (asks for anything you leave out)
+    ./lucida status [film] [--json]      what is done, and the exact next step
+    ./lucida read <film> [--length N]    run the paper-reader through the Claude API (no Claude Code needed)
+    ./lucida render <film> [acts] [-q]   render acts (all by default; -q for quick 480p previews)
+    ./lucida examples                    the example films and how to render them
+
+Every command works without prompts when given its arguments (or with --yes), so agents can drive it.
+Standard library only: it runs before setup, on the system python3 (3.9+).
+"""
+import argparse, getpass, json, os, re, shutil, stat, subprocess, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+FILMS, TEMPLATE, EXAMPLES = ROOT / "films", ROOT / "template", ROOT / "examples"
+VENV_PY = ROOT / ".venv" / "bin" / "python"
+TEX_DIRS = [*Path.home().glob("Library/TinyTeX/bin/*"), *Path.home().glob(".TinyTeX/bin/*"),
+            Path("/Library/TeX/texbin"), *Path("/usr/local/texlive").glob("*/bin/*")]
+
+# ---------------------------------------------------------------- output
+TTY = sys.stdout.isatty() and not os.environ.get("NO_COLOR")
+def _c(code, s): return f"\033[{code}m{s}\033[0m" if TTY else s
+def bold(s): return _c("1", s)
+def dim(s): return _c("2", s)
+OK, BAD, OPT, TODO = _c("32", "✓"), _c("31", "✗"), _c("33", "–"), _c("2", "○")
+def say(s=""): print(s, flush=True)
+def die(s): print(_c("31", s), file=sys.stderr); sys.exit(1)
+def interactive(args): return sys.stdin.isatty() and not getattr(args, "yes", False)
+
+
+def ask(prompt, default=None, choices=None):
+    hint = f" [{default}]" if default else ""
+    while True:
+        v = input(f"{prompt}{hint}: ").strip() or (default or "")
+        if not choices or v in choices: return v
+        say(f"  choose one of: {', '.join(choices)}")
+
+
+def run(cmd, cwd=ROOT, check=True):
+    say(dim("$ " + " ".join(str(c) for c in cmd)))
+    r = subprocess.run([str(c) for c in cmd], cwd=cwd)
+    if check and r.returncode: die(f"failed ({r.returncode}): {' '.join(str(c) for c in cmd)}")
+    return r.returncode
+
+
+def tex_path():
+    return os.pathsep.join([os.environ.get("PATH", "")] + [str(d) for d in TEX_DIRS if d.is_dir()])
+
+
+def which(name): return shutil.which(name, path=tex_path())
+
+
+def eleven_key_source():
+    if os.environ.get("ELEVENLABS_API_KEY"): return "ELEVENLABS_API_KEY"
+    f = ROOT / ".elevenlabs_key"
+    return ".elevenlabs_key" if f.exists() and f.read_text().strip() else None
+
+
+# ---------------------------------------------------------------- doctor
+def doctor(args=None, quiet=False):
+    rows, missing = [], []
+    def check(name, ok, fix="", required=True):
+        rows.append((OK if ok else (BAD if required else OPT), name, "" if ok else fix))
+        if required and not ok: missing.append(name)
+
+    check(f"python3 {sys.version.split()[0]}", sys.version_info >= (3, 9), "install Python 3.9 or newer")
+    for tool, fix in [("ffmpeg", "brew install ffmpeg  ·  apt install ffmpeg"),
+                      ("ffprobe", "comes with ffmpeg"),
+                      ("pdftoppm", "brew install poppler  ·  apt install poppler-utils"),
+                      ("uv", "https://docs.astral.sh/uv/  (brew install uv)")]:
+        check(tool, which(tool), fix)
+    check("LaTeX (latex + dvisvgm)", which("latex") and which("dvisvgm"),
+          "TinyTeX: see the Quick start in README.md (tlmgr install ...)")
+    venv_ok = VENV_PY.exists() and subprocess.run([str(VENV_PY), "-c", "import manim, moderngl, numpy, scipy"],
+                                                  capture_output=True).returncode == 0
+    check(".venv with Manim + ModernGL", venv_ok, "./lucida setup")
+    if venv_ok:
+        gpu = subprocess.run([str(VENV_PY), "-c", "import sys; sys.path.insert(0, 'template'); import lumen; lumen.ctx()"],
+                             cwd=ROOT, capture_output=True).returncode == 0
+        check("GPU context for lumen (OpenGL 4.1)", gpu, "only 3D lumen scenes need it; see docs/lumen.md", required=False)
+    src = eleven_key_source()
+    check("ElevenLabs key" + (f" ({src})" if src else ""), src, "./lucida setup  (or export ELEVENLABS_API_KEY)")
+    kf = ROOT / ".elevenlabs_key"
+    if kf.exists() and kf.stat().st_mode & (stat.S_IRWXG | stat.S_IRWXO):
+        rows.append((OPT, ".elevenlabs_key is readable by others", "chmod 600 .elevenlabs_key"))
+    check("Claude Code (claude)", which("claude"), "https://claude.com/claude-code  (or use another agent: AGENTS.md)",
+          required=False)
+    check("ANTHROPIC_API_KEY", os.environ.get("ANTHROPIC_API_KEY"), "only for ./lucida read (the reader without Claude Code)",
+          required=False)
+    if not quiet:
+        say(bold("Lucida doctor"))
+        for mark, name, fix in rows:
+            say(f"  {mark} {name}" + (dim(f"   → {fix}") if fix else ""))
+        say()
+        say(f"{OK} ready to make films" if not missing else f"{BAD} missing: {', '.join(missing)}")
+    return not missing
+
+
+# ---------------------------------------------------------------- setup
+def setup(args):
+    if not eleven_key_source():
+        if interactive(args):
+            say("Paste your ElevenLabs API key (it is hidden, stored in .elevenlabs_key with mode 600, never printed).")
+            k = getpass.getpass("ElevenLabs key: ").strip()
+            if k:
+                f = ROOT / ".elevenlabs_key"
+                f.write_text(k); f.chmod(0o600); say(f"{OK} saved .elevenlabs_key")
+        else:
+            say(f"{OPT} no ElevenLabs key: export ELEVENLABS_API_KEY or write .elevenlabs_key, then run setup again")
+    run(["bash", "scripts/setup.sh"])
+    say(); doctor()
+
+
+# ---------------------------------------------------------------- films and stages
+def film_dir(slug):
+    if not slug:
+        films = sorted(p for p in FILMS.iterdir() if p.is_dir()) if FILMS.exists() else []
+        if len(films) == 1: return films[0]
+        die("which film? " + (", ".join(p.name for p in films) if films else "none yet: ./lucida new <paper>"))
+    p = Path(slug)
+    for cand in (p, FILMS / slug, EXAMPLES / slug):
+        if (cand / "script.json").exists(): return cand.resolve()
+    die(f"no film '{slug}' in films/ or examples/")
+
+
+def load(p, default=None):
+    try: return json.loads(Path(p).read_text())
+    except Exception: return default
+
+
+def same_as_template(f, name):
+    t = TEMPLATE / name
+    return t.exists() and f.exists() and f.read_text() == t.read_text()
+
+
+def stages(d):
+    """Each stage: (key, name, done, detail, how). `how` is the next action when the stage is the first one not done."""
+    S = load(d / "script.json", {}); T = load(ROOT / "tiers.json", {}); R = load(d / "reading.json")
+    tier = str(S.get("tier", 5)); budget = T.get("tiers", {}).get(tier, {})
+    meta = load(d / "sources" / "meta.json")
+    tl = load(d / "timeline.json", {})
+    acts = sorted({s["id"][0] for s in S.get("segments", []) if s.get("id")})
+    built = [a for a in acts if (d / "build" / f"act{a}.mp4").exists()]
+    gates = len(list((d / "critic").glob("gate_*.md"))); refs = len(list((d / "critic").glob("referee_*.md")))
+    need_g, need_r = budget.get("comprehension_gate_rounds_min", 1), budget.get("referee_passes_min", 1)
+    title = S.get("title", "")
+    finals = [d / f"{title}.mp4", d / f"{title} (captioned).mp4"]
+    rep = (d / "critic" / "report.md").read_text() if (d / "critic" / "report.md").exists() else ""
+    verdict = "SHIP" if re.search(r"Verdict:\s*\**SHIP", rep) else ("FIX" if rep else "")
+    lint = "python3 ../../.claude/skills/film-script/scripts/lint_script.py script.json --wpm 138"
+    return [
+        ("fetch", "paper fetched", bool(meta),
+         (meta or {}).get("licence_verdict", ""),
+         "./lucida new <paper>   (or, in the film folder: .venv/bin/python -I tools/fetch_paper.py <link>)"),
+        ("read", "paper read, length chosen", bool(R),
+         f"tier {R.get('tier')} min, {len(R.get('ladder', []))} rungs" if R else "",
+         f"Claude Code: /lucida {d.relative_to(ROOT) if d.is_relative_to(ROOT) else d}   ·   API: ./lucida read {d.name}"
+         "   ·   other agents: run .claude/agents/paper-reader.md on your strongest model"),
+        ("facts", "FACTS.md written", (d / "FACTS.md").exists() and not same_as_template(d / "FACTS.md", "FACTS.md"), "",
+         "write FACTS.md: every claim with its source line (film-script skill, §1)"),
+        ("script", "script written", bool(S.get("segments")) and S.get("segments") != load(TEMPLATE / "script.json", {}).get("segments"),
+         f"{len(S.get('segments', []))} lines" if S.get("segments") else "",
+         f"write script.json, then: python3 tools/tiers.py script.json  ·  {lint}"),
+        ("gates", "comprehension gate + referee", gates >= need_g and refs >= need_r,
+         f"{gates}/{need_g} gate rounds, {refs}/{need_r} referee passes",
+         "run .claude/agents/first-viewer.md and referee.md as fresh agents; fix the script; repeat"),
+        ("voice", "narration recorded", (d / "voice" / "narration.wav").exists() and tl.get("estimated") is False,
+         f"{tl.get('duration', 0):.0f} s" if tl.get("estimated") is False else "",
+         ".venv/bin/python voice.py && .venv/bin/python asr_check.py"),
+        ("score", "score composed", (d / "audio" / "music.wav").exists(), "",
+         ".venv/bin/python make_music_plan.py && python3 ../../.claude/skills/film-music/scripts/compose.py music_plan.json"),
+        ("storyboard", "storyboard with word times", (d / "STORYBOARD.md").exists(), "",
+         ".venv/bin/python tools/make_storyboard.py"),
+        ("acts", "acts rendered", bool(acts) and len(built) == len(acts), f"{len(built)}/{len(acts)}: {''.join(built) or '-'}",
+         f"one act-builder per act (.claude/agents/act-builder.md), then ./lucida render {d.name}"),
+        ("assemble", "film assembled", all(f.exists() for f in finals), "", "./assemble.sh"),
+        ("qa", "critic verdict SHIP", verdict == "SHIP", verdict,
+         "film-critic skill: critic.py on the final file, sync reviewers, then fix and re-run until SHIP"),
+    ]
+
+
+def status(args):
+    if not args.film and not args.json:
+        films = sorted(p for p in FILMS.iterdir() if p.is_dir()) if FILMS.exists() else []
+        if len(films) != 1:
+            say(bold("Your films") if films else "No films yet. Start one:  ./lucida new <arXiv link | DOI | PDF>")
+            for p in films:
+                st = stages(p); done = sum(s[2] for s in st)
+                nxt = next((s[1] for s in st if not s[2]), "done")
+                say(f"  {p.name:28s} {done:2d}/{len(st)}  next: {nxt}")
+            if films: say(dim("\n  ./lucida status <film> for the details"))
+            return
+    d = film_dir(args.film); st = stages(d)
+    nxt = next((s for s in st if not s[2]), None)
+    if args.json:
+        print(json.dumps({"film": str(d), "stages": [{"key": k, "name": n, "done": ok, "detail": det} for k, n, ok, det, _ in st],
+                          "next": None if not nxt else {"stage": nxt[0], "do": nxt[4], "run_in": str(d)}}, indent=1))
+        return
+    S = load(d / "script.json", {})
+    say(bold(f"{S.get('title', d.name)}") + dim(f"   {d}"))
+    for k, n, ok, det, _ in st:
+        mark = OK if ok else (BAD if nxt and k == nxt[0] else TODO)
+        say(f"  {mark} {n}" + (dim(f"   {det}") if det else ""))
+    say()
+    if nxt: say(f"{bold('next')}: {nxt[4]}\n{dim('run it in ' + str(d))}")
+    else: say(f"{OK} finished: the films and the critic report are in {d}")
+
+
+# ---------------------------------------------------------------- new
+def slug_from(src):
+    m = re.search(r"(\d{4}\.\d{4,5})", src)
+    if m: return "paper-" + m.group(1).replace(".", "-")
+    stem = Path(src).stem if Path(src).suffix else src.rstrip("/").split("/")[-1]
+    return re.sub(r"[^a-z0-9]+", "-", stem.lower()).strip("-")[:40] or "my-film"
+
+
+def new(args):
+    if not VENV_PY.exists(): die("no .venv yet: run ./lucida setup first")
+    paper = args.paper or (ask("Paper (arXiv link or id, DOI link, journal page, or a local PDF)") if interactive(args) else None)
+    if not paper and not args.slug: die("usage: ./lucida new <paper> [--slug S] [--length auto|5|10|15] [--notes '...']")
+    if not paper:   # a bare folder from the template: the demo acts render, and a paper can be fetched later
+        run(["bash", "scripts/new_film.sh", args.slug])
+        say(f"\n{OK} films/{args.slug} is ready, without a paper. Try:  ./lucida render {args.slug} A -q"); return
+    slug = args.slug or (ask("Folder name (lower-case, hyphens)", slug_from(paper)) if interactive(args) else slug_from(paper))
+    length = args.length or (ask("Length: auto lets the reader decide from the paper", "auto", ["auto", "5", "10", "15"])
+                             if interactive(args) else "auto")
+    notes = args.notes if args.notes is not None else (ask("Anything the film should know (audience, emphasis, your own music)", "")
+                                                      if interactive(args) else "")
+    run(["bash", "scripts/new_film.sh", slug, paper])
+    d = FILMS / slug
+    brief = ["# Brief", "", f"- **Paper:** {paper}",
+             f"- **Length:** {'chosen by the paper-reader from the concept ladder' if length == 'auto' else length + ' minutes (asked for by the user: fit the ladder to it)'}"]
+    if notes: brief.append(f"- **Notes from the user:** {notes}")
+    (d / "BRIEF.md").write_text("\n".join(brief) + "\n")
+    say(f"\n{OK} {bold(str(d.relative_to(ROOT)))} is ready, with the paper in sources/ and your brief in BRIEF.md.\n")
+    say(bold("Make the film, with whichever you use:"))
+    say(f"  Claude Code   claude   then   /lucida {d.relative_to(ROOT)}")
+    say(f"  another agent point it at AGENTS.md and {d.relative_to(ROOT)}/")
+    say(f"  reader only   ./lucida read {slug}        (Claude API; then continue in either of the above)")
+    say(dim(f"\n  ./lucida status {slug} shows progress and the next step at any time"))
+
+
+# ---------------------------------------------------------------- read, render, examples
+def read(args):
+    d = film_dir(args.film)
+    if not os.environ.get("ANTHROPIC_API_KEY"): die("set ANTHROPIC_API_KEY first (or use /lucida in Claude Code)")
+    if subprocess.run([str(VENV_PY), "-c", "import anthropic"], capture_output=True).returncode:
+        run(["uv", "pip", "install", "--python", str(VENV_PY), "-r", "requirements-optional.txt"])
+    length = args.length or ("" if not (d / "BRIEF.md").exists() else
+                             (re.search(r"Length:\*\* (5|10|15) minutes", (d / "BRIEF.md").read_text()) or [None, ""])[1])
+    run([VENV_PY, "reader/read_paper.py", d] + (["--length", str(length)] if length else []))
+    status(argparse.Namespace(film=str(d), json=False))
+
+
+def render(args):
+    d = film_dir(args.film)
+    acts = [a.upper() for a in args.acts] or sorted(p.stem[3:] for p in (d / "acts").glob("act[A-Z].py"))
+    failed = [a for a in acts if run(["./render.sh", a] + (["-q"] if args.quick else []), cwd=d, check=False)]
+    if len(failed) < len(acts): say(f"{OK} rendered act {', '.join(a for a in acts if a not in failed)} → {d / 'build'}")
+    if failed: die(f"failed: act {', '.join(failed)} (see build/act<X>_render.log)")
+
+
+def examples(args):
+    idx = load(EXAMPLES / "index.json", {"examples": []})["examples"]
+    say(bold("Example films") + dim("   (complete source; media is not in git)"))
+    for e in idx:
+        say(f"\n  {bold(e['title'])}  {dim(e['runtime'] + ' · ' + e['field'])}")
+        say(f"  {e['paper']}")
+        say(dim(f"  examples/{e['folder']}/ · {e['shows']}"))
+        for c in e.get("prepare", []): say(f"    {c}")
+        say(f"    {e['try']}")
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser(prog="lucida", description="Turn a scientific paper into an explainer film.",
+                                 formatter_class=argparse.RawDescriptionHelpFormatter, epilog=__doc__.split("\n\n")[1])
+    sub = ap.add_subparsers(dest="cmd")
+    sub.add_parser("doctor", help="check this machine")
+    p = sub.add_parser("setup", help="build .venv, test the GPU, store your ElevenLabs key"); p.add_argument("--yes", action="store_true")
+    p = sub.add_parser("new", help="start a film")
+    p.add_argument("paper", nargs="?"); p.add_argument("--slug"); p.add_argument("--length", choices=["auto", "5", "10", "15"])
+    p.add_argument("--notes"); p.add_argument("--yes", action="store_true", help="no prompts: use defaults")
+    p = sub.add_parser("status", help="what is done, and the next step"); p.add_argument("film", nargs="?"); p.add_argument("--json", action="store_true")
+    p = sub.add_parser("read", help="run the paper-reader through the Claude API"); p.add_argument("film"); p.add_argument("--length", type=int, choices=[5, 10, 15])
+    p = sub.add_parser("render", help="render acts"); p.add_argument("film"); p.add_argument("acts", nargs="*"); p.add_argument("-q", "--quick", action="store_true")
+    sub.add_parser("examples", help="the example films")
+    a = ap.parse_args()
+    if not a.cmd:
+        say(bold("Lucida") + " · turn a scientific paper into an explainer film\n")
+        say(__doc__.split("\n\n")[1]); say()
+        if not doctor(quiet=True): say(f"{OPT} this machine is not set up yet: ./lucida doctor")
+        return
+    {"doctor": lambda a: sys.exit(0 if doctor(a) else 1), "setup": setup, "new": new, "status": status, "read": read,
+     "render": render, "examples": examples}[a.cmd](a)
+
+
+if __name__ == "__main__":
+    try: main()
+    except KeyboardInterrupt: say(); sys.exit(130)

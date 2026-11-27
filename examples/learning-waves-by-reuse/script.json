@@ -1,0 +1,425 @@
+{
+ "title": "Learning Waves by Reuse",
+ "voice": {
+  "id": "qxTFXDYbGcR8GaHSjczg",
+  "name": "James",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.8
+  }
+ },
+ "wpm": 138,
+ "lint_allow": [
+  "field",
+  "fields",
+  "kernel",
+  "kernels",
+  "wave",
+  "waves",
+  "network",
+  "networks",
+  "envelope",
+  "envelopes",
+  "equation",
+  "dipole",
+  "dipoles",
+  "grid",
+  "source",
+  "sources",
+  "training",
+  "trained",
+  "stage",
+  "stages",
+  "pe-pinn",
+  "helmholtz",
+  "array",
+  "arrays",
+  "antenna",
+  "antennas",
+  "error",
+  "line",
+  "cross",
+  "crosses",
+  "copies",
+  "frozen",
+  "method",
+  "ripple",
+  "ripples",
+  "region",
+  "equations",
+  "kernel's"
+ ],
+ "segments": [
+  {
+   "id": "O1",
+   "act": "open",
+   "text": "What you are looking at is the radio field around a square array of small antennas, sixteen on a side, and the stripes of colour repeat once per wavelength as the wave spreads outward."
+  },
+  {
+   "id": "O2",
+   "act": "open",
+   "text": "A recent paper from the University of Wisconsin–Madison trains a neural network to reproduce a field like this in a little over two hours, a task the authors estimate would have taken their previous method about three days.",
+   "say": "A recent paper from the University of Wisconsin, Madison, trains a neural network to reproduce a field like this in a little over two hours, a task the authors estimate would have taken their previous method about three days."
+  },
+  {
+   "id": "O3",
+   "act": "open",
+   "text": "Behind that speed-up is a simple idea, which is that once a network has learned how one piece of a system radiates, its answer can be frozen and reused as a building block for something larger.",
+   "pause": 3.2
+  },
+  {
+   "id": "O4",
+   "act": "open",
+   "text": "To see why this works, and why it was needed at all, we will build the subject up from first principles, starting with what a wave field is and the equation it obeys.",
+   "pause": 1.6
+  },
+  {
+   "id": "W1",
+   "act": "waves",
+   "text": "An antenna driven at one frequency makes the electric field at every nearby point oscillate in step with it."
+  },
+  {
+   "id": "W2",
+   "act": "waves",
+   "text": "What varies from place to place is only how strongly the field swings and when it reaches its peak."
+  },
+  {
+   "id": "W3",
+   "act": "waves",
+   "text": "Both facts fit into a single complex number at each point, whose length gives the size of the swing and whose angle gives its timing."
+  },
+  {
+   "id": "W4",
+   "act": "waves",
+   "text": "Our pictures show the real part of these numbers, red for positive and blue for negative, and as time advances the pattern slides steadily outward from the source."
+  },
+  {
+   "id": "W5",
+   "act": "waves",
+   "text": "Such fields are far from arbitrary, because in a uniform medium and away from the sources, the laws of electromagnetism require each of them to obey a compact rule called the Helmholtz equation."
+  },
+  {
+   "id": "W6",
+   "act": "waves",
+   "text": "Its first term, the Laplacian, compares the value at a point with the average of its immediate neighbours, which makes it a measure of how sharply the field is curving there."
+  },
+  {
+   "id": "W7",
+   "act": "waves",
+   "text": "The equation demands that this curvature always pull the field back toward zero, in proportion to its own value, and in one dimension the only shapes that behave this way are sine waves."
+  },
+  {
+   "id": "W8",
+   "act": "waves",
+   "text": "The constant k sets how tightly those waves curve, and because it is fixed by the antenna's frequency, the equation amounts to a precise statement that the field must ripple with one particular wavelength everywhere.",
+   "say": "The constant, k, sets how tightly those waves curve, and because it is fixed by the antenna's frequency, the equation amounts to a precise statement that the field must ripple with one particular wavelength everywhere."
+  },
+  {
+   "id": "W9",
+   "act": "waves",
+   "text": "The paper works at the frequency used by Wi-Fi, where each ripple is roughly the length of a pen, and the square region being modelled is forty of them across."
+  },
+  {
+   "id": "W10",
+   "act": "waves",
+   "text": "A computer can only hold a finite patch of space, while real waves travel on indefinitely, so the edge carries an absorbing boundary condition requiring the field there to look like a wave moving outward."
+  },
+  {
+   "id": "W11",
+   "act": "waves",
+   "text": "Without that condition, waves reaching the edge would reflect back inward and fill the region with spurious echoes.",
+   "pause": 1.6
+  },
+  {
+   "id": "P1",
+   "act": "pinn",
+   "text": "Suppose now that we ask a neural network to find such a field, which in practice means a function that takes in a position and returns the two parts of the complex number there."
+  },
+  {
+   "id": "P2",
+   "act": "pinn",
+   "text": "The network is a long chain of simple arithmetic with many adjustable numbers called weights, and training means nudging them, a little at a time, until some measure of error becomes small."
+  },
+  {
+   "id": "P3",
+   "act": "pinn",
+   "text": "Usually that error compares the network with known answers, whereas a physics-informed neural network, or PINN, needs no solved examples at all, because it is graded against the equations themselves.",
+   "say": "Usually that error compares the network with known answers, whereas a physics-informed neural network, or pinn, needs no solved examples at all, because it is graded against the equations themselves."
+  },
+  {
+   "id": "P4",
+   "act": "pinn",
+   "text": "Since the network is built from smooth operations, its derivatives can be computed exactly, so at many thousands of sample points we can measure how badly its field violates the Helmholtz equation."
+  },
+  {
+   "id": "P5",
+   "act": "pinn",
+   "text": "Penalties for missing the prescribed field around each source and for breaking the absorbing condition are added on, and driving the total down pushes the network toward the true solution."
+  },
+  {
+   "id": "P6",
+   "act": "pinn",
+   "text": "Waves, however, expose a well-documented weakness of neural networks known as spectral bias, which is their tendency to learn broad, slowly varying shapes quickly and fine ripples only much later."
+  },
+  {
+   "id": "P7",
+   "act": "pinn",
+   "text": "Here is a small network we trained for this film on a curve with one gentle hump and many rapid wiggles, and it settles on the hump long before it makes any headway with the ripples."
+  },
+  {
+   "id": "P8",
+   "act": "pinn",
+   "text": "A real antenna field is almost entirely fine ripples, so an ordinary network asked to learn one works against its own preferences from the start."
+  },
+  {
+   "id": "P9",
+   "act": "pinn",
+   "text": "Standard test problems tend to hide this weakness, because they use a smooth, invented solution only a few wavelengths across, and on them the best recent methods reach errors below one percent."
+  },
+  {
+   "id": "P10",
+   "act": "pinn",
+   "text": "The authors gave one of these leading methods, called CoPINN, a realistic task instead, which was a single small antenna, known as a dipole, radiating at Wi-Fi frequency.",
+   "say": "The authors gave one of these leading methods, called co-pinn, a realistic task instead, which was a single small antenna, known as a dipole, radiating at Wi-Fi frequency."
+  },
+  {
+   "id": "P11",
+   "act": "pinn",
+   "text": "Its error rose to nearly one hundred percent, which means its answer bore almost no resemblance to the true field.",
+   "pause": 1.6
+  },
+  {
+   "id": "E1",
+   "act": "pepinn",
+   "text": "The authors' earlier method, PE-PINN, starts from the observation that we already know what the rapid oscillation near a source looks like, so the network need not rediscover it.",
+   "say": "The authors' earlier method, P.E. pinn, starts from the observation that we already know what the rapid oscillation near a source looks like, so the network need not rediscover it."
+  },
+  {
+   "id": "E2",
+   "act": "pepinn",
+   "text": "A point source sends out circular waves whose phase turns once every wavelength, and this known pattern, a complex exponential of the distance from that point, is what the authors call a kernel."
+  },
+  {
+   "id": "E3",
+   "act": "pepinn",
+   "text": "The solution is then written as the kernel multiplied by an envelope, a slowly varying function that the network learns, so the product can match the true field while the learned part stays smooth."
+  },
+  {
+   "id": "E4",
+   "act": "pepinn",
+   "text": "This is the arrangement used in AM radio, where a fast carrier is shaped by a slow message, and spectral bias stops mattering because the network only has to learn the slow part.",
+   "say": "This is the arrangement used in A.M. radio, where a fast carrier is shaped by a slow message, and spectral bias stops mattering because the network only has to learn the slow part."
+  },
+  {
+   "id": "E5",
+   "act": "pepinn",
+   "text": "Repeating our experiment on a rapidly oscillating curve makes the point directly, because within the same amount of training the ordinary network fails, while the version with the oscillation built in succeeds."
+  },
+  {
+   "id": "E6",
+   "act": "pepinn",
+   "text": "With several sources the field becomes a sum of such terms, each with its own kernel and envelope, and a gate that decides where in space each term may contribute."
+  },
+  {
+   "id": "E7",
+   "act": "pepinn",
+   "text": "A dipole behaves like two point sources oscillating in opposition, so PE-PINN gives it two kernels, and on the very problem that defeated CoPINN, its error falls to about two percent.",
+   "say": "A dipole behaves like two point sources oscillating in opposition, so P.E. pinn gives it two kernels, and on the very problem that defeated co-pinn, its error falls to about two percent.",
+   "pause": 1.6
+  },
+  {
+   "id": "B1",
+   "act": "bottleneck",
+   "text": "That success creates a new difficulty, because every kernel brings its own envelope and its own share of the computation, and practical devices are rarely a single antenna."
+  },
+  {
+   "id": "B2",
+   "act": "bottleneck",
+   "text": "Antenna arrays and metasurfaces are usually built hierarchically, so four dipoles form a small square, four of those squares form a larger one, and the count multiplies by four at every level."
+  },
+  {
+   "id": "B3",
+   "act": "bottleneck",
+   "text": "With two kernels per dipole, the largest array in the paper needs over five hundred of them, all trained at once and all coupled to one another through the shared equation."
+  },
+  {
+   "id": "B4",
+   "act": "bottleneck",
+   "text": "The authors found that training time grows roughly in proportion to the number of kernels, so going from a two-by-two array to a four-by-four array made training about four times slower."
+  },
+  {
+   "id": "B5",
+   "act": "bottleneck",
+   "text": "Extending that trend to the largest array gives an estimate of about three days, and the authors call this growing burden the kernel scalability problem.",
+   "pause": 1.6
+  },
+  {
+   "id": "K1",
+   "act": "evolve",
+   "text": "The new paper resolves the problem by mirroring the hierarchy in the hardware with a hierarchy in what the network learns."
+  },
+  {
+   "id": "K2",
+   "act": "evolve",
+   "text": "Train PE-PINN on one dipole, and once it has converged, the network is itself a function that returns that antenna's field at any point, so its weights can be frozen and the result kept.",
+   "say": "Train P.E. pinn on one dipole, and once it has converged, the network is itself a function that returns that antenna's field at any point, so its weights can be frozen and the result kept."
+  },
+  {
+   "id": "K3",
+   "act": "evolve",
+   "text": "That frozen network is then promoted to what the authors call an evolved kernel, because it does the job the circular wave did before, carrying the rapid oscillation so that only a smooth envelope is left to learn."
+  },
+  {
+   "id": "K4",
+   "act": "evolve",
+   "text": "The difference is that it describes the combined radiation of a whole dipole, and that it was learned from the equations instead of written down by hand."
+  },
+  {
+   "id": "K5",
+   "act": "evolve",
+   "text": "To build the two-by-two array we need the dipole in four places, and here we can rely on a basic symmetry of the Helmholtz equation, which takes the same form everywhere in a uniform medium."
+  },
+  {
+   "id": "K6",
+   "act": "evolve",
+   "text": "If a field solves the equation, so does the same pattern slid to a new position, which means a shifted copy of the frozen dipole is still a legitimate wave, with nothing new to derive."
+  },
+  {
+   "id": "K7",
+   "act": "evolve",
+   "text": "The two-by-two model is therefore four displaced copies of the frozen kernel, each multiplied by a fresh envelope and gate, and only those new parts are trained."
+  },
+  {
+   "id": "K8",
+   "act": "evolve",
+   "text": "The envelopes are still needed, because the frozen copies are only approximate and the parts of a larger system can influence one another, so a simple sum of them is not yet the solution."
+  },
+  {
+   "id": "K9",
+   "act": "evolve",
+   "text": "The envelopes absorb these interactions and errors, while the array's own source and boundary conditions are enforced during training."
+  },
+  {
+   "id": "K10",
+   "act": "evolve",
+   "text": "The Helmholtz equation is also checked again over the whole new region, so physical consistency is enforced afresh at each level instead of being taken on trust from below."
+  },
+  {
+   "id": "K11",
+   "act": "evolve",
+   "text": "Once the two-by-two model has converged, it too is frozen and becomes the next kernel, whose four copies build the four-by-four array, and the process repeats until the largest array is complete."
+  },
+  {
+   "id": "K12",
+   "act": "evolve",
+   "text": "The authors call this cycle learn, freeze and reuse, and at every stage of the dipole hierarchy only four kernels are being trained, however many antennas that stage contains.",
+   "pause": 1.6
+  },
+  {
+   "id": "C1",
+   "act": "count",
+   "text": "It is worth counting what this buys, starting with the direct approach, where the kernels trained together grow in step with the number of elements in the system."
+  },
+  {
+   "id": "C2",
+   "act": "count",
+   "text": "In the cascade, each stage trains only as many kernels as it has copies, so the peak number of active kernels stays fixed however large the final system becomes."
+  },
+  {
+   "id": "C3",
+   "act": "count",
+   "text": "The total work is a sum over stages, and the number of stages is how many times you must multiply by four to reach the full array, which is exactly the logarithm of its size."
+  },
+  {
+   "id": "C4",
+   "act": "count",
+   "text": "So the cost grows with the logarithm of the size, which means that quadrupling the number of antennas adds just one more stage of roughly constant length."
+  },
+  {
+   "id": "C5",
+   "act": "count",
+   "text": "The measured times follow this closely, since each stage took about the same time whether it was assembling the smallest array or the largest, and the whole cascade finished in a little over two hours.",
+   "pause": 1.6
+  },
+  {
+   "id": "R1",
+   "act": "results",
+   "text": "Speed would mean little if accuracy suffered, so the authors compared each prediction with the exact field, which for these sources has a closed form, reporting the error as a fraction of the field's overall strength."
+  },
+  {
+   "id": "R2",
+   "act": "results",
+   "text": "For the dipole arrays that error stays below three percent up to eight by eight, and on the two arrays where both methods were fully trained, the cascade was faster and also more accurate."
+  },
+  {
+   "id": "R3",
+   "act": "results",
+   "text": "The authors' likely explanation is that each level only has to fit a handful of smooth envelopes, instead of untangling many branches that all compete through the same equation."
+  },
+  {
+   "id": "R4",
+   "act": "results",
+   "text": "The method also handles rotation, which the authors tested on a straight radiating segment two wavelengths long, called a line source, that PE-PINN describes with ten point kernels.",
+   "say": "The method also handles rotation, which the authors tested on a straight radiating segment two wavelengths long, called a line source, that P.E. pinn describes with ten point kernels."
+  },
+  {
+   "id": "R5",
+   "act": "results",
+   "text": "Two perpendicular copies of the frozen line form a cross, and compared with training it directly from twenty primitive kernels, the error fell to roughly a quarter of its former value."
+  },
+  {
+   "id": "R6",
+   "act": "results",
+   "text": "That new stage also trained about twelve times faster, although once the hours spent learning the line itself are included, the overall saving is closer to a factor of two."
+  },
+  {
+   "id": "R7",
+   "act": "results",
+   "text": "Five rotated copies form a star, and here a practical subtlety appeared, because rotating the frozen kernel asks it for values at positions outside the square on which it was trained."
+  },
+  {
+   "id": "R8",
+   "act": "results",
+   "text": "A neural network has no reliable knowledge beyond the region it has seen, so the authors retrained the line on a larger square before reusing it, at some cost in time and accuracy."
+  },
+  {
+   "id": "R9",
+   "act": "results",
+   "text": "A deeper hierarchy, which built crosses from short lines and then arrays from those crosses, showed the same nearly constant stage times, with errors between about four and six percent.",
+   "pause": 1.6
+  },
+  {
+   "id": "X1",
+   "act": "limits",
+   "text": "The paper is candid about its limits, and the most important is that errors are inherited, since mistakes inside a frozen kernel cannot be corrected by the envelopes stacked on top of it."
+  },
+  {
+   "id": "X2",
+   "act": "limits",
+   "text": "This is one reason the error climbs to about nine percent for the largest array, where the authors also suspect their absorbing boundary, which assumes the waves spread from a single centre."
+  },
+  {
+   "id": "X3",
+   "act": "limits",
+   "text": "Reuse also requires a uniform medium, because only then does shifting a solution leave it a solution, and it assumes the hierarchy is known in advance, so layouts without repeated structure gain nothing."
+  },
+  {
+   "id": "X4",
+   "act": "limits",
+   "text": "Finally, the authors see the approach as complementary to other ways of scaling PINNs, such as splitting space into subdomains, because those exploit locality while this method exploits repetition among the sources.",
+   "say": "Finally, the authors see the approach as complementary to other ways of scaling pinns, such as splitting space into subdomains, because those exploit locality while this method exploits repetition among the sources.",
+   "pause": 1.6
+  },
+  {
+   "id": "Z1",
+   "act": "close",
+   "text": "Let us return to the array we began with, whose field the cascade assembled in four rounds of reuse from a single learned dipole, each round checked against the Helmholtz equation."
+  },
+  {
+   "id": "Z2",
+   "act": "close",
+   "text": "The lesson reaches beyond antennas, because it treats a converged solution as a reusable piece of physical knowledge, from which larger answers can be assembled instead of learned again from nothing."
+  }
+ ]
+}

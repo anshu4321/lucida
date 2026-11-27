@@ -15,11 +15,16 @@ what you are doing at each stage. Show the user finished things, not a stream of
 a length. Every budget below (words, lines, acts, music cues, gate rounds, referee passes, sync reviewers) comes from
 `tiers.json` for that tier. `python3 tools/tiers.py script.json` prints the budget and how the script compares with it.
 
+**Where am I?** `./lucida status <slug>` (from the repo root) lists the stages that are done, judged from the files,
+and prints the exact next step. Use it when you start or resume a film; `--json` gives the same for scripts.
+
 ## 0. Intake
 ```sh
 scripts/new_film.sh <slug> "<arXiv link | DOI link | journal page | local.pdf>"
 ```
-This writes `films/<slug>/`, with the paper in `sources/`:
+If the folder already exists because the user ran `./lucida new`, skip this: the paper is fetched, and `BRIEF.md` holds
+what they asked for (length, audience, notes). Pass it on to the paper-reader. This writes `films/<slug>/`, with the
+paper in `sources/`:
 - `paper.pdf`
 - `paper.tex`, the flattened LaTeX source, for arXiv papers
 - `paper.txt`

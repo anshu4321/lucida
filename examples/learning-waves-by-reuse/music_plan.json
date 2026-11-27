@@ -1,0 +1,254 @@
+{
+ "duration": 988.02,
+ "out": "audio",
+ "level_lufs": -19,
+ "global": [
+  "gentle, contemplative ambient score for a long-form mathematical explainer film about waves and neural networks",
+  "soft felt piano with warm analog pads, light glassy celesta and occasional soft sustained strings",
+  "calm, curious and patient, full of quiet wonder",
+  "in F major, around 70 bpm",
+  "sparse and spacious so a narrator can speak clearly over it",
+  "instrumental, high production value"
+ ],
+ "negative": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "spoken word",
+  "choir",
+  "drums",
+  "heavy percussion",
+  "epic trailer hits",
+  "distortion",
+  "lo-fi hip hop beat",
+  "dubstep",
+  "aggressive",
+  "brass fanfare"
+ ],
+ "cues": [
+  {
+   "id": "m1_open",
+   "t0": 0.0,
+   "fade_in": 0.02,
+   "fade_out": 2.0,
+   "sections": [
+    {
+     "name": "ripples",
+     "until": 14.24,
+     "styles": [
+      "very soft shimmering celesta figures over a low warm pad",
+      "like watching ripples spread across still water"
+     ]
+    },
+    {
+     "name": "the paper",
+     "until": 45.08,
+     "styles": [
+      "a gentle felt piano motif enters, a simple rising four-note idea",
+      "curious"
+     ]
+    },
+    {
+     "name": "title",
+     "until": 48.68,
+     "styles": [
+      "the motif blooms with soft strings for a moment, warm and open",
+      "a title card"
+     ]
+    },
+    {
+     "name": "invitation",
+     "until": 63.3,
+     "styles": [
+      "settles back to a quiet pad and single piano notes",
+      "inviting, thoughtful"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2_waves",
+   "t0": 58.31,
+   "fade_in": 0.9,
+   "fade_out": 1.6,
+   "sections": [
+    {
+     "name": "oscillation",
+     "until": 104.26,
+     "styles": [
+      "a slow gently pulsing celesta arpeggio, steady like a turning wheel",
+      "light and clear"
+     ]
+    },
+    {
+     "name": "the equation",
+     "until": 175.84,
+     "styles": [
+      "warm pads with patient felt piano chords",
+      "thoughtful, like working at a blackboard"
+     ]
+    },
+    {
+     "name": "the edge",
+     "until": 203.0,
+     "styles": [
+      "airy and open, a soft high sustained tone fading outward",
+      "spacious"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3_pinn",
+   "t0": 196.89,
+   "fade_in": 0.9,
+   "fade_out": 1.6,
+   "sections": [
+    {
+     "name": "the network",
+     "until": 276.1,
+     "styles": [
+      "soft repeating piano pattern, methodical and gently mechanical",
+      "curious"
+     ]
+    },
+    {
+     "name": "spectral bias",
+     "until": 317.72,
+     "styles": [
+      "the pattern slows and thins, a little uncertain",
+      "gentle unresolved harmony"
+     ]
+    },
+    {
+     "name": "failure",
+     "until": 357.98,
+     "styles": [
+      "low soft pad with a quiet unresolved suspension",
+      "a sense of a problem, still calm, never dramatic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4_kernel",
+   "t0": 355.28,
+   "fade_in": 0.9,
+   "fade_out": 1.6,
+   "sections": [
+    {
+     "name": "insight",
+     "until": 415.42,
+     "styles": [
+      "warmer, a clear felt piano melody returns, the harmony resolves",
+      "a sense of understanding"
+     ]
+    },
+    {
+     "name": "success",
+     "until": 460.72,
+     "styles": [
+      "gentle forward motion, soft celesta sparkles",
+      "quietly satisfying"
+     ]
+    },
+    {
+     "name": "bottleneck",
+     "until": 529.9,
+     "styles": [
+      "the texture thickens slowly with layered soft repeating notes",
+      "a growing weight, patient tension, still soft"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5_evolve",
+   "t0": 526.97,
+   "fade_in": 0.9,
+   "fade_out": 1.6,
+   "sections": [
+    {
+     "name": "the idea",
+     "until": 581.42,
+     "styles": [
+      "the opening four-note piano motif returns, clear and hopeful",
+      "light and transparent"
+     ]
+    },
+    {
+     "name": "symmetry and reuse",
+     "until": 661.3,
+     "styles": [
+      "the motif repeats in gentle canon, each repetition one step higher",
+      "building calmly"
+     ]
+    },
+    {
+     "name": "the cascade",
+     "until": 693.42,
+     "styles": [
+      "warm soft strings join the piano and celesta",
+      "the emotional high point of the film, expansive yet gentle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6_results",
+   "t0": 690.72,
+   "fade_in": 0.9,
+   "fade_out": 1.6,
+   "sections": [
+    {
+     "name": "counting",
+     "until": 759.48,
+     "styles": [
+      "steady, clear piano arpeggios, orderly and confident",
+      "light"
+     ]
+    },
+    {
+     "name": "results",
+     "until": 845.12,
+     "styles": [
+      "warm pads with a calm, assured piano melody",
+      "measured satisfaction"
+     ]
+    },
+    {
+     "name": "subtlety",
+     "until": 889.3,
+     "styles": [
+      "thinner and more reflective, a single celesta line",
+      "thoughtful"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m7_close",
+   "t0": 885.51,
+   "fade_in": 0.9,
+   "fade_out": 3.0,
+   "sections": [
+    {
+     "name": "honest limits",
+     "until": 951.06,
+     "styles": [
+      "quiet reflective pads with sparse felt piano",
+      "candid and calm"
+     ]
+    },
+    {
+     "name": "return",
+     "until": 988.62,
+     "styles": [
+      "the opening shimmering celesta ripples and the four-note motif return together",
+      "resolving softly to a warm final chord that rings out and fades"
+     ]
+    }
+   ]
+  }
+ ]
+}

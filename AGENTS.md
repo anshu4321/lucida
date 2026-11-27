@@ -8,6 +8,18 @@ two services: ElevenLabs for voice, music and captions, and a strong model to re
 rules and the gotchas. Then follow the runbook in
 [`.claude/skills/paper-film/SKILL.md`](.claude/skills/paper-film/SKILL.md), stage by stage.
 
+## The `lucida` command
+`./lucida` is the front door for people and agents alike. Every subcommand runs without prompts when given its
+arguments.
+```sh
+./lucida doctor                                  # what is missing on this machine (exit 1 if anything required is)
+./lucida new <paper> --slug <slug> --length auto --yes   # films/<slug>/ with the paper fetched and BRIEF.md written
+./lucida status <slug> --json                    # every stage, done or not, and {"next": {"stage", "do", "run_in"}}
+./lucida render <slug> [A B ...] [-q]            # render acts
+./lucida examples                                # three finished films to learn from
+```
+Loop on `status --json`: do what `next.do` says, in `next.run_in`, then ask again.
+
 ## Roles
 The runbook hands work to five roles. Each role is a plain Markdown prompt in `.claude/agents/`. Ignore the YAML
 frontmatter: it is Claude Code's way of naming a model and tools. Run each role as a **fresh** sub-agent or session

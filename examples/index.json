@@ -1,0 +1,48 @@
+{
+ "_doc": "The example films, for ./lucida examples and for agents. Each folder holds a finished film's complete source; media, paper downloads and generated arrays are not in git. 'prepare' rebuilds what an act needs; 'try' renders one act as a quick preview.",
+ "examples": [
+  {
+   "folder": "ripple-tank-for-light",
+   "title": "A Ripple Tank for Light",
+   "runtime": "5:11",
+   "tier": 5,
+   "field": "optics, experimental",
+   "paper": "Ashoka, Lim, Rao & Zimin, Electric Field Resolved Image Formation in a Widefield Optical Microscope, arXiv:2603.02362 (CC BY 4.0)",
+   "shows": "the 5-minute tier; the paper's own measured data on screen, credited and recoloured",
+   "prepare": [
+    "cd examples/ripple-tank-for-light",
+    ".venv/bin/python -I tools/fetch_paper.py 2603.02362",
+    ".venv/bin/python -I tools/extract.py && .venv/bin/python -I tools/trace1b.py"
+   ],
+   "try": "./render.sh B -q"
+  },
+  {
+   "folder": "a-clock-made-of-light",
+   "title": "A Clock Made of Light",
+   "runtime": "12:59",
+   "tier": 15,
+   "field": "theoretical physics",
+   "paper": "Chandrasekaran, An algebraic quantization of gravity from the null cone, arXiv:2611.34924",
+   "shows": "the 15-minute tier; 3D scenes with the lumen GPU renderer; three referee rounds",
+   "prepare": [
+    "cd examples/a-clock-made-of-light"
+   ],
+   "try": "./render.sh C -q"
+  },
+  {
+   "folder": "learning-waves-by-reuse",
+   "title": "Learning Waves by Reuse",
+   "runtime": "16:28",
+   "tier": null,
+   "field": "physics-informed machine learning, electromagnetics",
+   "paper": "Zhang, Ye & Ma, PE-EK-PINN: Physics Embedding with Evolving Kernel for Scalable Physics-Informed Neural Networks, arXiv:2609.38023 (CC BY-NC-SA 4.0)",
+   "shows": "a long film in classic Manim, made before the tiers; exact wave fields computed for the film; the paper's result panels, credited",
+   "prepare": [
+    "cd examples/learning-waves-by-reuse",
+    ".venv/bin/python data/fields.py && .venv/bin/python data/make_wide.py",
+    ".venv/bin/python -I tools/fetch_paper.py 2609.38023 && .venv/bin/python -I tools/make_crops.py"
+   ],
+   "try": "./render.sh A -q"
+  }
+ ]
+}

@@ -14,6 +14,6 @@ wrong. The most useful contributions are of the same kind.
   are proud of, from a paper whose licence allows it. Never commit the paper itself, media, or keys.
 
 Before opening a pull request:
-- run `scripts/setup.sh`
-- render the template demo acts (`scripts/new_film.sh demo && cd films/demo && ./render.sh A -q && ./render.sh B -q`)
+- render the template demo acts: `./lucida new --slug demo --yes && ./lucida render demo -q`
+- run `./lucida doctor`
 - check that `git status` shows no media, downloads or keys
