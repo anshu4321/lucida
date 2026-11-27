@@ -308,3 +308,5 @@ def main():
 if __name__ == "__main__":
     try: main()
     except KeyboardInterrupt: say(); sys.exit(130)
+    except BrokenPipeError:   # output piped into head or similar: stop quietly
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno()); sys.exit(0)
