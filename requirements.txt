@@ -1,0 +1,9 @@
+# Lucida's Python environment (scripts/setup.sh installs it into .venv). Tested with Python 3.12 on macOS (Apple Silicon).
+manim==0.21.0          # Manim Community: the typography, maths and 2D animation layer
+moderngl==5.12.0       # lumen: the GPU light renderer (headless OpenGL 4.1)
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9        # colour maps for data figures
+contourpy>=1.2
+pillow>=10.0,<13       # Pillow 13 breaks Manim 0.21 image rendering ("Invalid mode for data type")
+pymupdf>=1.24          # exact values from vector PDF figures (paper-data skill)

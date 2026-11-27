@@ -1,0 +1,804 @@
+1
+00:00:01,340 --> 00:00:03,620
+When a lamp flashes in the dark,
+
+2
+00:00:03,620 --> 00:00:08,260
+its light spreads outward in every
+direction at the same speed,
+
+3
+00:00:08,260 --> 00:00:10,230
+like a ripple crossing a pond.
+
+4
+00:00:11,020 --> 00:00:14,820
+If we stack those snapshots
+with time running upward,
+
+5
+00:00:14,820 --> 00:00:18,660
+the spreading ring traces
+out a cone in spacetime,
+
+6
+00:00:18,660 --> 00:00:20,890
+and since nothing outruns light,
+
+7
+00:00:21,260 --> 00:00:24,550
+nothing that happens at the flash
+can get outside it.
+
+8
+00:00:25,900 --> 00:00:29,700
+Einstein's theory of gravity
+is about these cones,
+
+9
+00:00:29,700 --> 00:00:32,880
+because near a heavy
+body they lean inward,
+
+10
+00:00:32,880 --> 00:00:38,170
+and an object released from rest falls
+the way they lean, toward that body.
+
+11
+00:00:39,540 --> 00:00:43,440
+Quantum theory, which governs
+everything else in nature,
+
+12
+00:00:43,440 --> 00:00:46,610
+allows a thing to be in many
+arrangements at once.
+
+13
+00:00:47,840 --> 00:00:51,820
+Physicists expect the inside
+of a black hole and the beginning
+
+14
+00:00:51,820 --> 00:00:55,150
+of the universe to require
+the same of the cones,
+
+15
+00:00:55,520 --> 00:00:59,950
+and after most of a century
+no agreed theory allows it.
+
+16
+00:01:01,240 --> 00:01:05,360
+A physicist at Stanford,
+Venkatesa Chandrasekaran,
+
+17
+00:01:05,360 --> 00:01:10,090
+has now posted a proposal
+for such a theory, built from light cones,
+
+18
+00:01:10,460 --> 00:01:15,010
+and this film explains what it claims
+and how its argument runs.
+
+19
+00:01:18,640 --> 00:01:20,240
+In quantum theory,
+
+20
+00:01:20,240 --> 00:01:24,660
+every way that something could
+happen is given a small arrow,
+
+21
+00:01:24,660 --> 00:01:29,430
+and to find the chance of an outcome
+we lay those arrows tip to tail.
+
+22
+00:01:30,580 --> 00:01:34,220
+When the arrows point every
+which way they cancel,
+
+23
+00:01:34,220 --> 00:01:39,220
+and the outcome almost never occurs,
+whereas when they line up
+
+24
+00:01:39,220 --> 00:01:42,650
+the total is long
+and the outcome is likely.
+
+25
+00:01:43,940 --> 00:01:50,240
+For a particle the different ways are
+paths across a fixed grid, but for gravity
+
+26
+00:01:50,240 --> 00:01:55,710
+they are different patterns of cones,
+so the grid itself comes in many versions.
+
+27
+00:01:56,900 --> 00:02:00,720
+That makes it hard even to say
+where something happens,
+
+28
+00:02:00,720 --> 00:02:05,070
+unless we can point to a landmark
+that is itself part of the pattern.
+
+29
+00:02:06,360 --> 00:02:09,100
+The deeper trouble appears when physicists
+
+30
+00:02:09,100 --> 00:02:12,920
+calculate the chance that two
+gravitational waves,
+
+31
+00:02:12,920 --> 00:02:16,770
+which are ripples in the pattern
+of cones, bounce off each other.
+
+32
+00:02:18,020 --> 00:02:21,360
+There are far too many
+arrows to add directly,
+
+33
+00:02:21,360 --> 00:02:26,580
+so the standard method treats gravity
+as weak and adds them in rounds,
+
+34
+00:02:26,580 --> 00:02:29,430
+each round a further
+correction to the last.
+
+35
+00:02:30,660 --> 00:02:34,060
+Goroff and Sagnotti found
+in the nineteen eighties
+
+36
+00:02:34,060 --> 00:02:37,660
+that the second round of corrections
+comes out infinite,
+
+37
+00:02:37,660 --> 00:02:40,950
+in a way that the theory
+has no means to repair.
+
+38
+00:02:43,220 --> 00:02:48,220
+The new proposal does not try to describe
+all of space at one moment,
+
+39
+00:02:48,220 --> 00:02:53,090
+and it takes instead a single region
+whose walls are made of light.
+
+40
+00:02:54,300 --> 00:02:58,960
+Pick one event, and a later
+event directly above it in time,
+
+41
+00:02:58,960 --> 00:03:01,840
+and follow the light
+spreading out from the first
+
+42
+00:03:01,840 --> 00:03:04,270
+and the light closing in on the second.
+
+43
+00:03:05,480 --> 00:03:09,620
+The two cones meet along a rim,
+and the region between them,
+
+44
+00:03:09,620 --> 00:03:14,560
+which holds everything the first event can
+affect that can still affect the second,
+
+45
+00:03:14,560 --> 00:03:16,750
+is called a causal diamond.
+
+46
+00:03:17,920 --> 00:03:24,500
+Our drawing leaves out one dimension of
+space, so the rim, drawn here as a ring,
+
+47
+00:03:24,500 --> 00:03:28,910
+is really a sphere, and it supplies
+the landmark that was missing.
+
+48
+00:03:30,280 --> 00:03:33,480
+The diamond also carries a kind of clock,
+
+49
+00:03:33,480 --> 00:03:37,120
+which will later measure how
+much the region can hold,
+
+50
+00:03:37,120 --> 00:03:41,670
+and it is read along a single ray
+of light climbing the lower wall.
+
+51
+00:03:42,800 --> 00:03:46,980
+A ray of light can be marked
+with evenly spaced ticks,
+
+52
+00:03:46,980 --> 00:03:49,760
+much as a ruler marks a straight line,
+
+53
+00:03:49,760 --> 00:03:54,370
+with the spacing fixed by the geometry
+at the point where the ray begins.
+
+54
+00:03:55,760 --> 00:04:00,530
+The number of ticks it takes to reach
+the rim is the reading of the clock.
+
+55
+00:04:02,820 --> 00:04:07,890
+Now recall the ripples in the pattern
+of cones, the gravitational waves,
+
+56
+00:04:08,340 --> 00:04:13,430
+each of which stretches space in one
+direction while squeezing it in the other.
+
+57
+00:04:14,700 --> 00:04:16,279
+On a wall of light,
+
+58
+00:04:16,279 --> 00:04:20,329
+such a wave shows up in the rings
+of rays that make up the wall,
+
+59
+00:04:20,779 --> 00:04:25,730
+each ring being pulled into an oval
+and back again as the light climbs.
+
+60
+00:04:27,000 --> 00:04:31,620
+Einstein's equations then
+settle how fast the cone opens,
+
+61
+00:04:31,620 --> 00:04:36,180
+and their rule is that any
+such stretching, whichever way it runs,
+
+62
+00:04:36,180 --> 00:04:39,370
+makes the rays lean slightly
+toward one another.
+
+63
+00:04:40,500 --> 00:04:45,970
+A cone that carries gravitational waves
+therefore widens less with every tick,
+
+64
+00:04:46,400 --> 00:04:50,490
+and its rays need more ticks
+to reach a rim of the same size.
+
+65
+00:04:51,760 --> 00:04:56,610
+Waves can make the clock read later,
+and they can never make it read earlier,
+
+66
+00:04:57,000 --> 00:05:00,190
+which is the fact behind
+the paper's central result.
+
+67
+00:05:02,320 --> 00:05:04,820
+In the quantum version of this picture,
+
+68
+00:05:04,820 --> 00:05:09,100
+the waves on a wall come
+in whole units called gravitons,
+
+69
+00:05:09,100 --> 00:05:12,550
+and the wall no longer has
+one definite pattern of them.
+
+70
+00:05:13,960 --> 00:05:18,140
+Suppose the lower wall of a diamond
+starts with one pattern,
+
+71
+00:05:18,140 --> 00:05:22,570
+and we ask how likely it is that the upper
+wall ends with another.
+
+72
+00:05:23,960 --> 00:05:29,810
+As before, every way of getting from the
+first to the second contributes an arrow,
+
+73
+00:05:30,220 --> 00:05:33,290
+and the longer the total,
+the greater the chance.
+
+74
+00:05:34,080 --> 00:05:37,240
+Different patterns give
+different clock readings,
+
+75
+00:05:37,240 --> 00:05:40,930
+so a single diamond can
+hold many readings at once.
+
+76
+00:05:42,080 --> 00:05:44,020
+To cover a larger region,
+
+77
+00:05:44,020 --> 00:05:48,950
+the paper slices off the tips
+of its diamonds and joins them cap to cap,
+
+78
+00:05:49,320 --> 00:05:54,230
+requiring the pattern on each shared
+cap to look the same from both sides.
+
+79
+00:05:55,540 --> 00:05:58,460
+Every pattern that the shared
+cap could carry
+
+80
+00:05:58,460 --> 00:06:01,880
+is one way of getting from the start
+of the lower diamond
+
+81
+00:06:01,880 --> 00:06:06,970
+to the end of the upper one, so each gives
+one more arrow for the chain.
+
+82
+00:06:08,228 --> 00:06:14,038
+Repeating such joins, cap to cap
+in time and rim to rim in space,
+
+83
+00:06:14,428 --> 00:06:19,258
+lets the same recipe cover as large
+a stretch of spacetime as we wish.
+
+84
+00:06:20,588 --> 00:06:22,548
+A central claim of the paper
+
+85
+00:06:22,548 --> 00:06:27,068
+is that the chain at each join
+stays under a fixed ceiling,
+
+86
+00:06:27,068 --> 00:06:31,548
+however many patterns are included
+and however fine their ripples,
+
+87
+00:06:31,548 --> 00:06:35,718
+because the chances of all outcomes
+always add up to one.
+
+88
+00:06:38,128 --> 00:06:43,418
+If these sums are finite, we should
+ask how an infinity could ever arise,
+
+89
+00:06:43,788 --> 00:06:48,418
+and the paper illustrates one way
+with an example small enough to follow.
+
+90
+00:06:49,628 --> 00:06:54,848
+On a single cone, a pair of gravitons
+appears at one point on the wall
+
+91
+00:06:54,848 --> 00:07:00,158
+and disappears at a later one, and we want
+the total arrow for that happening.
+
+92
+00:07:01,488 --> 00:07:03,908
+The pair can have any wavelength,
+
+93
+00:07:03,908 --> 00:07:08,978
+so there is one arrow to add for each,
+all the way down to the very shortest.
+
+94
+00:07:10,228 --> 00:07:13,288
+Each arrow is shorter than the one before
+
+95
+00:07:13,288 --> 00:07:16,658
+and is turned by one more
+step of the same angle,
+
+96
+00:07:17,088 --> 00:07:21,378
+an angle that the author sets
+in proportion to the strength of gravity.
+
+97
+00:07:22,588 --> 00:07:27,888
+Laid tip to tail, the arrows shrink
+quickly enough to curl into a spiral
+
+98
+00:07:27,888 --> 00:07:32,528
+that closes on a single point,
+so the total is finite,
+
+99
+00:07:32,528 --> 00:07:35,038
+and the paper gives its exact value.
+
+100
+00:07:36,188 --> 00:07:39,108
+The standard method works
+in a different order,
+
+101
+00:07:39,108 --> 00:07:42,368
+because it begins by treating
+gravity as weak,
+
+102
+00:07:42,368 --> 00:07:46,638
+which here means treating every
+arrow as if it had hardly turned.
+
+103
+00:07:47,748 --> 00:07:53,148
+It straightens each arrow, puts the
+turning back as a series of corrections,
+
+104
+00:07:53,148 --> 00:07:56,438
+and only then adds over
+all the wavelengths.
+
+105
+00:07:57,608 --> 00:08:02,008
+Shorter wavelengths have turned
+further and need bigger corrections,
+
+106
+00:08:02,008 --> 00:08:06,878
+so the first corrections shrink only
+slowly and all point the same way.
+
+107
+00:08:07,388 --> 00:08:09,968
+However tall their pile has grown,
+
+108
+00:08:09,968 --> 00:08:15,118
+the next stretch of pieces adds at least
+another half, so it never stops growing.
+
+109
+00:08:16,368 --> 00:08:21,368
+In this example, then, the infinity
+comes from the order of the steps,
+
+110
+00:08:21,368 --> 00:08:25,308
+because straightening assumes
+that the arrows have barely turned,
+
+111
+00:08:25,308 --> 00:08:28,778
+and for short enough wavelengths
+they have turned a long way.
+
+112
+00:08:30,148 --> 00:08:34,968
+This leaves the infinity
+that Goroff and Sagnotti found untouched,
+
+113
+00:08:34,968 --> 00:08:38,018
+since the paper has not
+redone their calculation,
+
+114
+00:08:38,528 --> 00:08:43,738
+although it shows in one small case how
+such a result can come from the method.
+
+115
+00:08:45,928 --> 00:08:48,778
+The clock now becomes a tool for counting,
+
+116
+00:08:49,128 --> 00:08:52,348
+because the paper specifies
+the size of a diamond
+
+117
+00:08:52,348 --> 00:08:55,238
+by a limit that its reading
+may not exceed.
+
+118
+00:08:56,428 --> 00:09:00,448
+A bigger rim means a longer
+wall and a later reading,
+
+119
+00:09:00,448 --> 00:09:03,208
+so the limit caps the size of the diamond,
+
+120
+00:09:03,208 --> 00:09:06,658
+and whatever is left over
+is an allowance for waves.
+
+121
+00:09:07,888 --> 00:09:11,688
+Every graviton on the wall
+spends part of that allowance,
+
+122
+00:09:11,688 --> 00:09:14,568
+because waves only push the reading later,
+
+123
+00:09:14,568 --> 00:09:17,798
+and fine ripples spend more
+of it than gentle ones.
+
+124
+00:09:18,948 --> 00:09:23,008
+Only so many kinds of graviton
+are cheap enough to fit,
+
+125
+00:09:23,008 --> 00:09:29,128
+and only so many of each, so the possible
+arrangements can be listed one by one,
+
+126
+00:09:29,128 --> 00:09:32,118
+each being one distinct
+state of the diamond.
+
+127
+00:09:33,288 --> 00:09:38,038
+This is only a sketch, and the paper's
+own argument takes a different route,
+
+128
+00:09:38,448 --> 00:09:44,198
+yet its conclusion is that a large diamond
+has a finite number of distinct states.
+
+129
+00:09:45,428 --> 00:09:49,228
+The author contrasts this
+with a simpler model universe
+
+130
+00:09:49,228 --> 00:09:54,848
+that has a single dimension of space,
+where gravitational waves do not exist
+
+131
+00:09:54,848 --> 00:09:58,958
+and the matter inside a region
+leaves its clock unchanged.
+
+132
+00:10:00,328 --> 00:10:05,718
+There, matter can be arranged in endlessly
+many ways under the same limit,
+
+133
+00:10:06,188 --> 00:10:08,658
+so the count of states never ends.
+
+134
+00:10:09,948 --> 00:10:15,048
+The paper concludes that the tie between
+gravitational waves and the clock
+
+135
+00:10:15,048 --> 00:10:18,378
+is what keeps the count
+finite in four dimensions.
+
+136
+00:10:20,648 --> 00:10:24,747
+A finite count of states can
+be compared with black holes,
+
+137
+00:10:24,747 --> 00:10:28,307
+which Bekenstein and Hawking
+showed to have an entropy,
+
+138
+00:10:28,307 --> 00:10:31,698
+a measure of how many hidden
+arrangements they could be in.
+
+139
+00:10:32,968 --> 00:10:38,768
+Their formula sets it equal to one quarter
+of the area of the black hole's surface,
+
+140
+00:10:38,768 --> 00:10:41,998
+counted in a unit built
+from the constants of nature.
+
+141
+00:10:43,288 --> 00:10:49,428
+The paper places the rim of a diamond on
+that surface, where light trying to escape
+
+142
+00:10:49,428 --> 00:10:53,518
+hangs in place, and sums over
+the states of the diamond.
+
+143
+00:10:54,748 --> 00:10:58,978
+Each state enters with a weight
+set by the area of the rim,
+
+144
+00:10:59,388 --> 00:11:04,288
+and the main part of the answer
+is that same area divided by four,
+
+145
+00:11:04,288 --> 00:11:06,578
+as Bekenstein and Hawking found.
+
+146
+00:11:07,928 --> 00:11:13,258
+The answer also carries a small correction
+containing one specific fraction,
+
+147
+00:11:13,628 --> 00:11:16,668
+which, counted under matching conditions,
+
+148
+00:11:16,668 --> 00:11:21,758
+equals the one Ashoke Sen calculated
+years earlier by a different route.
+
+149
+00:11:23,028 --> 00:11:26,708
+Agreement of that kind
+cannot prove the proposal,
+
+150
+00:11:26,708 --> 00:11:29,488
+although, if the calculation holds up,
+
+151
+00:11:29,488 --> 00:11:34,578
+it shows the framework reproducing
+results that physicists already trust.
+
+152
+00:11:36,648 --> 00:11:41,238
+A theory of quantum gravity must
+also give back the world we know,
+
+153
+00:11:41,708 --> 00:11:45,388
+and when the patterns held
+at once differ only slightly,
+
+154
+00:11:45,388 --> 00:11:50,718
+so that neighbouring diamonds agree,
+the paper recovers Einstein's equations.
+
+155
+00:11:51,928 --> 00:11:55,218
+How far to trust all this
+is a separate question,
+
+156
+00:11:55,588 --> 00:12:00,668
+because the paper is only days old
+and has not yet been through peer review
+
+157
+00:12:00,668 --> 00:12:03,558
+or independent checking
+by other physicists.
+
+158
+00:12:04,768 --> 00:12:09,308
+It describes gravity with no
+matter in it, it offers some key
+
+159
+00:12:09,308 --> 00:12:12,858
+steps as strong evidence
+that falls short of proof,
+
+160
+00:12:13,208 --> 00:12:17,138
+and it makes no prediction
+that an experiment could test today.
+
+161
+00:12:18,308 --> 00:12:23,388
+The author also writes that several of
+its calculations and proofs were developed
+
+162
+00:12:23,388 --> 00:12:28,108
+over many months in collaboration
+with an artificial intelligence,
+
+163
+00:12:28,108 --> 00:12:34,578
+a model called GPT-6 Astra,
+with computing time provided by OpenAI.
+
+164
+00:12:36,028 --> 00:12:37,448
+Whatever the verdict,
+
+165
+00:12:37,448 --> 00:12:42,938
+the proposal describes a spacetime
+assembled from regions bounded by light,
+
+166
+00:12:43,408 --> 00:12:49,598
+each with its own clock, and each able
+to hold only what that clock allows.

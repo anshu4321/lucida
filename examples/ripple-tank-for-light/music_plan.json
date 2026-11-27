@@ -1,0 +1,212 @@
+{
+ "duration": 311.14,
+ "out": "audio",
+ "level_lufs": -19,
+ "global": [
+  "gentle, luminous ambient score for an explainer film about light waves, ripples and the microscope",
+  "soft felt piano and warm analog pads, glassy celesta and soft mallets playing gently rippling arpeggios, occasional soft sustained strings",
+  "calm, curious and full of quiet wonder",
+  "in D major, around 72 bpm",
+  "sparse and spacious so a narrator can speak clearly over it",
+  "instrumental, continuous, high production value"
+ ],
+ "negative": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "spoken word",
+  "choir",
+  "drums",
+  "heavy percussion",
+  "epic trailer hits",
+  "distortion",
+  "lo-fi hip hop beat",
+  "dubstep",
+  "aggressive",
+  "brass fanfare",
+  "glitch",
+  "harsh synth leads",
+  "long silence",
+  "breakdown"
+ ],
+ "cues": [
+  {
+   "id": "m1_waves",
+   "t0": 0.0,
+   "fade_in": 0.02,
+   "fade_out": 2.0,
+   "sections": [
+    {
+     "name": "ripple tank",
+     "until": 12.72,
+     "styles": [
+      "a gently rolling arpeggio on glassy mallets and felt piano, like ripples spreading across water",
+      "warm, curious, unhurried"
+     ]
+    },
+    {
+     "name": "too fast to see",
+     "until": 25.18,
+     "styles": [
+      "a soft, fast shimmering tremolo of high celesta notes over the warm pad, a sense of something far too quick to follow",
+      "bright, delicate"
+     ]
+    },
+    {
+     "name": "the average",
+     "until": 38.44,
+     "styles": [
+      "the shimmer dissolves into one soft sustained chord, still and blurred",
+      "a little wistful"
+     ]
+    },
+    {
+     "name": "calculated",
+     "until": 50.58,
+     "styles": [
+      "sparse thoughtful felt piano notes over a low pad",
+      "contemplative"
+     ]
+    },
+    {
+     "name": "title",
+     "until": 70.72,
+     "styles": [
+      "the rippling arpeggio returns and blooms with soft strings, warm and open, then settles into a calm pad",
+      "a title card, quietly hopeful"
+     ]
+    },
+    {
+     "name": "interference",
+     "until": 109.54,
+     "styles": [
+      "two interlocking soft piano lines that meet and part, clear and gently playful",
+      "inquisitive, clear"
+     ]
+    },
+    {
+     "name": "the instrument",
+     "until": 137.5,
+     "styles": [
+      "a steady, precise pulse of light arpeggios with soft mallets, like an instrument being assembled piece by piece",
+      "methodical, focused"
+     ]
+    },
+    {
+     "name": "locked together",
+     "until": 162.08,
+     "styles": [
+      "calm, steady warm chords that settle and resolve",
+      "reassuring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2_flake",
+   "t0": 149.38,
+   "fade_in": 0.9,
+   "fade_out": 1.6,
+   "sections": [
+    {
+     "name": "dark shape",
+     "until": 166.3,
+     "styles": [
+      "a low, mysterious warm pad with a single sustained piano note",
+      "hushed anticipation"
+     ]
+    },
+    {
+     "name": "the field moves",
+     "until": 179.8,
+     "styles": [
+      "shimmering arpeggios bloom over soft strings, the wave finally seen",
+      "the emotional high point, graceful wonder, still gentle"
+     ]
+    },
+    {
+     "name": "phase",
+     "until": 196.62,
+     "styles": [
+      "crisp, clear celesta outlines over the pad, precise and bright",
+      "clarity"
+     ]
+    },
+    {
+     "name": "ripples",
+     "until": 208.68,
+     "styles": [
+      "soft rippling piano figures spreading outward, light and airy",
+      "delicate"
+     ]
+    },
+    {
+     "name": "standing waves",
+     "until": 220.5,
+     "styles": [
+      "a calm repeating symmetric figure that stays in place, gently rocking",
+      "still, balanced"
+     ]
+    },
+    {
+     "name": "late arrival",
+     "until": 245.16,
+     "styles": [
+      "patient notes entering one after another, a slow gentle build that arrives late",
+      "anticipation"
+     ]
+    }
+   ],
+   "head": 1.38
+  },
+  {
+   "id": "m3_surprise",
+   "t0": 232.46,
+   "fade_in": 0.9,
+   "fade_out": 3.0,
+   "sections": [
+    {
+     "name": "the surprise",
+     "until": 246.74,
+     "styles": [
+      "an unexpected soft harmonic shift to a suspended chord, glassy and intriguing, never ominous",
+      "puzzled curiosity"
+     ]
+    },
+    {
+     "name": "ruling out",
+     "until": 261.84,
+     "styles": [
+      "careful, thoughtful sparse piano over a low pad",
+      "considered"
+     ]
+    },
+    {
+     "name": "open question",
+     "until": 278.18,
+     "styles": [
+      "open, unresolved celesta phrases over soft strings, inquisitive",
+      "an honest open question"
+     ]
+    },
+    {
+     "name": "field lines",
+     "until": 290.8,
+     "styles": [
+      "flowing legato lines on strings and piano, gently moving",
+      "warm, flowing"
+     ]
+    },
+    {
+     "name": "a ripple tank of light",
+     "until": 319.14,
+     "styles": [
+      "the opening rippling arpeggio returns, full and warm with soft strings, rising gently to a warm resolution",
+      "resolving to a final chord that rings out and fades slowly"
+     ]
+    }
+   ],
+   "head": 0.77
+  }
+ ]
+}

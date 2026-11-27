@@ -1,0 +1,11443 @@
+{
+ "duration": 779.62,
+ "voice": "James",
+ "estimated": false,
+ "lines": [
+  {
+   "id": "A1",
+   "act": "open",
+   "start": 1.2,
+   "speech": [
+    1.2,
+    10.24
+   ],
+   "text": "When a lamp flashes in the dark, its light spreads outward in every direction at the same speed, like a ripple crossing a pond.",
+   "words": [
+    {
+     "w": "When",
+     "t0": 1.2,
+     "t1": 1.36,
+     "key": "when"
+    },
+    {
+     "w": "a",
+     "t0": 1.44,
+     "t1": 1.48,
+     "key": "a"
+    },
+    {
+     "w": "lamp",
+     "t0": 1.52,
+     "t1": 1.84,
+     "key": "lamp"
+    },
+    {
+     "w": "flashes",
+     "t0": 1.92,
+     "t1": 2.4,
+     "key": "flashes"
+    },
+    {
+     "w": "in",
+     "t0": 2.44,
+     "t1": 2.48,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 2.56,
+     "t1": 2.64,
+     "key": "the"
+    },
+    {
+     "w": "dark,",
+     "t0": 2.72,
+     "t1": 3.52,
+     "key": "dark"
+    },
+    {
+     "w": "its",
+     "t0": 3.64,
+     "t1": 3.76,
+     "key": "its"
+    },
+    {
+     "w": "light",
+     "t0": 3.84,
+     "t1": 4.08,
+     "key": "light"
+    },
+    {
+     "w": "spreads",
+     "t0": 4.16,
+     "t1": 4.56,
+     "key": "spreads"
+    },
+    {
+     "w": "outward",
+     "t0": 4.64,
+     "t1": 5.12,
+     "key": "outward"
+    },
+    {
+     "w": "in",
+     "t0": 5.28,
+     "t1": 5.44,
+     "key": "in"
+    },
+    {
+     "w": "every",
+     "t0": 5.52,
+     "t1": 5.76,
+     "key": "every"
+    },
+    {
+     "w": "direction",
+     "t0": 5.84,
+     "t1": 6.48,
+     "key": "direction"
+    },
+    {
+     "w": "at",
+     "t0": 6.56,
+     "t1": 6.64,
+     "key": "at"
+    },
+    {
+     "w": "the",
+     "t0": 6.72,
+     "t1": 6.8,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 6.88,
+     "t1": 7.12,
+     "key": "same"
+    },
+    {
+     "w": "speed,",
+     "t0": 7.2,
+     "t1": 8.16,
+     "key": "speed"
+    },
+    {
+     "w": "like",
+     "t0": 8.24,
+     "t1": 8.32,
+     "key": "like"
+    },
+    {
+     "w": "a",
+     "t0": 8.4,
+     "t1": 8.48,
+     "key": "a"
+    },
+    {
+     "w": "ripple",
+     "t0": 8.56,
+     "t1": 8.96,
+     "key": "ripple"
+    },
+    {
+     "w": "crossing",
+     "t0": 9.04,
+     "t1": 9.36,
+     "key": "crossing"
+    },
+    {
+     "w": "a",
+     "t0": 9.44,
+     "t1": 9.52,
+     "key": "a"
+    },
+    {
+     "w": "pond.",
+     "t0": 9.72,
+     "t1": 10.24,
+     "key": "pond"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "act": "open",
+   "start": 10.94,
+   "speech": [
+    10.94,
+    25.1
+   ],
+   "text": "If we stack those snapshots with time running upward, the spreading ring traces out a cone in spacetime, and since nothing outruns light, nothing that happens at the flash can get outside it.",
+   "words": [
+    {
+     "w": "If",
+     "t0": 10.94,
+     "t1": 11.1,
+     "key": "if"
+    },
+    {
+     "w": "we",
+     "t0": 11.22,
+     "t1": 11.34,
+     "key": "we"
+    },
+    {
+     "w": "stack",
+     "t0": 11.42,
+     "t1": 11.74,
+     "key": "stack"
+    },
+    {
+     "w": "those",
+     "t0": 11.86,
+     "t1": 11.98,
+     "key": "those"
+    },
+    {
+     "w": "snapshots",
+     "t0": 12.06,
+     "t1": 12.78,
+     "key": "snapshots"
+    },
+    {
+     "w": "with",
+     "t0": 12.86,
+     "t1": 13.02,
+     "key": "with"
+    },
+    {
+     "w": "time",
+     "t0": 13.1,
+     "t1": 13.42,
+     "key": "time"
+    },
+    {
+     "w": "running",
+     "t0": 13.5,
+     "t1": 13.82,
+     "key": "running"
+    },
+    {
+     "w": "upward,",
+     "t0": 13.9,
+     "t1": 14.833,
+     "key": "upward"
+    },
+    {
+     "w": "the",
+     "t0": 14.887,
+     "t1": 14.94,
+     "key": "the"
+    },
+    {
+     "w": "spreading",
+     "t0": 15.02,
+     "t1": 15.42,
+     "key": "spreading"
+    },
+    {
+     "w": "ring",
+     "t0": 15.5,
+     "t1": 15.82,
+     "key": "ring"
+    },
+    {
+     "w": "traces",
+     "t0": 15.9,
+     "t1": 16.3,
+     "key": "traces"
+    },
+    {
+     "w": "out",
+     "t0": 16.38,
+     "t1": 16.54,
+     "key": "out"
+    },
+    {
+     "w": "a",
+     "t0": 16.62,
+     "t1": 16.7,
+     "key": "a"
+    },
+    {
+     "w": "cone",
+     "t0": 16.78,
+     "t1": 17.18,
+     "key": "cone"
+    },
+    {
+     "w": "in",
+     "t0": 17.26,
+     "t1": 17.42,
+     "key": "in"
+    },
+    {
+     "w": "spacetime,",
+     "t0": 17.5,
+     "t1": 18.673,
+     "key": "spacetime"
+    },
+    {
+     "w": "and",
+     "t0": 18.727,
+     "t1": 18.78,
+     "key": "and"
+    },
+    {
+     "w": "since",
+     "t0": 18.86,
+     "t1": 19.1,
+     "key": "since"
+    },
+    {
+     "w": "nothing",
+     "t0": 19.26,
+     "t1": 19.66,
+     "key": "nothing"
+    },
+    {
+     "w": "outruns",
+     "t0": 19.74,
+     "t1": 20.22,
+     "key": "outruns"
+    },
+    {
+     "w": "light,",
+     "t0": 20.3,
+     "t1": 21.18,
+     "key": "light"
+    },
+    {
+     "w": "nothing",
+     "t0": 21.26,
+     "t1": 21.58,
+     "key": "nothing"
+    },
+    {
+     "w": "that",
+     "t0": 21.66,
+     "t1": 21.74,
+     "key": "that"
+    },
+    {
+     "w": "happens",
+     "t0": 21.82,
+     "t1": 22.14,
+     "key": "happens"
+    },
+    {
+     "w": "at",
+     "t0": 22.22,
+     "t1": 22.3,
+     "key": "at"
+    },
+    {
+     "w": "the",
+     "t0": 22.38,
+     "t1": 22.46,
+     "key": "the"
+    },
+    {
+     "w": "flash",
+     "t0": 22.54,
+     "t1": 23.1,
+     "key": "flash"
+    },
+    {
+     "w": "can",
+     "t0": 23.22,
+     "t1": 23.34,
+     "key": "can"
+    },
+    {
+     "w": "get",
+     "t0": 23.42,
+     "t1": 23.5,
+     "key": "get"
+    },
+    {
+     "w": "outside",
+     "t0": 23.58,
+     "t1": 24.06,
+     "key": "outside"
+    },
+    {
+     "w": "it.",
+     "t0": 24.14,
+     "t1": 25.1,
+     "key": "it"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "act": "open",
+   "start": 25.8,
+   "speech": [
+    25.8,
+    38.76
+   ],
+   "text": "Einstein's theory of gravity is about these cones, because near a heavy body they lean inward, and an object released from rest falls the way they lean, toward that body.",
+   "words": [
+    {
+     "w": "Einstein's",
+     "t0": 25.8,
+     "t1": 26.52,
+     "key": "einstein's"
+    },
+    {
+     "w": "theory",
+     "t0": 26.72,
+     "t1": 26.92,
+     "key": "theory"
+    },
+    {
+     "w": "of",
+     "t0": 27.0,
+     "t1": 27.08,
+     "key": "of"
+    },
+    {
+     "w": "gravity",
+     "t0": 27.16,
+     "t1": 27.8,
+     "key": "gravity"
+    },
+    {
+     "w": "is",
+     "t0": 27.88,
+     "t1": 27.96,
+     "key": "is"
+    },
+    {
+     "w": "about",
+     "t0": 28.12,
+     "t1": 28.44,
+     "key": "about"
+    },
+    {
+     "w": "these",
+     "t0": 28.56,
+     "t1": 28.68,
+     "key": "these"
+    },
+    {
+     "w": "cones,",
+     "t0": 28.76,
+     "t1": 29.68,
+     "key": "cones"
+    },
+    {
+     "w": "because",
+     "t0": 29.72,
+     "t1": 30.04,
+     "key": "because"
+    },
+    {
+     "w": "near",
+     "t0": 30.12,
+     "t1": 30.28,
+     "key": "near"
+    },
+    {
+     "w": "a",
+     "t0": 30.44,
+     "t1": 30.547,
+     "key": "a"
+    },
+    {
+     "w": "heavy",
+     "t0": 30.653,
+     "t1": 30.76,
+     "key": "heavy"
+    },
+    {
+     "w": "body",
+     "t0": 30.84,
+     "t1": 31.32,
+     "key": "body"
+    },
+    {
+     "w": "they",
+     "t0": 31.4,
+     "t1": 31.56,
+     "key": "they"
+    },
+    {
+     "w": "lean",
+     "t0": 31.64,
+     "t1": 31.96,
+     "key": "lean"
+    },
+    {
+     "w": "inward,",
+     "t0": 32.04,
+     "t1": 32.867,
+     "key": "inward"
+    },
+    {
+     "w": "and",
+     "t0": 32.893,
+     "t1": 32.92,
+     "key": "and"
+    },
+    {
+     "w": "an",
+     "t0": 33.0,
+     "t1": 33.16,
+     "key": "an"
+    },
+    {
+     "w": "object",
+     "t0": 33.24,
+     "t1": 33.64,
+     "key": "object"
+    },
+    {
+     "w": "released",
+     "t0": 33.88,
+     "t1": 34.12,
+     "key": "released"
+    },
+    {
+     "w": "from",
+     "t0": 34.24,
+     "t1": 34.36,
+     "key": "from"
+    },
+    {
+     "w": "rest",
+     "t0": 34.44,
+     "t1": 35.0,
+     "key": "rest"
+    },
+    {
+     "w": "falls",
+     "t0": 35.08,
+     "t1": 35.48,
+     "key": "falls"
+    },
+    {
+     "w": "the",
+     "t0": 35.56,
+     "t1": 35.64,
+     "key": "the"
+    },
+    {
+     "w": "way",
+     "t0": 35.72,
+     "t1": 35.88,
+     "key": "way"
+    },
+    {
+     "w": "they",
+     "t0": 35.96,
+     "t1": 36.12,
+     "key": "they"
+    },
+    {
+     "w": "lean,",
+     "t0": 36.2,
+     "t1": 36.88,
+     "key": "lean"
+    },
+    {
+     "w": "toward",
+     "t0": 36.92,
+     "t1": 37.32,
+     "key": "toward"
+    },
+    {
+     "w": "that",
+     "t0": 37.4,
+     "t1": 37.56,
+     "key": "that"
+    },
+    {
+     "w": "body.",
+     "t0": 37.64,
+     "t1": 38.76,
+     "key": "body"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "act": "open",
+   "start": 39.46,
+   "speech": [
+    39.46,
+    47.06
+   ],
+   "text": "Quantum theory, which governs everything else in nature, allows a thing to be in many arrangements at once.",
+   "words": [
+    {
+     "w": "Quantum",
+     "t0": 39.46,
+     "t1": 39.94,
+     "key": "quantum"
+    },
+    {
+     "w": "theory,",
+     "t0": 40.02,
+     "t1": 40.66,
+     "key": "theory"
+    },
+    {
+     "w": "which",
+     "t0": 40.78,
+     "t1": 40.9,
+     "key": "which"
+    },
+    {
+     "w": "governs",
+     "t0": 40.98,
+     "t1": 41.38,
+     "key": "governs"
+    },
+    {
+     "w": "everything",
+     "t0": 41.46,
+     "t1": 41.86,
+     "key": "everything"
+    },
+    {
+     "w": "else",
+     "t0": 42.02,
+     "t1": 42.18,
+     "key": "else"
+    },
+    {
+     "w": "in",
+     "t0": 42.26,
+     "t1": 42.34,
+     "key": "in"
+    },
+    {
+     "w": "nature,",
+     "t0": 42.42,
+     "t1": 43.3,
+     "key": "nature"
+    },
+    {
+     "w": "allows",
+     "t0": 43.38,
+     "t1": 43.78,
+     "key": "allows"
+    },
+    {
+     "w": "a",
+     "t0": 43.86,
+     "t1": 43.94,
+     "key": "a"
+    },
+    {
+     "w": "thing",
+     "t0": 44.06,
+     "t1": 44.18,
+     "key": "thing"
+    },
+    {
+     "w": "to",
+     "t0": 44.26,
+     "t1": 44.34,
+     "key": "to"
+    },
+    {
+     "w": "be",
+     "t0": 44.42,
+     "t1": 44.5,
+     "key": "be"
+    },
+    {
+     "w": "in",
+     "t0": 44.62,
+     "t1": 44.74,
+     "key": "in"
+    },
+    {
+     "w": "many",
+     "t0": 44.82,
+     "t1": 45.06,
+     "key": "many"
+    },
+    {
+     "w": "arrangements",
+     "t0": 45.14,
+     "t1": 45.7,
+     "key": "arrangements"
+    },
+    {
+     "w": "at",
+     "t0": 45.78,
+     "t1": 45.86,
+     "key": "at"
+    },
+    {
+     "w": "once.",
+     "t0": 45.94,
+     "t1": 47.06,
+     "key": "once"
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "act": "open",
+   "start": 47.76,
+   "speech": [
+    47.76,
+    60.48
+   ],
+   "text": "Physicists expect the inside of a black hole and the beginning of the universe to require the same of the cones, and after most of a century no agreed theory allows it.",
+   "words": [
+    {
+     "w": "Physicists",
+     "t0": 47.76,
+     "t1": 48.48,
+     "key": "physicists"
+    },
+    {
+     "w": "expect",
+     "t0": 48.76,
+     "t1": 49.04,
+     "key": "expect"
+    },
+    {
+     "w": "the",
+     "t0": 49.16,
+     "t1": 49.28,
+     "key": "the"
+    },
+    {
+     "w": "inside",
+     "t0": 49.36,
+     "t1": 49.84,
+     "key": "inside"
+    },
+    {
+     "w": "of",
+     "t0": 49.88,
+     "t1": 49.92,
+     "key": "of"
+    },
+    {
+     "w": "a",
+     "t0": 50.0,
+     "t1": 50.08,
+     "key": "a"
+    },
+    {
+     "w": "black",
+     "t0": 50.24,
+     "t1": 50.4,
+     "key": "black"
+    },
+    {
+     "w": "hole",
+     "t0": 50.48,
+     "t1": 51.04,
+     "key": "hole"
+    },
+    {
+     "w": "and",
+     "t0": 51.12,
+     "t1": 51.2,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 51.24,
+     "t1": 51.28,
+     "key": "the"
+    },
+    {
+     "w": "beginning",
+     "t0": 51.44,
+     "t1": 51.76,
+     "key": "beginning"
+    },
+    {
+     "w": "of",
+     "t0": 51.8,
+     "t1": 51.84,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 51.92,
+     "t1": 52.08,
+     "key": "the"
+    },
+    {
+     "w": "universe",
+     "t0": 52.16,
+     "t1": 52.96,
+     "key": "universe"
+    },
+    {
+     "w": "to",
+     "t0": 53.04,
+     "t1": 53.12,
+     "key": "to"
+    },
+    {
+     "w": "require",
+     "t0": 53.36,
+     "t1": 53.6,
+     "key": "require"
+    },
+    {
+     "w": "the",
+     "t0": 53.68,
+     "t1": 53.76,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 53.84,
+     "t1": 54.08,
+     "key": "same"
+    },
+    {
+     "w": "of",
+     "t0": 54.16,
+     "t1": 54.24,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 54.32,
+     "t1": 54.4,
+     "key": "the"
+    },
+    {
+     "w": "cones,",
+     "t0": 54.56,
+     "t1": 55.573,
+     "key": "cones"
+    },
+    {
+     "w": "and",
+     "t0": 55.707,
+     "t1": 55.84,
+     "key": "and"
+    },
+    {
+     "w": "after",
+     "t0": 56.0,
+     "t1": 56.32,
+     "key": "after"
+    },
+    {
+     "w": "most",
+     "t0": 56.44,
+     "t1": 56.56,
+     "key": "most"
+    },
+    {
+     "w": "of",
+     "t0": 56.64,
+     "t1": 56.68,
+     "key": "of"
+    },
+    {
+     "w": "a",
+     "t0": 56.72,
+     "t1": 56.8,
+     "key": "a"
+    },
+    {
+     "w": "century",
+     "t0": 56.88,
+     "t1": 57.76,
+     "key": "century"
+    },
+    {
+     "w": "no",
+     "t0": 57.92,
+     "t1": 58.08,
+     "key": "no"
+    },
+    {
+     "w": "agreed",
+     "t0": 58.2,
+     "t1": 58.64,
+     "key": "agreed"
+    },
+    {
+     "w": "theory",
+     "t0": 58.84,
+     "t1": 59.04,
+     "key": "theory"
+    },
+    {
+     "w": "allows",
+     "t0": 59.12,
+     "t1": 59.52,
+     "key": "allows"
+    },
+    {
+     "w": "it.",
+     "t0": 59.96,
+     "t1": 60.48,
+     "key": "it"
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "act": "open",
+   "start": 61.18,
+   "speech": [
+    61.18,
+    75.5
+   ],
+   "text": "A physicist at Stanford, Venkatesa Chandrasekaran, has now posted a proposal for such a theory, built from light cones, and this film explains what it claims and how its argument runs.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 61.18,
+     "t1": 61.26,
+     "key": "a"
+    },
+    {
+     "w": "physicist",
+     "t0": 61.34,
+     "t1": 61.9,
+     "key": "physicist"
+    },
+    {
+     "w": "at",
+     "t0": 61.98,
+     "t1": 62.06,
+     "key": "at"
+    },
+    {
+     "w": "Stanford,",
+     "t0": 62.14,
+     "t1": 63.1,
+     "key": "stanford"
+    },
+    {
+     "w": "Venkatesa",
+     "t0": 63.18,
+     "t1": 63.9,
+     "key": "venkatesa"
+    },
+    {
+     "w": "Chandrasekaran,",
+     "t0": 63.98,
+     "t1": 65.3,
+     "key": "chandrasekaran"
+    },
+    {
+     "w": "has",
+     "t0": 65.34,
+     "t1": 65.5,
+     "key": "has"
+    },
+    {
+     "w": "now",
+     "t0": 65.58,
+     "t1": 65.82,
+     "key": "now"
+    },
+    {
+     "w": "posted",
+     "t0": 66.02,
+     "t1": 66.22,
+     "key": "posted"
+    },
+    {
+     "w": "a",
+     "t0": 66.3,
+     "t1": 66.34,
+     "key": "a"
+    },
+    {
+     "w": "proposal",
+     "t0": 66.38,
+     "t1": 67.02,
+     "key": "proposal"
+    },
+    {
+     "w": "for",
+     "t0": 67.1,
+     "t1": 67.18,
+     "key": "for"
+    },
+    {
+     "w": "such",
+     "t0": 67.26,
+     "t1": 67.42,
+     "key": "such"
+    },
+    {
+     "w": "a",
+     "t0": 67.46,
+     "t1": 67.5,
+     "key": "a"
+    },
+    {
+     "w": "theory,",
+     "t0": 67.58,
+     "t1": 68.42,
+     "key": "theory"
+    },
+    {
+     "w": "built",
+     "t0": 68.46,
+     "t1": 68.78,
+     "key": "built"
+    },
+    {
+     "w": "from",
+     "t0": 68.86,
+     "t1": 69.02,
+     "key": "from"
+    },
+    {
+     "w": "light",
+     "t0": 69.1,
+     "t1": 69.34,
+     "key": "light"
+    },
+    {
+     "w": "cones,",
+     "t0": 69.42,
+     "t1": 70.42,
+     "key": "cones"
+    },
+    {
+     "w": "and",
+     "t0": 70.46,
+     "t1": 70.54,
+     "key": "and"
+    },
+    {
+     "w": "this",
+     "t0": 70.62,
+     "t1": 70.86,
+     "key": "this"
+    },
+    {
+     "w": "film",
+     "t0": 71.06,
+     "t1": 71.26,
+     "key": "film"
+    },
+    {
+     "w": "explains",
+     "t0": 71.34,
+     "t1": 71.98,
+     "key": "explains"
+    },
+    {
+     "w": "what",
+     "t0": 72.06,
+     "t1": 72.14,
+     "key": "what"
+    },
+    {
+     "w": "it",
+     "t0": 72.22,
+     "t1": 72.3,
+     "key": "it"
+    },
+    {
+     "w": "claims",
+     "t0": 72.38,
+     "t1": 73.1,
+     "key": "claims"
+    },
+    {
+     "w": "and",
+     "t0": 73.18,
+     "t1": 73.34,
+     "key": "and"
+    },
+    {
+     "w": "how",
+     "t0": 73.42,
+     "t1": 73.5,
+     "key": "how"
+    },
+    {
+     "w": "its",
+     "t0": 73.58,
+     "t1": 73.74,
+     "key": "its"
+    },
+    {
+     "w": "argument",
+     "t0": 73.82,
+     "t1": 74.3,
+     "key": "argument"
+    },
+    {
+     "w": "runs.",
+     "t0": 74.86,
+     "t1": 75.5,
+     "key": "runs"
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "act": "problem",
+   "start": 78.6,
+   "speech": [
+    78.6,
+    89.8
+   ],
+   "text": "In quantum theory, every way that something could happen is given a small arrow, and to find the chance of an outcome we lay those arrows tip to tail.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 78.6,
+     "t1": 78.68,
+     "key": "in"
+    },
+    {
+     "w": "quantum",
+     "t0": 78.84,
+     "t1": 79.16,
+     "key": "quantum"
+    },
+    {
+     "w": "theory,",
+     "t0": 79.32,
+     "t1": 80.12,
+     "key": "theory"
+    },
+    {
+     "w": "every",
+     "t0": 80.2,
+     "t1": 80.52,
+     "key": "every"
+    },
+    {
+     "w": "way",
+     "t0": 80.64,
+     "t1": 80.76,
+     "key": "way"
+    },
+    {
+     "w": "that",
+     "t0": 80.84,
+     "t1": 81.0,
+     "key": "that"
+    },
+    {
+     "w": "something",
+     "t0": 81.08,
+     "t1": 81.48,
+     "key": "something"
+    },
+    {
+     "w": "could",
+     "t0": 81.56,
+     "t1": 81.8,
+     "key": "could"
+    },
+    {
+     "w": "happen",
+     "t0": 81.84,
+     "t1": 82.44,
+     "key": "happen"
+    },
+    {
+     "w": "is",
+     "t0": 82.52,
+     "t1": 82.68,
+     "key": "is"
+    },
+    {
+     "w": "given",
+     "t0": 82.84,
+     "t1": 83.0,
+     "key": "given"
+    },
+    {
+     "w": "a",
+     "t0": 83.08,
+     "t1": 83.24,
+     "key": "a"
+    },
+    {
+     "w": "small",
+     "t0": 83.32,
+     "t1": 83.72,
+     "key": "small"
+    },
+    {
+     "w": "arrow,",
+     "t0": 83.8,
+     "t1": 84.653,
+     "key": "arrow"
+    },
+    {
+     "w": "and",
+     "t0": 84.707,
+     "t1": 84.76,
+     "key": "and"
+    },
+    {
+     "w": "to",
+     "t0": 84.84,
+     "t1": 84.92,
+     "key": "to"
+    },
+    {
+     "w": "find",
+     "t0": 85.0,
+     "t1": 85.24,
+     "key": "find"
+    },
+    {
+     "w": "the",
+     "t0": 85.32,
+     "t1": 85.4,
+     "key": "the"
+    },
+    {
+     "w": "chance",
+     "t0": 85.48,
+     "t1": 85.8,
+     "key": "chance"
+    },
+    {
+     "w": "of",
+     "t0": 85.84,
+     "t1": 85.88,
+     "key": "of"
+    },
+    {
+     "w": "an",
+     "t0": 85.96,
+     "t1": 86.04,
+     "key": "an"
+    },
+    {
+     "w": "outcome",
+     "t0": 86.44,
+     "t1": 86.84,
+     "key": "outcome"
+    },
+    {
+     "w": "we",
+     "t0": 87.0,
+     "t1": 87.16,
+     "key": "we"
+    },
+    {
+     "w": "lay",
+     "t0": 87.28,
+     "t1": 87.4,
+     "key": "lay"
+    },
+    {
+     "w": "those",
+     "t0": 87.48,
+     "t1": 87.72,
+     "key": "those"
+    },
+    {
+     "w": "arrows",
+     "t0": 87.8,
+     "t1": 88.28,
+     "key": "arrows"
+    },
+    {
+     "w": "tip",
+     "t0": 88.36,
+     "t1": 88.6,
+     "key": "tip"
+    },
+    {
+     "w": "to",
+     "t0": 88.68,
+     "t1": 88.76,
+     "key": "to"
+    },
+    {
+     "w": "tail.",
+     "t0": 88.84,
+     "t1": 89.8,
+     "key": "tail"
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "act": "problem",
+   "start": 90.5,
+   "speech": [
+    90.5,
+    103.14
+   ],
+   "text": "When the arrows point every which way they cancel, and the outcome almost never occurs, whereas when they line up the total is long and the outcome is likely.",
+   "words": [
+    {
+     "w": "When",
+     "t0": 90.5,
+     "t1": 90.66,
+     "key": "when"
+    },
+    {
+     "w": "the",
+     "t0": 90.74,
+     "t1": 90.82,
+     "key": "the"
+    },
+    {
+     "w": "arrows",
+     "t0": 90.9,
+     "t1": 91.3,
+     "key": "arrows"
+    },
+    {
+     "w": "point",
+     "t0": 91.38,
+     "t1": 91.7,
+     "key": "point"
+    },
+    {
+     "w": "every",
+     "t0": 91.78,
+     "t1": 92.1,
+     "key": "every"
+    },
+    {
+     "w": "which",
+     "t0": 92.18,
+     "t1": 92.42,
+     "key": "which"
+    },
+    {
+     "w": "way",
+     "t0": 92.7,
+     "t1": 92.98,
+     "key": "way"
+    },
+    {
+     "w": "they",
+     "t0": 93.06,
+     "t1": 93.22,
+     "key": "they"
+    },
+    {
+     "w": "cancel,",
+     "t0": 93.7,
+     "t1": 94.207,
+     "key": "cancel"
+    },
+    {
+     "w": "and",
+     "t0": 94.233,
+     "t1": 94.26,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 94.34,
+     "t1": 94.42,
+     "key": "the"
+    },
+    {
+     "w": "outcome",
+     "t0": 94.5,
+     "t1": 94.98,
+     "key": "outcome"
+    },
+    {
+     "w": "almost",
+     "t0": 95.06,
+     "t1": 95.54,
+     "key": "almost"
+    },
+    {
+     "w": "never",
+     "t0": 95.62,
+     "t1": 95.94,
+     "key": "never"
+    },
+    {
+     "w": "occurs,",
+     "t0": 96.06,
+     "t1": 97.26,
+     "key": "occurs"
+    },
+    {
+     "w": "whereas",
+     "t0": 97.3,
+     "t1": 97.86,
+     "key": "whereas"
+    },
+    {
+     "w": "when",
+     "t0": 97.94,
+     "t1": 98.02,
+     "key": "when"
+    },
+    {
+     "w": "they",
+     "t0": 98.1,
+     "t1": 98.18,
+     "key": "they"
+    },
+    {
+     "w": "line",
+     "t0": 98.26,
+     "t1": 98.5,
+     "key": "line"
+    },
+    {
+     "w": "up",
+     "t0": 98.58,
+     "t1": 99.14,
+     "key": "up"
+    },
+    {
+     "w": "the",
+     "t0": 99.22,
+     "t1": 99.38,
+     "key": "the"
+    },
+    {
+     "w": "total",
+     "t0": 99.62,
+     "t1": 99.86,
+     "key": "total"
+    },
+    {
+     "w": "is",
+     "t0": 99.94,
+     "t1": 100.1,
+     "key": "is"
+    },
+    {
+     "w": "long",
+     "t0": 100.18,
+     "t1": 100.74,
+     "key": "long"
+    },
+    {
+     "w": "and",
+     "t0": 100.78,
+     "t1": 100.82,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 100.9,
+     "t1": 101.06,
+     "key": "the"
+    },
+    {
+     "w": "outcome",
+     "t0": 101.14,
+     "t1": 101.62,
+     "key": "outcome"
+    },
+    {
+     "w": "is",
+     "t0": 101.7,
+     "t1": 101.86,
+     "key": "is"
+    },
+    {
+     "w": "likely.",
+     "t0": 101.94,
+     "t1": 103.14,
+     "key": "likely"
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "act": "problem",
+   "start": 103.84,
+   "speech": [
+    103.84,
+    116.08
+   ],
+   "text": "For a particle the different ways are paths across a fixed grid, but for gravity they are different patterns of cones, so the grid itself comes in many versions.",
+   "words": [
+    {
+     "w": "For",
+     "t0": 103.84,
+     "t1": 104.0,
+     "key": "for"
+    },
+    {
+     "w": "a",
+     "t0": 104.08,
+     "t1": 104.16,
+     "key": "a"
+    },
+    {
+     "w": "particle",
+     "t0": 104.24,
+     "t1": 104.96,
+     "key": "particle"
+    },
+    {
+     "w": "the",
+     "t0": 105.04,
+     "t1": 105.2,
+     "key": "the"
+    },
+    {
+     "w": "different",
+     "t0": 105.4,
+     "t1": 105.6,
+     "key": "different"
+    },
+    {
+     "w": "ways",
+     "t0": 105.68,
+     "t1": 106.08,
+     "key": "ways"
+    },
+    {
+     "w": "are",
+     "t0": 106.16,
+     "t1": 106.32,
+     "key": "are"
+    },
+    {
+     "w": "paths",
+     "t0": 106.4,
+     "t1": 106.88,
+     "key": "paths"
+    },
+    {
+     "w": "across",
+     "t0": 106.96,
+     "t1": 107.28,
+     "key": "across"
+    },
+    {
+     "w": "a",
+     "t0": 107.36,
+     "t1": 107.44,
+     "key": "a"
+    },
+    {
+     "w": "fixed",
+     "t0": 107.52,
+     "t1": 107.84,
+     "key": "fixed"
+    },
+    {
+     "w": "grid,",
+     "t0": 107.92,
+     "t1": 108.92,
+     "key": "grid"
+    },
+    {
+     "w": "but",
+     "t0": 108.96,
+     "t1": 109.04,
+     "key": "but"
+    },
+    {
+     "w": "for",
+     "t0": 109.12,
+     "t1": 109.2,
+     "key": "for"
+    },
+    {
+     "w": "gravity",
+     "t0": 109.28,
+     "t1": 110.16,
+     "key": "gravity"
+    },
+    {
+     "w": "they",
+     "t0": 110.24,
+     "t1": 110.32,
+     "key": "they"
+    },
+    {
+     "w": "are",
+     "t0": 110.44,
+     "t1": 110.56,
+     "key": "are"
+    },
+    {
+     "w": "different",
+     "t0": 110.76,
+     "t1": 110.96,
+     "key": "different"
+    },
+    {
+     "w": "patterns",
+     "t0": 111.04,
+     "t1": 111.44,
+     "key": "patterns"
+    },
+    {
+     "w": "of",
+     "t0": 111.52,
+     "t1": 111.6,
+     "key": "of"
+    },
+    {
+     "w": "cones,",
+     "t0": 111.68,
+     "t1": 112.667,
+     "key": "cones"
+    },
+    {
+     "w": "so",
+     "t0": 112.693,
+     "t1": 112.72,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 112.8,
+     "t1": 112.96,
+     "key": "the"
+    },
+    {
+     "w": "grid",
+     "t0": 113.04,
+     "t1": 113.12,
+     "key": "grid"
+    },
+    {
+     "w": "itself",
+     "t0": 113.2,
+     "t1": 113.92,
+     "key": "itself"
+    },
+    {
+     "w": "comes",
+     "t0": 114.08,
+     "t1": 114.24,
+     "key": "comes"
+    },
+    {
+     "w": "in",
+     "t0": 114.36,
+     "t1": 114.48,
+     "key": "in"
+    },
+    {
+     "w": "many",
+     "t0": 114.56,
+     "t1": 114.8,
+     "key": "many"
+    },
+    {
+     "w": "versions.",
+     "t0": 114.88,
+     "t1": 116.08,
+     "key": "versions"
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "act": "problem",
+   "start": 116.78,
+   "speech": [
+    116.78,
+    125.58
+   ],
+   "text": "That makes it hard even to say where something happens, unless we can point to a landmark that is itself part of the pattern.",
+   "words": [
+    {
+     "w": "That",
+     "t0": 116.78,
+     "t1": 117.02,
+     "key": "that"
+    },
+    {
+     "w": "makes",
+     "t0": 117.1,
+     "t1": 117.26,
+     "key": "makes"
+    },
+    {
+     "w": "it",
+     "t0": 117.34,
+     "t1": 117.5,
+     "key": "it"
+    },
+    {
+     "w": "hard",
+     "t0": 117.58,
+     "t1": 117.9,
+     "key": "hard"
+    },
+    {
+     "w": "even",
+     "t0": 118.14,
+     "t1": 118.38,
+     "key": "even"
+    },
+    {
+     "w": "to",
+     "t0": 118.46,
+     "t1": 118.54,
+     "key": "to"
+    },
+    {
+     "w": "say",
+     "t0": 118.62,
+     "t1": 118.94,
+     "key": "say"
+    },
+    {
+     "w": "where",
+     "t0": 119.02,
+     "t1": 119.34,
+     "key": "where"
+    },
+    {
+     "w": "something",
+     "t0": 119.54,
+     "t1": 119.74,
+     "key": "something"
+    },
+    {
+     "w": "happens,",
+     "t0": 119.78,
+     "t1": 120.66,
+     "key": "happens"
+    },
+    {
+     "w": "unless",
+     "t0": 120.7,
+     "t1": 121.02,
+     "key": "unless"
+    },
+    {
+     "w": "we",
+     "t0": 121.06,
+     "t1": 121.1,
+     "key": "we"
+    },
+    {
+     "w": "can",
+     "t0": 121.18,
+     "t1": 121.34,
+     "key": "can"
+    },
+    {
+     "w": "point",
+     "t0": 121.46,
+     "t1": 121.58,
+     "key": "point"
+    },
+    {
+     "w": "to",
+     "t0": 121.66,
+     "t1": 121.74,
+     "key": "to"
+    },
+    {
+     "w": "a",
+     "t0": 121.82,
+     "t1": 121.9,
+     "key": "a"
+    },
+    {
+     "w": "landmark",
+     "t0": 122.06,
+     "t1": 122.78,
+     "key": "landmark"
+    },
+    {
+     "w": "that",
+     "t0": 122.82,
+     "t1": 122.86,
+     "key": "that"
+    },
+    {
+     "w": "is",
+     "t0": 122.94,
+     "t1": 123.02,
+     "key": "is"
+    },
+    {
+     "w": "itself",
+     "t0": 123.1,
+     "t1": 123.82,
+     "key": "itself"
+    },
+    {
+     "w": "part",
+     "t0": 123.9,
+     "t1": 124.14,
+     "key": "part"
+    },
+    {
+     "w": "of",
+     "t0": 124.18,
+     "t1": 124.22,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 124.3,
+     "t1": 124.38,
+     "key": "the"
+    },
+    {
+     "w": "pattern.",
+     "t0": 124.94,
+     "t1": 125.58,
+     "key": "pattern"
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "act": "problem",
+   "start": 126.28,
+   "speech": [
+    126.28,
+    137.24
+   ],
+   "text": "The deeper trouble appears when physicists calculate the chance that two gravitational waves, which are ripples in the pattern of cones, bounce off each other.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 126.28,
+     "t1": 126.36,
+     "key": "the"
+    },
+    {
+     "w": "deeper",
+     "t0": 126.52,
+     "t1": 126.84,
+     "key": "deeper"
+    },
+    {
+     "w": "trouble",
+     "t0": 126.92,
+     "t1": 127.24,
+     "key": "trouble"
+    },
+    {
+     "w": "appears",
+     "t0": 127.4,
+     "t1": 127.8,
+     "key": "appears"
+    },
+    {
+     "w": "when",
+     "t0": 127.88,
+     "t1": 128.12,
+     "key": "when"
+    },
+    {
+     "w": "physicists",
+     "t0": 128.2,
+     "t1": 128.92,
+     "key": "physicists"
+    },
+    {
+     "w": "calculate",
+     "t0": 129.08,
+     "t1": 129.64,
+     "key": "calculate"
+    },
+    {
+     "w": "the",
+     "t0": 129.72,
+     "t1": 129.8,
+     "key": "the"
+    },
+    {
+     "w": "chance",
+     "t0": 129.88,
+     "t1": 130.36,
+     "key": "chance"
+    },
+    {
+     "w": "that",
+     "t0": 130.44,
+     "t1": 130.68,
+     "key": "that"
+    },
+    {
+     "w": "two",
+     "t0": 130.76,
+     "t1": 131.0,
+     "key": "two"
+    },
+    {
+     "w": "gravitational",
+     "t0": 131.08,
+     "t1": 131.88,
+     "key": "gravitational"
+    },
+    {
+     "w": "waves,",
+     "t0": 131.96,
+     "t1": 132.88,
+     "key": "waves"
+    },
+    {
+     "w": "which",
+     "t0": 132.92,
+     "t1": 133.0,
+     "key": "which"
+    },
+    {
+     "w": "are",
+     "t0": 133.08,
+     "t1": 133.24,
+     "key": "are"
+    },
+    {
+     "w": "ripples",
+     "t0": 133.36,
+     "t1": 133.72,
+     "key": "ripples"
+    },
+    {
+     "w": "in",
+     "t0": 133.76,
+     "t1": 133.8,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 133.88,
+     "t1": 133.96,
+     "key": "the"
+    },
+    {
+     "w": "pattern",
+     "t0": 134.04,
+     "t1": 134.28,
+     "key": "pattern"
+    },
+    {
+     "w": "of",
+     "t0": 134.36,
+     "t1": 134.52,
+     "key": "of"
+    },
+    {
+     "w": "cones,",
+     "t0": 134.6,
+     "t1": 135.44,
+     "key": "cones"
+    },
+    {
+     "w": "bounce",
+     "t0": 135.48,
+     "t1": 135.8,
+     "key": "bounce"
+    },
+    {
+     "w": "off",
+     "t0": 135.88,
+     "t1": 135.96,
+     "key": "off"
+    },
+    {
+     "w": "each",
+     "t0": 136.04,
+     "t1": 136.2,
+     "key": "each"
+    },
+    {
+     "w": "other.",
+     "t0": 136.28,
+     "t1": 137.24,
+     "key": "other"
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "act": "problem",
+   "start": 137.94,
+   "speech": [
+    137.94,
+    149.86
+   ],
+   "text": "There are far too many arrows to add directly, so the standard method treats gravity as weak and adds them in rounds, each round a further correction to the last.",
+   "words": [
+    {
+     "w": "There",
+     "t0": 137.94,
+     "t1": 138.1,
+     "key": "there"
+    },
+    {
+     "w": "are",
+     "t0": 138.22,
+     "t1": 138.34,
+     "key": "are"
+    },
+    {
+     "w": "far",
+     "t0": 138.42,
+     "t1": 138.66,
+     "key": "far"
+    },
+    {
+     "w": "too",
+     "t0": 138.78,
+     "t1": 138.9,
+     "key": "too"
+    },
+    {
+     "w": "many",
+     "t0": 138.98,
+     "t1": 139.22,
+     "key": "many"
+    },
+    {
+     "w": "arrows",
+     "t0": 139.38,
+     "t1": 139.78,
+     "key": "arrows"
+    },
+    {
+     "w": "to",
+     "t0": 139.86,
+     "t1": 139.94,
+     "key": "to"
+    },
+    {
+     "w": "add",
+     "t0": 140.02,
+     "t1": 140.18,
+     "key": "add"
+    },
+    {
+     "w": "directly,",
+     "t0": 140.42,
+     "t1": 141.26,
+     "key": "directly"
+    },
+    {
+     "w": "so",
+     "t0": 141.3,
+     "t1": 141.46,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 141.54,
+     "t1": 141.62,
+     "key": "the"
+    },
+    {
+     "w": "standard",
+     "t0": 141.7,
+     "t1": 142.1,
+     "key": "standard"
+    },
+    {
+     "w": "method",
+     "t0": 142.18,
+     "t1": 142.66,
+     "key": "method"
+    },
+    {
+     "w": "treats",
+     "t0": 142.74,
+     "t1": 143.06,
+     "key": "treats"
+    },
+    {
+     "w": "gravity",
+     "t0": 143.14,
+     "t1": 143.62,
+     "key": "gravity"
+    },
+    {
+     "w": "as",
+     "t0": 143.7,
+     "t1": 143.86,
+     "key": "as"
+    },
+    {
+     "w": "weak",
+     "t0": 143.94,
+     "t1": 144.58,
+     "key": "weak"
+    },
+    {
+     "w": "and",
+     "t0": 144.66,
+     "t1": 144.74,
+     "key": "and"
+    },
+    {
+     "w": "adds",
+     "t0": 144.82,
+     "t1": 145.06,
+     "key": "adds"
+    },
+    {
+     "w": "them",
+     "t0": 145.18,
+     "t1": 145.3,
+     "key": "them"
+    },
+    {
+     "w": "in",
+     "t0": 145.38,
+     "t1": 145.54,
+     "key": "in"
+    },
+    {
+     "w": "rounds,",
+     "t0": 145.62,
+     "t1": 146.553,
+     "key": "rounds"
+    },
+    {
+     "w": "each",
+     "t0": 146.58,
+     "t1": 146.82,
+     "key": "each"
+    },
+    {
+     "w": "round",
+     "t0": 146.9,
+     "t1": 147.3,
+     "key": "round"
+    },
+    {
+     "w": "a",
+     "t0": 147.38,
+     "t1": 147.54,
+     "key": "a"
+    },
+    {
+     "w": "further",
+     "t0": 147.62,
+     "t1": 147.86,
+     "key": "further"
+    },
+    {
+     "w": "correction",
+     "t0": 147.94,
+     "t1": 148.42,
+     "key": "correction"
+    },
+    {
+     "w": "to",
+     "t0": 148.5,
+     "t1": 148.58,
+     "key": "to"
+    },
+    {
+     "w": "the",
+     "t0": 148.62,
+     "t1": 148.66,
+     "key": "the"
+    },
+    {
+     "w": "last.",
+     "t0": 148.74,
+     "t1": 149.86,
+     "key": "last"
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "act": "problem",
+   "start": 150.56,
+   "speech": [
+    150.56,
+    161.44
+   ],
+   "text": "Goroff and Sagnotti found in the nineteen eighties that the second round of corrections comes out infinite, in a way that the theory has no means to repair.",
+   "words": [
+    {
+     "w": "Gorroff",
+     "t0": 150.56,
+     "t1": 151.04,
+     "key": "gorroff"
+    },
+    {
+     "w": "and",
+     "t0": 151.12,
+     "t1": 151.2,
+     "key": "and"
+    },
+    {
+     "w": "Sanyotti",
+     "t0": 151.28,
+     "t1": 152.0,
+     "key": "sanyotti"
+    },
+    {
+     "w": "found",
+     "t0": 152.08,
+     "t1": 152.4,
+     "key": "found"
+    },
+    {
+     "w": "in",
+     "t0": 152.48,
+     "t1": 152.52,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 152.56,
+     "t1": 152.64,
+     "key": "the"
+    },
+    {
+     "w": "nineteen",
+     "t0": 152.72,
+     "t1": 153.12,
+     "key": "nineteen"
+    },
+    {
+     "w": "eighties",
+     "t0": 153.2,
+     "t1": 154.0,
+     "key": "eighties"
+    },
+    {
+     "w": "that",
+     "t0": 154.08,
+     "t1": 154.16,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 154.24,
+     "t1": 154.32,
+     "key": "the"
+    },
+    {
+     "w": "second",
+     "t0": 154.4,
+     "t1": 154.72,
+     "key": "second"
+    },
+    {
+     "w": "round",
+     "t0": 154.8,
+     "t1": 155.04,
+     "key": "round"
+    },
+    {
+     "w": "of",
+     "t0": 155.12,
+     "t1": 155.2,
+     "key": "of"
+    },
+    {
+     "w": "corrections",
+     "t0": 155.28,
+     "t1": 155.92,
+     "key": "corrections"
+    },
+    {
+     "w": "comes",
+     "t0": 156.0,
+     "t1": 156.24,
+     "key": "comes"
+    },
+    {
+     "w": "out",
+     "t0": 156.32,
+     "t1": 156.56,
+     "key": "out"
+    },
+    {
+     "w": "infinite,",
+     "t0": 156.64,
+     "t1": 157.627,
+     "key": "infinite"
+    },
+    {
+     "w": "in",
+     "t0": 157.653,
+     "t1": 157.68,
+     "key": "in"
+    },
+    {
+     "w": "a",
+     "t0": 157.84,
+     "t1": 157.947,
+     "key": "a"
+    },
+    {
+     "w": "way",
+     "t0": 158.053,
+     "t1": 158.16,
+     "key": "way"
+    },
+    {
+     "w": "that",
+     "t0": 158.24,
+     "t1": 158.32,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 158.4,
+     "t1": 158.48,
+     "key": "the"
+    },
+    {
+     "w": "theory",
+     "t0": 158.56,
+     "t1": 158.96,
+     "key": "theory"
+    },
+    {
+     "w": "has",
+     "t0": 159.04,
+     "t1": 159.28,
+     "key": "has"
+    },
+    {
+     "w": "no",
+     "t0": 159.36,
+     "t1": 159.6,
+     "key": "no"
+    },
+    {
+     "w": "means",
+     "t0": 159.8,
+     "t1": 160.0,
+     "key": "means"
+    },
+    {
+     "w": "to",
+     "t0": 160.08,
+     "t1": 160.16,
+     "key": "to"
+    },
+    {
+     "w": "repair.",
+     "t0": 160.76,
+     "t1": 161.44,
+     "key": "repair"
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "act": "diamond",
+   "start": 163.14,
+   "speech": [
+    163.14,
+    173.54
+   ],
+   "text": "The new proposal does not try to describe all of space at one moment, and it takes instead a single region whose walls are made of light.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 163.14,
+     "t1": 163.22,
+     "key": "the"
+    },
+    {
+     "w": "new",
+     "t0": 163.3,
+     "t1": 163.46,
+     "key": "new"
+    },
+    {
+     "w": "proposal",
+     "t0": 163.54,
+     "t1": 164.18,
+     "key": "proposal"
+    },
+    {
+     "w": "does",
+     "t0": 164.26,
+     "t1": 164.5,
+     "key": "does"
+    },
+    {
+     "w": "not",
+     "t0": 164.62,
+     "t1": 164.74,
+     "key": "not"
+    },
+    {
+     "w": "try",
+     "t0": 164.82,
+     "t1": 165.06,
+     "key": "try"
+    },
+    {
+     "w": "to",
+     "t0": 165.1,
+     "t1": 165.14,
+     "key": "to"
+    },
+    {
+     "w": "describe",
+     "t0": 165.22,
+     "t1": 165.86,
+     "key": "describe"
+    },
+    {
+     "w": "all",
+     "t0": 165.94,
+     "t1": 166.1,
+     "key": "all"
+    },
+    {
+     "w": "of",
+     "t0": 166.18,
+     "t1": 166.26,
+     "key": "of"
+    },
+    {
+     "w": "space",
+     "t0": 166.42,
+     "t1": 166.74,
+     "key": "space"
+    },
+    {
+     "w": "at",
+     "t0": 166.82,
+     "t1": 166.9,
+     "key": "at"
+    },
+    {
+     "w": "one",
+     "t0": 166.98,
+     "t1": 167.22,
+     "key": "one"
+    },
+    {
+     "w": "moment,",
+     "t0": 167.7,
+     "t1": 168.207,
+     "key": "moment"
+    },
+    {
+     "w": "and",
+     "t0": 168.233,
+     "t1": 168.26,
+     "key": "and"
+    },
+    {
+     "w": "it",
+     "t0": 168.34,
+     "t1": 168.42,
+     "key": "it"
+    },
+    {
+     "w": "takes",
+     "t0": 168.5,
+     "t1": 168.74,
+     "key": "takes"
+    },
+    {
+     "w": "instead",
+     "t0": 168.82,
+     "t1": 169.46,
+     "key": "instead"
+    },
+    {
+     "w": "a",
+     "t0": 169.54,
+     "t1": 169.7,
+     "key": "a"
+    },
+    {
+     "w": "single",
+     "t0": 169.78,
+     "t1": 170.18,
+     "key": "single"
+    },
+    {
+     "w": "region",
+     "t0": 170.26,
+     "t1": 170.98,
+     "key": "region"
+    },
+    {
+     "w": "whose",
+     "t0": 171.06,
+     "t1": 171.3,
+     "key": "whose"
+    },
+    {
+     "w": "walls",
+     "t0": 171.54,
+     "t1": 171.78,
+     "key": "walls"
+    },
+    {
+     "w": "are",
+     "t0": 171.86,
+     "t1": 172.02,
+     "key": "are"
+    },
+    {
+     "w": "made",
+     "t0": 172.14,
+     "t1": 172.26,
+     "key": "made"
+    },
+    {
+     "w": "of",
+     "t0": 172.34,
+     "t1": 172.42,
+     "key": "of"
+    },
+    {
+     "w": "light.",
+     "t0": 172.5,
+     "t1": 173.54,
+     "key": "light"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "act": "diamond",
+   "start": 174.24,
+   "speech": [
+    174.24,
+    184.72
+   ],
+   "text": "Pick one event, and a later event directly above it in time, and follow the light spreading out from the first and the light closing in on the second.",
+   "words": [
+    {
+     "w": "Pick",
+     "t0": 174.24,
+     "t1": 174.48,
+     "key": "pick"
+    },
+    {
+     "w": "one",
+     "t0": 174.64,
+     "t1": 174.72,
+     "key": "one"
+    },
+    {
+     "w": "event,",
+     "t0": 174.88,
+     "t1": 175.56,
+     "key": "event"
+    },
+    {
+     "w": "and",
+     "t0": 175.6,
+     "t1": 175.68,
+     "key": "and"
+    },
+    {
+     "w": "a",
+     "t0": 175.76,
+     "t1": 175.84,
+     "key": "a"
+    },
+    {
+     "w": "later",
+     "t0": 175.92,
+     "t1": 176.24,
+     "key": "later"
+    },
+    {
+     "w": "event",
+     "t0": 176.48,
+     "t1": 176.72,
+     "key": "event"
+    },
+    {
+     "w": "directly",
+     "t0": 176.8,
+     "t1": 177.28,
+     "key": "directly"
+    },
+    {
+     "w": "above",
+     "t0": 177.44,
+     "t1": 177.6,
+     "key": "above"
+    },
+    {
+     "w": "it",
+     "t0": 177.68,
+     "t1": 177.76,
+     "key": "it"
+    },
+    {
+     "w": "in",
+     "t0": 177.84,
+     "t1": 177.92,
+     "key": "in"
+    },
+    {
+     "w": "time,",
+     "t0": 178.0,
+     "t1": 178.96,
+     "key": "time"
+    },
+    {
+     "w": "and",
+     "t0": 179.04,
+     "t1": 179.12,
+     "key": "and"
+    },
+    {
+     "w": "follow",
+     "t0": 179.2,
+     "t1": 179.44,
+     "key": "follow"
+    },
+    {
+     "w": "the",
+     "t0": 179.52,
+     "t1": 179.6,
+     "key": "the"
+    },
+    {
+     "w": "light",
+     "t0": 179.68,
+     "t1": 180.0,
+     "key": "light"
+    },
+    {
+     "w": "spreading",
+     "t0": 180.16,
+     "t1": 180.48,
+     "key": "spreading"
+    },
+    {
+     "w": "out",
+     "t0": 180.56,
+     "t1": 180.72,
+     "key": "out"
+    },
+    {
+     "w": "from",
+     "t0": 180.8,
+     "t1": 180.88,
+     "key": "from"
+    },
+    {
+     "w": "the",
+     "t0": 180.96,
+     "t1": 181.04,
+     "key": "the"
+    },
+    {
+     "w": "first",
+     "t0": 181.12,
+     "t1": 181.76,
+     "key": "first"
+    },
+    {
+     "w": "and",
+     "t0": 181.84,
+     "t1": 181.92,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 182.0,
+     "t1": 182.08,
+     "key": "the"
+    },
+    {
+     "w": "light",
+     "t0": 182.24,
+     "t1": 182.4,
+     "key": "light"
+    },
+    {
+     "w": "closing",
+     "t0": 182.48,
+     "t1": 182.88,
+     "key": "closing"
+    },
+    {
+     "w": "in",
+     "t0": 182.96,
+     "t1": 183.2,
+     "key": "in"
+    },
+    {
+     "w": "on",
+     "t0": 183.28,
+     "t1": 183.36,
+     "key": "on"
+    },
+    {
+     "w": "the",
+     "t0": 183.44,
+     "t1": 183.52,
+     "key": "the"
+    },
+    {
+     "w": "second.",
+     "t0": 184.08,
+     "t1": 184.72,
+     "key": "second"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "act": "diamond",
+   "start": 185.42,
+   "speech": [
+    185.42,
+    197.1
+   ],
+   "text": "The two cones meet along a rim, and the region between them, which holds everything the first event can affect that can still affect the second, is called a causal diamond.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 185.42,
+     "t1": 185.58,
+     "key": "the"
+    },
+    {
+     "w": "two",
+     "t0": 185.66,
+     "t1": 185.82,
+     "key": "two"
+    },
+    {
+     "w": "cones",
+     "t0": 185.9,
+     "t1": 186.38,
+     "key": "cones"
+    },
+    {
+     "w": "meet",
+     "t0": 186.46,
+     "t1": 186.7,
+     "key": "meet"
+    },
+    {
+     "w": "along",
+     "t0": 186.78,
+     "t1": 187.02,
+     "key": "along"
+    },
+    {
+     "w": "a",
+     "t0": 187.1,
+     "t1": 187.18,
+     "key": "a"
+    },
+    {
+     "w": "rim,",
+     "t0": 187.54,
+     "t1": 187.927,
+     "key": "rim"
+    },
+    {
+     "w": "and",
+     "t0": 187.953,
+     "t1": 187.98,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 188.06,
+     "t1": 188.14,
+     "key": "the"
+    },
+    {
+     "w": "region",
+     "t0": 188.22,
+     "t1": 188.54,
+     "key": "region"
+    },
+    {
+     "w": "between",
+     "t0": 188.62,
+     "t1": 189.02,
+     "key": "between"
+    },
+    {
+     "w": "them,",
+     "t0": 189.1,
+     "t1": 189.633,
+     "key": "them"
+    },
+    {
+     "w": "which",
+     "t0": 189.687,
+     "t1": 189.74,
+     "key": "which"
+    },
+    {
+     "w": "holds",
+     "t0": 189.82,
+     "t1": 190.14,
+     "key": "holds"
+    },
+    {
+     "w": "everything",
+     "t0": 190.22,
+     "t1": 190.7,
+     "key": "everything"
+    },
+    {
+     "w": "the",
+     "t0": 190.78,
+     "t1": 190.86,
+     "key": "the"
+    },
+    {
+     "w": "first",
+     "t0": 190.94,
+     "t1": 191.18,
+     "key": "first"
+    },
+    {
+     "w": "event",
+     "t0": 191.26,
+     "t1": 191.58,
+     "key": "event"
+    },
+    {
+     "w": "can",
+     "t0": 191.62,
+     "t1": 191.66,
+     "key": "can"
+    },
+    {
+     "w": "affect",
+     "t0": 191.82,
+     "t1": 192.38,
+     "key": "affect"
+    },
+    {
+     "w": "that",
+     "t0": 192.46,
+     "t1": 192.54,
+     "key": "that"
+    },
+    {
+     "w": "can",
+     "t0": 192.66,
+     "t1": 192.78,
+     "key": "can"
+    },
+    {
+     "w": "still",
+     "t0": 192.86,
+     "t1": 193.02,
+     "key": "still"
+    },
+    {
+     "w": "affect",
+     "t0": 193.1,
+     "t1": 193.42,
+     "key": "affect"
+    },
+    {
+     "w": "the",
+     "t0": 193.5,
+     "t1": 193.58,
+     "key": "the"
+    },
+    {
+     "w": "second,",
+     "t0": 194.02,
+     "t1": 194.5,
+     "key": "second"
+    },
+    {
+     "w": "is",
+     "t0": 194.54,
+     "t1": 194.7,
+     "key": "is"
+    },
+    {
+     "w": "called",
+     "t0": 194.78,
+     "t1": 195.18,
+     "key": "called"
+    },
+    {
+     "w": "a",
+     "t0": 195.26,
+     "t1": 195.34,
+     "key": "a"
+    },
+    {
+     "w": "causal",
+     "t0": 195.42,
+     "t1": 195.9,
+     "key": "causal"
+    },
+    {
+     "w": "diamond.",
+     "t0": 195.98,
+     "t1": 197.1,
+     "key": "diamond"
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "act": "diamond",
+   "start": 197.8,
+   "speech": [
+    197.8,
+    209.48
+   ],
+   "text": "Our drawing leaves out one dimension of space, so the rim, drawn here as a ring, is really a sphere, and it supplies the landmark that was missing.",
+   "words": [
+    {
+     "w": "Our",
+     "t0": 197.8,
+     "t1": 198.04,
+     "key": "our"
+    },
+    {
+     "w": "drawing",
+     "t0": 198.12,
+     "t1": 198.6,
+     "key": "drawing"
+    },
+    {
+     "w": "leaves",
+     "t0": 198.68,
+     "t1": 199.0,
+     "key": "leaves"
+    },
+    {
+     "w": "out",
+     "t0": 199.08,
+     "t1": 199.32,
+     "key": "out"
+    },
+    {
+     "w": "one",
+     "t0": 199.4,
+     "t1": 199.56,
+     "key": "one"
+    },
+    {
+     "w": "dimension",
+     "t0": 199.64,
+     "t1": 200.2,
+     "key": "dimension"
+    },
+    {
+     "w": "of",
+     "t0": 200.28,
+     "t1": 200.36,
+     "key": "of"
+    },
+    {
+     "w": "space,",
+     "t0": 200.44,
+     "t1": 201.36,
+     "key": "space"
+    },
+    {
+     "w": "so",
+     "t0": 201.4,
+     "t1": 201.8,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 201.88,
+     "t1": 202.04,
+     "key": "the"
+    },
+    {
+     "w": "rim,",
+     "t0": 202.36,
+     "t1": 202.72,
+     "key": "rim"
+    },
+    {
+     "w": "drawn",
+     "t0": 202.76,
+     "t1": 203.04,
+     "key": "drawn"
+    },
+    {
+     "w": "here",
+     "t0": 203.08,
+     "t1": 203.32,
+     "key": "here"
+    },
+    {
+     "w": "as",
+     "t0": 203.4,
+     "t1": 203.48,
+     "key": "as"
+    },
+    {
+     "w": "a",
+     "t0": 203.64,
+     "t1": 203.88,
+     "key": "a"
+    },
+    {
+     "w": "ring,",
+     "t0": 204.12,
+     "t1": 204.4,
+     "key": "ring"
+    },
+    {
+     "w": "is",
+     "t0": 204.44,
+     "t1": 204.6,
+     "key": "is"
+    },
+    {
+     "w": "really",
+     "t0": 204.68,
+     "t1": 205.08,
+     "key": "really"
+    },
+    {
+     "w": "a",
+     "t0": 205.16,
+     "t1": 205.24,
+     "key": "a"
+    },
+    {
+     "w": "sphere,",
+     "t0": 205.32,
+     "t1": 206.227,
+     "key": "sphere"
+    },
+    {
+     "w": "and",
+     "t0": 206.253,
+     "t1": 206.28,
+     "key": "and"
+    },
+    {
+     "w": "it",
+     "t0": 206.36,
+     "t1": 206.44,
+     "key": "it"
+    },
+    {
+     "w": "supplies",
+     "t0": 206.52,
+     "t1": 207.0,
+     "key": "supplies"
+    },
+    {
+     "w": "the",
+     "t0": 207.08,
+     "t1": 207.16,
+     "key": "the"
+    },
+    {
+     "w": "landmark",
+     "t0": 207.24,
+     "t1": 207.88,
+     "key": "landmark"
+    },
+    {
+     "w": "that",
+     "t0": 207.96,
+     "t1": 208.04,
+     "key": "that"
+    },
+    {
+     "w": "was",
+     "t0": 208.12,
+     "t1": 208.2,
+     "key": "was"
+    },
+    {
+     "w": "missing.",
+     "t0": 208.28,
+     "t1": 209.48,
+     "key": "missing"
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "act": "diamond",
+   "start": 210.18,
+   "speech": [
+    210.18,
+    222.02
+   ],
+   "text": "The diamond also carries a kind of clock, which will later measure how much the region can hold, and it is read along a single ray of light climbing the lower wall.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 210.18,
+     "t1": 210.26,
+     "key": "the"
+    },
+    {
+     "w": "diamond",
+     "t0": 210.42,
+     "t1": 210.9,
+     "key": "diamond"
+    },
+    {
+     "w": "also",
+     "t0": 211.14,
+     "t1": 211.46,
+     "key": "also"
+    },
+    {
+     "w": "carries",
+     "t0": 211.54,
+     "t1": 211.94,
+     "key": "carries"
+    },
+    {
+     "w": "a",
+     "t0": 212.02,
+     "t1": 212.1,
+     "key": "a"
+    },
+    {
+     "w": "kind",
+     "t0": 212.22,
+     "t1": 212.34,
+     "key": "kind"
+    },
+    {
+     "w": "of",
+     "t0": 212.42,
+     "t1": 212.58,
+     "key": "of"
+    },
+    {
+     "w": "clock,",
+     "t0": 212.66,
+     "t1": 213.42,
+     "key": "clock"
+    },
+    {
+     "w": "which",
+     "t0": 213.46,
+     "t1": 213.62,
+     "key": "which"
+    },
+    {
+     "w": "will",
+     "t0": 213.7,
+     "t1": 213.78,
+     "key": "will"
+    },
+    {
+     "w": "later",
+     "t0": 213.86,
+     "t1": 214.18,
+     "key": "later"
+    },
+    {
+     "w": "measure",
+     "t0": 214.26,
+     "t1": 214.66,
+     "key": "measure"
+    },
+    {
+     "w": "how",
+     "t0": 214.74,
+     "t1": 214.9,
+     "key": "how"
+    },
+    {
+     "w": "much",
+     "t0": 214.98,
+     "t1": 215.22,
+     "key": "much"
+    },
+    {
+     "w": "the",
+     "t0": 215.3,
+     "t1": 215.46,
+     "key": "the"
+    },
+    {
+     "w": "region",
+     "t0": 215.66,
+     "t1": 215.86,
+     "key": "region"
+    },
+    {
+     "w": "can",
+     "t0": 215.98,
+     "t1": 216.1,
+     "key": "can"
+    },
+    {
+     "w": "hold,",
+     "t0": 216.58,
+     "t1": 217.113,
+     "key": "hold"
+    },
+    {
+     "w": "and",
+     "t0": 217.167,
+     "t1": 217.22,
+     "key": "and"
+    },
+    {
+     "w": "it",
+     "t0": 217.26,
+     "t1": 217.3,
+     "key": "it"
+    },
+    {
+     "w": "is",
+     "t0": 217.38,
+     "t1": 217.54,
+     "key": "is"
+    },
+    {
+     "w": "read",
+     "t0": 217.62,
+     "t1": 217.94,
+     "key": "read"
+    },
+    {
+     "w": "along",
+     "t0": 218.02,
+     "t1": 218.26,
+     "key": "along"
+    },
+    {
+     "w": "a",
+     "t0": 218.34,
+     "t1": 218.42,
+     "key": "a"
+    },
+    {
+     "w": "single",
+     "t0": 218.5,
+     "t1": 218.9,
+     "key": "single"
+    },
+    {
+     "w": "ray",
+     "t0": 218.98,
+     "t1": 219.14,
+     "key": "ray"
+    },
+    {
+     "w": "of",
+     "t0": 219.22,
+     "t1": 219.3,
+     "key": "of"
+    },
+    {
+     "w": "light",
+     "t0": 219.38,
+     "t1": 219.86,
+     "key": "light"
+    },
+    {
+     "w": "climbing",
+     "t0": 219.94,
+     "t1": 220.42,
+     "key": "climbing"
+    },
+    {
+     "w": "the",
+     "t0": 220.5,
+     "t1": 220.58,
+     "key": "the"
+    },
+    {
+     "w": "lower",
+     "t0": 220.66,
+     "t1": 220.98,
+     "key": "lower"
+    },
+    {
+     "w": "wall.",
+     "t0": 221.06,
+     "t1": 222.02,
+     "key": "wall"
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "act": "diamond",
+   "start": 222.72,
+   "speech": [
+    222.72,
+    234.96
+   ],
+   "text": "A ray of light can be marked with evenly spaced ticks, much as a ruler marks a straight line, with the spacing fixed by the geometry at the point where the ray begins.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 222.72,
+     "t1": 222.8,
+     "key": "a"
+    },
+    {
+     "w": "ray",
+     "t0": 222.88,
+     "t1": 223.04,
+     "key": "ray"
+    },
+    {
+     "w": "of",
+     "t0": 223.12,
+     "t1": 223.28,
+     "key": "of"
+    },
+    {
+     "w": "light",
+     "t0": 223.36,
+     "t1": 223.68,
+     "key": "light"
+    },
+    {
+     "w": "can",
+     "t0": 223.76,
+     "t1": 223.92,
+     "key": "can"
+    },
+    {
+     "w": "be",
+     "t0": 224.0,
+     "t1": 224.08,
+     "key": "be"
+    },
+    {
+     "w": "marked",
+     "t0": 224.16,
+     "t1": 224.48,
+     "key": "marked"
+    },
+    {
+     "w": "with",
+     "t0": 224.56,
+     "t1": 224.8,
+     "key": "with"
+    },
+    {
+     "w": "evenly",
+     "t0": 224.88,
+     "t1": 225.36,
+     "key": "evenly"
+    },
+    {
+     "w": "spaced",
+     "t0": 225.44,
+     "t1": 225.92,
+     "key": "spaced"
+    },
+    {
+     "w": "ticks,",
+     "t0": 226.0,
+     "t1": 226.92,
+     "key": "ticks"
+    },
+    {
+     "w": "much",
+     "t0": 226.96,
+     "t1": 227.2,
+     "key": "much"
+    },
+    {
+     "w": "as",
+     "t0": 227.24,
+     "t1": 227.28,
+     "key": "as"
+    },
+    {
+     "w": "a",
+     "t0": 227.36,
+     "t1": 227.52,
+     "key": "a"
+    },
+    {
+     "w": "ruler",
+     "t0": 227.56,
+     "t1": 227.92,
+     "key": "ruler"
+    },
+    {
+     "w": "marks",
+     "t0": 228.0,
+     "t1": 228.24,
+     "key": "marks"
+    },
+    {
+     "w": "a",
+     "t0": 228.32,
+     "t1": 228.4,
+     "key": "a"
+    },
+    {
+     "w": "straight",
+     "t0": 228.48,
+     "t1": 228.8,
+     "key": "straight"
+    },
+    {
+     "w": "line,",
+     "t0": 229.24,
+     "t1": 229.72,
+     "key": "line"
+    },
+    {
+     "w": "with",
+     "t0": 229.76,
+     "t1": 229.84,
+     "key": "with"
+    },
+    {
+     "w": "the",
+     "t0": 229.92,
+     "t1": 230.0,
+     "key": "the"
+    },
+    {
+     "w": "spacing",
+     "t0": 230.08,
+     "t1": 230.64,
+     "key": "spacing"
+    },
+    {
+     "w": "fixed",
+     "t0": 230.72,
+     "t1": 231.04,
+     "key": "fixed"
+    },
+    {
+     "w": "by",
+     "t0": 231.12,
+     "t1": 231.2,
+     "key": "by"
+    },
+    {
+     "w": "the",
+     "t0": 231.28,
+     "t1": 231.36,
+     "key": "the"
+    },
+    {
+     "w": "geometry",
+     "t0": 231.44,
+     "t1": 232.16,
+     "key": "geometry"
+    },
+    {
+     "w": "at",
+     "t0": 232.24,
+     "t1": 232.32,
+     "key": "at"
+    },
+    {
+     "w": "the",
+     "t0": 232.4,
+     "t1": 232.48,
+     "key": "the"
+    },
+    {
+     "w": "point",
+     "t0": 232.56,
+     "t1": 232.88,
+     "key": "point"
+    },
+    {
+     "w": "where",
+     "t0": 232.96,
+     "t1": 233.04,
+     "key": "where"
+    },
+    {
+     "w": "the",
+     "t0": 233.12,
+     "t1": 233.2,
+     "key": "the"
+    },
+    {
+     "w": "ray",
+     "t0": 233.32,
+     "t1": 233.44,
+     "key": "ray"
+    },
+    {
+     "w": "begins.",
+     "t0": 233.6,
+     "t1": 234.96,
+     "key": "begins"
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "act": "diamond",
+   "start": 235.66,
+   "speech": [
+    235.66,
+    241.02
+   ],
+   "text": "The number of ticks it takes to reach the rim is the reading of the clock.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 235.66,
+     "t1": 235.74,
+     "key": "the"
+    },
+    {
+     "w": "number",
+     "t0": 235.9,
+     "t1": 236.14,
+     "key": "number"
+    },
+    {
+     "w": "of",
+     "t0": 236.22,
+     "t1": 236.38,
+     "key": "of"
+    },
+    {
+     "w": "ticks",
+     "t0": 236.46,
+     "t1": 236.78,
+     "key": "ticks"
+    },
+    {
+     "w": "it",
+     "t0": 236.86,
+     "t1": 237.02,
+     "key": "it"
+    },
+    {
+     "w": "takes",
+     "t0": 237.1,
+     "t1": 237.42,
+     "key": "takes"
+    },
+    {
+     "w": "to",
+     "t0": 237.5,
+     "t1": 237.58,
+     "key": "to"
+    },
+    {
+     "w": "reach",
+     "t0": 237.74,
+     "t1": 237.9,
+     "key": "reach"
+    },
+    {
+     "w": "the",
+     "t0": 237.98,
+     "t1": 238.06,
+     "key": "the"
+    },
+    {
+     "w": "rim",
+     "t0": 238.14,
+     "t1": 238.78,
+     "key": "rim"
+    },
+    {
+     "w": "is",
+     "t0": 238.86,
+     "t1": 238.94,
+     "key": "is"
+    },
+    {
+     "w": "the",
+     "t0": 239.02,
+     "t1": 239.18,
+     "key": "the"
+    },
+    {
+     "w": "reading",
+     "t0": 239.38,
+     "t1": 239.58,
+     "key": "reading"
+    },
+    {
+     "w": "of",
+     "t0": 239.66,
+     "t1": 239.74,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 239.78,
+     "t1": 239.82,
+     "key": "the"
+    },
+    {
+     "w": "clock.",
+     "t0": 239.9,
+     "t1": 241.02,
+     "key": "clock"
+    }
+   ]
+  },
+  {
+   "id": "D1",
+   "act": "waves",
+   "start": 242.72,
+   "speech": [
+    242.72,
+    253.92
+   ],
+   "text": "Now recall the ripples in the pattern of cones, the gravitational waves, each of which stretches space in one direction while squeezing it in the other.",
+   "words": [
+    {
+     "w": "Now",
+     "t0": 242.72,
+     "t1": 242.96,
+     "key": "now"
+    },
+    {
+     "w": "recall",
+     "t0": 243.2,
+     "t1": 243.44,
+     "key": "recall"
+    },
+    {
+     "w": "the",
+     "t0": 243.52,
+     "t1": 243.6,
+     "key": "the"
+    },
+    {
+     "w": "ripples",
+     "t0": 243.76,
+     "t1": 244.16,
+     "key": "ripples"
+    },
+    {
+     "w": "in",
+     "t0": 244.24,
+     "t1": 244.32,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 244.4,
+     "t1": 244.48,
+     "key": "the"
+    },
+    {
+     "w": "pattern",
+     "t0": 244.64,
+     "t1": 244.8,
+     "key": "pattern"
+    },
+    {
+     "w": "of",
+     "t0": 244.88,
+     "t1": 245.04,
+     "key": "of"
+    },
+    {
+     "w": "cones,",
+     "t0": 245.2,
+     "t1": 246.08,
+     "key": "cones"
+    },
+    {
+     "w": "the",
+     "t0": 246.16,
+     "t1": 246.24,
+     "key": "the"
+    },
+    {
+     "w": "gravitational",
+     "t0": 246.36,
+     "t1": 247.12,
+     "key": "gravitational"
+    },
+    {
+     "w": "waves,",
+     "t0": 247.36,
+     "t1": 248.24,
+     "key": "waves"
+    },
+    {
+     "w": "each",
+     "t0": 248.32,
+     "t1": 248.48,
+     "key": "each"
+    },
+    {
+     "w": "of",
+     "t0": 248.56,
+     "t1": 248.64,
+     "key": "of"
+    },
+    {
+     "w": "which",
+     "t0": 248.72,
+     "t1": 249.04,
+     "key": "which"
+    },
+    {
+     "w": "stretches",
+     "t0": 249.12,
+     "t1": 249.6,
+     "key": "stretches"
+    },
+    {
+     "w": "space",
+     "t0": 249.84,
+     "t1": 250.08,
+     "key": "space"
+    },
+    {
+     "w": "in",
+     "t0": 250.2,
+     "t1": 250.32,
+     "key": "in"
+    },
+    {
+     "w": "one",
+     "t0": 250.4,
+     "t1": 250.56,
+     "key": "one"
+    },
+    {
+     "w": "direction",
+     "t0": 251.04,
+     "t1": 251.52,
+     "key": "direction"
+    },
+    {
+     "w": "while",
+     "t0": 251.68,
+     "t1": 251.84,
+     "key": "while"
+    },
+    {
+     "w": "squeezing",
+     "t0": 251.92,
+     "t1": 252.4,
+     "key": "squeezing"
+    },
+    {
+     "w": "it",
+     "t0": 252.48,
+     "t1": 252.56,
+     "key": "it"
+    },
+    {
+     "w": "in",
+     "t0": 252.64,
+     "t1": 252.72,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 252.8,
+     "t1": 252.88,
+     "key": "the"
+    },
+    {
+     "w": "other.",
+     "t0": 253.36,
+     "t1": 253.92,
+     "key": "other"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "act": "waves",
+   "start": 254.62,
+   "speech": [
+    254.62,
+    266.22
+   ],
+   "text": "On a wall of light, such a wave shows up in the rings of rays that make up the wall, each ring being pulled into an oval and back again as the light climbs.",
+   "words": [
+    {
+     "w": "On",
+     "t0": 254.62,
+     "t1": 254.78,
+     "key": "on"
+    },
+    {
+     "w": "a",
+     "t0": 254.82,
+     "t1": 254.86,
+     "key": "a"
+    },
+    {
+     "w": "wall",
+     "t0": 254.94,
+     "t1": 255.18,
+     "key": "wall"
+    },
+    {
+     "w": "of",
+     "t0": 255.26,
+     "t1": 255.34,
+     "key": "of"
+    },
+    {
+     "w": "light,",
+     "t0": 255.42,
+     "t1": 256.14,
+     "key": "light"
+    },
+    {
+     "w": "such",
+     "t0": 256.22,
+     "t1": 256.46,
+     "key": "such"
+    },
+    {
+     "w": "a",
+     "t0": 256.5,
+     "t1": 256.54,
+     "key": "a"
+    },
+    {
+     "w": "wave",
+     "t0": 256.62,
+     "t1": 257.02,
+     "key": "wave"
+    },
+    {
+     "w": "shows",
+     "t0": 257.18,
+     "t1": 257.34,
+     "key": "shows"
+    },
+    {
+     "w": "up",
+     "t0": 257.42,
+     "t1": 257.58,
+     "key": "up"
+    },
+    {
+     "w": "in",
+     "t0": 257.66,
+     "t1": 257.74,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 257.82,
+     "t1": 257.9,
+     "key": "the"
+    },
+    {
+     "w": "rings",
+     "t0": 257.98,
+     "t1": 258.22,
+     "key": "rings"
+    },
+    {
+     "w": "of",
+     "t0": 258.3,
+     "t1": 258.46,
+     "key": "of"
+    },
+    {
+     "w": "rays",
+     "t0": 258.7,
+     "t1": 258.94,
+     "key": "rays"
+    },
+    {
+     "w": "that",
+     "t0": 259.02,
+     "t1": 259.1,
+     "key": "that"
+    },
+    {
+     "w": "make",
+     "t0": 259.18,
+     "t1": 259.34,
+     "key": "make"
+    },
+    {
+     "w": "up",
+     "t0": 259.42,
+     "t1": 259.58,
+     "key": "up"
+    },
+    {
+     "w": "the",
+     "t0": 259.66,
+     "t1": 259.74,
+     "key": "the"
+    },
+    {
+     "w": "wall,",
+     "t0": 260.22,
+     "t1": 260.74,
+     "key": "wall"
+    },
+    {
+     "w": "each",
+     "t0": 260.78,
+     "t1": 261.02,
+     "key": "each"
+    },
+    {
+     "w": "ring",
+     "t0": 261.1,
+     "t1": 261.42,
+     "key": "ring"
+    },
+    {
+     "w": "being",
+     "t0": 261.58,
+     "t1": 261.74,
+     "key": "being"
+    },
+    {
+     "w": "pulled",
+     "t0": 261.82,
+     "t1": 262.14,
+     "key": "pulled"
+    },
+    {
+     "w": "into",
+     "t0": 262.26,
+     "t1": 262.38,
+     "key": "into"
+    },
+    {
+     "w": "an",
+     "t0": 262.5,
+     "t1": 262.62,
+     "key": "an"
+    },
+    {
+     "w": "oval",
+     "t0": 262.7,
+     "t1": 263.26,
+     "key": "oval"
+    },
+    {
+     "w": "and",
+     "t0": 263.38,
+     "t1": 263.5,
+     "key": "and"
+    },
+    {
+     "w": "back",
+     "t0": 263.58,
+     "t1": 263.66,
+     "key": "back"
+    },
+    {
+     "w": "again",
+     "t0": 263.74,
+     "t1": 264.22,
+     "key": "again"
+    },
+    {
+     "w": "as",
+     "t0": 264.3,
+     "t1": 264.38,
+     "key": "as"
+    },
+    {
+     "w": "the",
+     "t0": 264.46,
+     "t1": 264.54,
+     "key": "the"
+    },
+    {
+     "w": "light",
+     "t0": 264.62,
+     "t1": 264.86,
+     "key": "light"
+    },
+    {
+     "w": "climbs.",
+     "t0": 264.94,
+     "t1": 266.22,
+     "key": "climbs"
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "act": "waves",
+   "start": 266.92,
+   "speech": [
+    266.92,
+    279.72
+   ],
+   "text": "Einstein's equations then settle how fast the cone opens, and their rule is that any such stretching, whichever way it runs, makes the rays lean slightly toward one another.",
+   "words": [
+    {
+     "w": "Einstein's",
+     "t0": 266.92,
+     "t1": 267.48,
+     "key": "einstein's"
+    },
+    {
+     "w": "equations",
+     "t0": 267.56,
+     "t1": 268.28,
+     "key": "equations"
+    },
+    {
+     "w": "then",
+     "t0": 268.36,
+     "t1": 268.68,
+     "key": "then"
+    },
+    {
+     "w": "settle",
+     "t0": 268.76,
+     "t1": 269.16,
+     "key": "settle"
+    },
+    {
+     "w": "how",
+     "t0": 269.24,
+     "t1": 269.48,
+     "key": "how"
+    },
+    {
+     "w": "fast",
+     "t0": 269.64,
+     "t1": 269.96,
+     "key": "fast"
+    },
+    {
+     "w": "the",
+     "t0": 270.04,
+     "t1": 270.12,
+     "key": "the"
+    },
+    {
+     "w": "cone",
+     "t0": 270.2,
+     "t1": 270.44,
+     "key": "cone"
+    },
+    {
+     "w": "opens,",
+     "t0": 270.6,
+     "t1": 271.613,
+     "key": "opens"
+    },
+    {
+     "w": "and",
+     "t0": 271.667,
+     "t1": 271.72,
+     "key": "and"
+    },
+    {
+     "w": "their",
+     "t0": 271.84,
+     "t1": 271.96,
+     "key": "their"
+    },
+    {
+     "w": "rule",
+     "t0": 272.04,
+     "t1": 272.44,
+     "key": "rule"
+    },
+    {
+     "w": "is",
+     "t0": 272.52,
+     "t1": 272.6,
+     "key": "is"
+    },
+    {
+     "w": "that",
+     "t0": 272.68,
+     "t1": 272.92,
+     "key": "that"
+    },
+    {
+     "w": "any",
+     "t0": 273.0,
+     "t1": 273.24,
+     "key": "any"
+    },
+    {
+     "w": "such",
+     "t0": 273.32,
+     "t1": 273.56,
+     "key": "such"
+    },
+    {
+     "w": "stretching,",
+     "t0": 273.64,
+     "t1": 274.48,
+     "key": "stretching"
+    },
+    {
+     "w": "whichever",
+     "t0": 274.52,
+     "t1": 274.92,
+     "key": "whichever"
+    },
+    {
+     "w": "way",
+     "t0": 275.0,
+     "t1": 275.08,
+     "key": "way"
+    },
+    {
+     "w": "it",
+     "t0": 275.16,
+     "t1": 275.24,
+     "key": "it"
+    },
+    {
+     "w": "runs,",
+     "t0": 275.32,
+     "t1": 276.12,
+     "key": "runs"
+    },
+    {
+     "w": "makes",
+     "t0": 276.2,
+     "t1": 276.44,
+     "key": "makes"
+    },
+    {
+     "w": "the",
+     "t0": 276.52,
+     "t1": 276.6,
+     "key": "the"
+    },
+    {
+     "w": "rays",
+     "t0": 276.8,
+     "t1": 277.0,
+     "key": "rays"
+    },
+    {
+     "w": "lean",
+     "t0": 277.16,
+     "t1": 277.48,
+     "key": "lean"
+    },
+    {
+     "w": "slightly",
+     "t0": 277.56,
+     "t1": 278.04,
+     "key": "slightly"
+    },
+    {
+     "w": "toward",
+     "t0": 278.12,
+     "t1": 278.52,
+     "key": "toward"
+    },
+    {
+     "w": "one",
+     "t0": 278.6,
+     "t1": 278.68,
+     "key": "one"
+    },
+    {
+     "w": "another.",
+     "t0": 278.76,
+     "t1": 279.72,
+     "key": "another"
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "act": "waves",
+   "start": 280.42,
+   "speech": [
+    280.42,
+    290.9
+   ],
+   "text": "A cone that carries gravitational waves therefore widens less with every tick, and its rays need more ticks to reach a rim of the same size.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 280.42,
+     "t1": 280.58,
+     "key": "a"
+    },
+    {
+     "w": "cone",
+     "t0": 280.74,
+     "t1": 280.9,
+     "key": "cone"
+    },
+    {
+     "w": "that",
+     "t0": 280.98,
+     "t1": 281.06,
+     "key": "that"
+    },
+    {
+     "w": "carries",
+     "t0": 281.14,
+     "t1": 281.54,
+     "key": "carries"
+    },
+    {
+     "w": "gravitational",
+     "t0": 281.66,
+     "t1": 282.42,
+     "key": "gravitational"
+    },
+    {
+     "w": "waves",
+     "t0": 282.78,
+     "t1": 283.14,
+     "key": "waves"
+    },
+    {
+     "w": "therefore",
+     "t0": 283.22,
+     "t1": 283.7,
+     "key": "therefore"
+    },
+    {
+     "w": "widens",
+     "t0": 283.78,
+     "t1": 284.34,
+     "key": "widens"
+    },
+    {
+     "w": "less",
+     "t0": 284.42,
+     "t1": 284.74,
+     "key": "less"
+    },
+    {
+     "w": "with",
+     "t0": 284.82,
+     "t1": 284.98,
+     "key": "with"
+    },
+    {
+     "w": "every",
+     "t0": 285.06,
+     "t1": 285.38,
+     "key": "every"
+    },
+    {
+     "w": "tick,",
+     "t0": 285.46,
+     "t1": 286.367,
+     "key": "tick"
+    },
+    {
+     "w": "and",
+     "t0": 286.393,
+     "t1": 286.42,
+     "key": "and"
+    },
+    {
+     "w": "its",
+     "t0": 286.5,
+     "t1": 286.66,
+     "key": "its"
+    },
+    {
+     "w": "rays",
+     "t0": 286.74,
+     "t1": 287.14,
+     "key": "rays"
+    },
+    {
+     "w": "need",
+     "t0": 287.22,
+     "t1": 287.46,
+     "key": "need"
+    },
+    {
+     "w": "more",
+     "t0": 287.54,
+     "t1": 287.78,
+     "key": "more"
+    },
+    {
+     "w": "ticks",
+     "t0": 287.86,
+     "t1": 288.18,
+     "key": "ticks"
+    },
+    {
+     "w": "to",
+     "t0": 288.26,
+     "t1": 288.34,
+     "key": "to"
+    },
+    {
+     "w": "reach",
+     "t0": 288.46,
+     "t1": 288.58,
+     "key": "reach"
+    },
+    {
+     "w": "a",
+     "t0": 288.66,
+     "t1": 288.74,
+     "key": "a"
+    },
+    {
+     "w": "rim",
+     "t0": 288.9,
+     "t1": 289.06,
+     "key": "rim"
+    },
+    {
+     "w": "of",
+     "t0": 289.14,
+     "t1": 289.22,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 289.3,
+     "t1": 289.38,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 289.54,
+     "t1": 289.7,
+     "key": "same"
+    },
+    {
+     "w": "size.",
+     "t0": 289.78,
+     "t1": 290.9,
+     "key": "size"
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "act": "waves",
+   "start": 291.6,
+   "speech": [
+    291.6,
+    300.56
+   ],
+   "text": "Waves can make the clock read later, and they can never make it read earlier, which is the fact behind the paper's central result.",
+   "words": [
+    {
+     "w": "Waves",
+     "t0": 291.6,
+     "t1": 292.08,
+     "key": "waves"
+    },
+    {
+     "w": "can",
+     "t0": 292.16,
+     "t1": 292.24,
+     "key": "can"
+    },
+    {
+     "w": "make",
+     "t0": 292.32,
+     "t1": 292.48,
+     "key": "make"
+    },
+    {
+     "w": "the",
+     "t0": 292.56,
+     "t1": 292.64,
+     "key": "the"
+    },
+    {
+     "w": "clock",
+     "t0": 292.72,
+     "t1": 293.04,
+     "key": "clock"
+    },
+    {
+     "w": "read",
+     "t0": 293.12,
+     "t1": 293.36,
+     "key": "read"
+    },
+    {
+     "w": "later,",
+     "t0": 293.44,
+     "t1": 294.293,
+     "key": "later"
+    },
+    {
+     "w": "and",
+     "t0": 294.347,
+     "t1": 294.4,
+     "key": "and"
+    },
+    {
+     "w": "they",
+     "t0": 294.44,
+     "t1": 294.48,
+     "key": "they"
+    },
+    {
+     "w": "can",
+     "t0": 294.56,
+     "t1": 294.8,
+     "key": "can"
+    },
+    {
+     "w": "never",
+     "t0": 294.96,
+     "t1": 295.12,
+     "key": "never"
+    },
+    {
+     "w": "make",
+     "t0": 295.2,
+     "t1": 295.36,
+     "key": "make"
+    },
+    {
+     "w": "it",
+     "t0": 295.44,
+     "t1": 295.52,
+     "key": "it"
+    },
+    {
+     "w": "read",
+     "t0": 295.6,
+     "t1": 295.84,
+     "key": "read"
+    },
+    {
+     "w": "earlier,",
+     "t0": 295.92,
+     "t1": 297.013,
+     "key": "earlier"
+    },
+    {
+     "w": "which",
+     "t0": 297.067,
+     "t1": 297.12,
+     "key": "which"
+    },
+    {
+     "w": "is",
+     "t0": 297.2,
+     "t1": 297.28,
+     "key": "is"
+    },
+    {
+     "w": "the",
+     "t0": 297.36,
+     "t1": 297.44,
+     "key": "the"
+    },
+    {
+     "w": "fact",
+     "t0": 297.52,
+     "t1": 297.84,
+     "key": "fact"
+    },
+    {
+     "w": "behind",
+     "t0": 297.92,
+     "t1": 298.32,
+     "key": "behind"
+    },
+    {
+     "w": "the",
+     "t0": 298.4,
+     "t1": 298.48,
+     "key": "the"
+    },
+    {
+     "w": "paper's",
+     "t0": 298.64,
+     "t1": 298.96,
+     "key": "paper's"
+    },
+    {
+     "w": "central",
+     "t0": 299.16,
+     "t1": 299.36,
+     "key": "central"
+    },
+    {
+     "w": "result.",
+     "t0": 299.44,
+     "t1": 300.56,
+     "key": "result"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "act": "quantum",
+   "start": 302.26,
+   "speech": [
+    302.26,
+    313.14
+   ],
+   "text": "In the quantum version of this picture, the waves on a wall come in whole units called gravitons, and the wall no longer has one definite pattern of them.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 302.26,
+     "t1": 302.42,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 302.46,
+     "t1": 302.5,
+     "key": "the"
+    },
+    {
+     "w": "quantum",
+     "t0": 302.58,
+     "t1": 303.06,
+     "key": "quantum"
+    },
+    {
+     "w": "version",
+     "t0": 303.14,
+     "t1": 303.46,
+     "key": "version"
+    },
+    {
+     "w": "of",
+     "t0": 303.54,
+     "t1": 303.62,
+     "key": "of"
+    },
+    {
+     "w": "this",
+     "t0": 303.74,
+     "t1": 303.86,
+     "key": "this"
+    },
+    {
+     "w": "picture,",
+     "t0": 304.3,
+     "t1": 304.78,
+     "key": "picture"
+    },
+    {
+     "w": "the",
+     "t0": 304.82,
+     "t1": 304.9,
+     "key": "the"
+    },
+    {
+     "w": "waves",
+     "t0": 304.98,
+     "t1": 305.3,
+     "key": "waves"
+    },
+    {
+     "w": "on",
+     "t0": 305.34,
+     "t1": 305.38,
+     "key": "on"
+    },
+    {
+     "w": "a",
+     "t0": 305.46,
+     "t1": 305.54,
+     "key": "a"
+    },
+    {
+     "w": "wall",
+     "t0": 305.62,
+     "t1": 306.1,
+     "key": "wall"
+    },
+    {
+     "w": "come",
+     "t0": 306.18,
+     "t1": 306.26,
+     "key": "come"
+    },
+    {
+     "w": "in",
+     "t0": 306.34,
+     "t1": 306.5,
+     "key": "in"
+    },
+    {
+     "w": "whole",
+     "t0": 306.58,
+     "t1": 306.82,
+     "key": "whole"
+    },
+    {
+     "w": "units",
+     "t0": 306.98,
+     "t1": 307.46,
+     "key": "units"
+    },
+    {
+     "w": "called",
+     "t0": 307.54,
+     "t1": 307.86,
+     "key": "called"
+    },
+    {
+     "w": "gravitons,",
+     "t0": 307.98,
+     "t1": 309.087,
+     "key": "gravitons"
+    },
+    {
+     "w": "and",
+     "t0": 309.113,
+     "t1": 309.14,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 309.22,
+     "t1": 309.3,
+     "key": "the"
+    },
+    {
+     "w": "wall",
+     "t0": 309.38,
+     "t1": 309.7,
+     "key": "wall"
+    },
+    {
+     "w": "no",
+     "t0": 309.86,
+     "t1": 310.02,
+     "key": "no"
+    },
+    {
+     "w": "longer",
+     "t0": 310.14,
+     "t1": 310.34,
+     "key": "longer"
+    },
+    {
+     "w": "has",
+     "t0": 310.42,
+     "t1": 310.66,
+     "key": "has"
+    },
+    {
+     "w": "one",
+     "t0": 310.74,
+     "t1": 311.06,
+     "key": "one"
+    },
+    {
+     "w": "definite",
+     "t0": 311.18,
+     "t1": 311.54,
+     "key": "definite"
+    },
+    {
+     "w": "pattern",
+     "t0": 311.62,
+     "t1": 311.94,
+     "key": "pattern"
+    },
+    {
+     "w": "of",
+     "t0": 312.02,
+     "t1": 312.1,
+     "key": "of"
+    },
+    {
+     "w": "them.",
+     "t0": 312.22,
+     "t1": 313.14,
+     "key": "them"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "act": "quantum",
+   "start": 313.84,
+   "speech": [
+    313.84,
+    323.12
+   ],
+   "text": "Suppose the lower wall of a diamond starts with one pattern, and we ask how likely it is that the upper wall ends with another.",
+   "words": [
+    {
+     "w": "Suppose",
+     "t0": 313.84,
+     "t1": 314.32,
+     "key": "suppose"
+    },
+    {
+     "w": "the",
+     "t0": 314.4,
+     "t1": 314.56,
+     "key": "the"
+    },
+    {
+     "w": "lower",
+     "t0": 314.64,
+     "t1": 314.88,
+     "key": "lower"
+    },
+    {
+     "w": "wall",
+     "t0": 314.96,
+     "t1": 315.2,
+     "key": "wall"
+    },
+    {
+     "w": "of",
+     "t0": 315.28,
+     "t1": 315.36,
+     "key": "of"
+    },
+    {
+     "w": "a",
+     "t0": 315.4,
+     "t1": 315.44,
+     "key": "a"
+    },
+    {
+     "w": "diamond",
+     "t0": 315.52,
+     "t1": 316.16,
+     "key": "diamond"
+    },
+    {
+     "w": "starts",
+     "t0": 316.24,
+     "t1": 316.56,
+     "key": "starts"
+    },
+    {
+     "w": "with",
+     "t0": 316.64,
+     "t1": 316.8,
+     "key": "with"
+    },
+    {
+     "w": "one",
+     "t0": 316.88,
+     "t1": 317.12,
+     "key": "one"
+    },
+    {
+     "w": "pattern,",
+     "t0": 317.6,
+     "t1": 318.133,
+     "key": "pattern"
+    },
+    {
+     "w": "and",
+     "t0": 318.187,
+     "t1": 318.24,
+     "key": "and"
+    },
+    {
+     "w": "we",
+     "t0": 318.32,
+     "t1": 318.4,
+     "key": "we"
+    },
+    {
+     "w": "ask",
+     "t0": 318.48,
+     "t1": 318.96,
+     "key": "ask"
+    },
+    {
+     "w": "how",
+     "t0": 319.04,
+     "t1": 319.28,
+     "key": "how"
+    },
+    {
+     "w": "likely",
+     "t0": 319.48,
+     "t1": 319.68,
+     "key": "likely"
+    },
+    {
+     "w": "it",
+     "t0": 319.76,
+     "t1": 319.84,
+     "key": "it"
+    },
+    {
+     "w": "is",
+     "t0": 319.92,
+     "t1": 320.24,
+     "key": "is"
+    },
+    {
+     "w": "that",
+     "t0": 320.32,
+     "t1": 320.4,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 320.52,
+     "t1": 320.64,
+     "key": "the"
+    },
+    {
+     "w": "upper",
+     "t0": 320.76,
+     "t1": 320.88,
+     "key": "upper"
+    },
+    {
+     "w": "wall",
+     "t0": 320.96,
+     "t1": 321.36,
+     "key": "wall"
+    },
+    {
+     "w": "ends",
+     "t0": 321.44,
+     "t1": 321.68,
+     "key": "ends"
+    },
+    {
+     "w": "with",
+     "t0": 321.76,
+     "t1": 321.84,
+     "key": "with"
+    },
+    {
+     "w": "another.",
+     "t0": 321.92,
+     "t1": 323.12,
+     "key": "another"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "act": "quantum",
+   "start": 323.82,
+   "speech": [
+    323.82,
+    333.26
+   ],
+   "text": "As before, every way of getting from the first to the second contributes an arrow, and the longer the total, the greater the chance.",
+   "words": [
+    {
+     "w": "As",
+     "t0": 323.82,
+     "t1": 324.06,
+     "key": "as"
+    },
+    {
+     "w": "before,",
+     "t0": 324.14,
+     "t1": 325.02,
+     "key": "before"
+    },
+    {
+     "w": "every",
+     "t0": 325.18,
+     "t1": 325.34,
+     "key": "every"
+    },
+    {
+     "w": "way",
+     "t0": 325.42,
+     "t1": 325.66,
+     "key": "way"
+    },
+    {
+     "w": "of",
+     "t0": 325.74,
+     "t1": 325.82,
+     "key": "of"
+    },
+    {
+     "w": "getting",
+     "t0": 325.9,
+     "t1": 326.22,
+     "key": "getting"
+    },
+    {
+     "w": "from",
+     "t0": 326.3,
+     "t1": 326.46,
+     "key": "from"
+    },
+    {
+     "w": "the",
+     "t0": 326.5,
+     "t1": 326.54,
+     "key": "the"
+    },
+    {
+     "w": "first",
+     "t0": 326.7,
+     "t1": 327.1,
+     "key": "first"
+    },
+    {
+     "w": "to",
+     "t0": 327.26,
+     "t1": 327.34,
+     "key": "to"
+    },
+    {
+     "w": "the",
+     "t0": 327.42,
+     "t1": 327.5,
+     "key": "the"
+    },
+    {
+     "w": "second",
+     "t0": 327.58,
+     "t1": 328.06,
+     "key": "second"
+    },
+    {
+     "w": "contributes",
+     "t0": 328.3,
+     "t1": 328.94,
+     "key": "contributes"
+    },
+    {
+     "w": "an",
+     "t0": 328.98,
+     "t1": 329.02,
+     "key": "an"
+    },
+    {
+     "w": "arrow,",
+     "t0": 329.18,
+     "t1": 330.14,
+     "key": "arrow"
+    },
+    {
+     "w": "and",
+     "t0": 330.22,
+     "t1": 330.3,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 330.34,
+     "t1": 330.38,
+     "key": "the"
+    },
+    {
+     "w": "longer",
+     "t0": 330.54,
+     "t1": 330.78,
+     "key": "longer"
+    },
+    {
+     "w": "the",
+     "t0": 330.86,
+     "t1": 330.94,
+     "key": "the"
+    },
+    {
+     "w": "total,",
+     "t0": 331.02,
+     "t1": 331.74,
+     "key": "total"
+    },
+    {
+     "w": "the",
+     "t0": 331.78,
+     "t1": 331.82,
+     "key": "the"
+    },
+    {
+     "w": "greater",
+     "t0": 331.98,
+     "t1": 332.3,
+     "key": "greater"
+    },
+    {
+     "w": "the",
+     "t0": 332.38,
+     "t1": 332.46,
+     "key": "the"
+    },
+    {
+     "w": "chance.",
+     "t0": 332.54,
+     "t1": 333.26,
+     "key": "chance"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "act": "quantum",
+   "start": 333.96,
+   "speech": [
+    333.96,
+    341.32
+   ],
+   "text": "Different patterns give different clock readings, so a single diamond can hold many readings at once.",
+   "words": [
+    {
+     "w": "Different",
+     "t0": 333.96,
+     "t1": 334.28,
+     "key": "different"
+    },
+    {
+     "w": "patterns",
+     "t0": 334.44,
+     "t1": 335.0,
+     "key": "patterns"
+    },
+    {
+     "w": "give",
+     "t0": 335.08,
+     "t1": 335.32,
+     "key": "give"
+    },
+    {
+     "w": "different",
+     "t0": 335.4,
+     "t1": 335.8,
+     "key": "different"
+    },
+    {
+     "w": "clock",
+     "t0": 335.96,
+     "t1": 336.12,
+     "key": "clock"
+    },
+    {
+     "w": "readings,",
+     "t0": 336.2,
+     "t1": 337.16,
+     "key": "readings"
+    },
+    {
+     "w": "so",
+     "t0": 337.28,
+     "t1": 337.4,
+     "key": "so"
+    },
+    {
+     "w": "a",
+     "t0": 337.48,
+     "t1": 337.64,
+     "key": "a"
+    },
+    {
+     "w": "single",
+     "t0": 337.84,
+     "t1": 338.04,
+     "key": "single"
+    },
+    {
+     "w": "diamond",
+     "t0": 338.12,
+     "t1": 338.68,
+     "key": "diamond"
+    },
+    {
+     "w": "can",
+     "t0": 338.76,
+     "t1": 338.92,
+     "key": "can"
+    },
+    {
+     "w": "hold",
+     "t0": 339.08,
+     "t1": 339.24,
+     "key": "hold"
+    },
+    {
+     "w": "many",
+     "t0": 339.32,
+     "t1": 339.56,
+     "key": "many"
+    },
+    {
+     "w": "readings",
+     "t0": 339.64,
+     "t1": 340.04,
+     "key": "readings"
+    },
+    {
+     "w": "at",
+     "t0": 340.12,
+     "t1": 340.2,
+     "key": "at"
+    },
+    {
+     "w": "once.",
+     "t0": 340.28,
+     "t1": 341.32,
+     "key": "once"
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "act": "quantum",
+   "start": 342.02,
+   "speech": [
+    342.02,
+    354.74
+   ],
+   "text": "To cover a larger region, the paper slices off the tips of its diamonds and joins them cap to cap, requiring the pattern on each shared cap to look the same from both sides.",
+   "words": [
+    {
+     "w": "To",
+     "t0": 342.02,
+     "t1": 342.1,
+     "key": "to"
+    },
+    {
+     "w": "cover",
+     "t0": 342.18,
+     "t1": 342.5,
+     "key": "cover"
+    },
+    {
+     "w": "a",
+     "t0": 342.58,
+     "t1": 342.66,
+     "key": "a"
+    },
+    {
+     "w": "larger",
+     "t0": 342.82,
+     "t1": 343.06,
+     "key": "larger"
+    },
+    {
+     "w": "region,",
+     "t0": 343.14,
+     "t1": 343.94,
+     "key": "region"
+    },
+    {
+     "w": "the",
+     "t0": 344.02,
+     "t1": 344.1,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 344.18,
+     "t1": 344.58,
+     "key": "paper"
+    },
+    {
+     "w": "slices",
+     "t0": 344.62,
+     "t1": 345.06,
+     "key": "slices"
+    },
+    {
+     "w": "off",
+     "t0": 345.14,
+     "t1": 345.3,
+     "key": "off"
+    },
+    {
+     "w": "the",
+     "t0": 345.38,
+     "t1": 345.46,
+     "key": "the"
+    },
+    {
+     "w": "tips",
+     "t0": 345.54,
+     "t1": 345.78,
+     "key": "tips"
+    },
+    {
+     "w": "of",
+     "t0": 345.86,
+     "t1": 345.94,
+     "key": "of"
+    },
+    {
+     "w": "its",
+     "t0": 346.02,
+     "t1": 346.1,
+     "key": "its"
+    },
+    {
+     "w": "diamonds",
+     "t0": 346.18,
+     "t1": 346.98,
+     "key": "diamonds"
+    },
+    {
+     "w": "and",
+     "t0": 347.06,
+     "t1": 347.14,
+     "key": "and"
+    },
+    {
+     "w": "joins",
+     "t0": 347.22,
+     "t1": 347.54,
+     "key": "joins"
+    },
+    {
+     "w": "them",
+     "t0": 347.7,
+     "t1": 347.86,
+     "key": "them"
+    },
+    {
+     "w": "cap",
+     "t0": 347.94,
+     "t1": 348.18,
+     "key": "cap"
+    },
+    {
+     "w": "to",
+     "t0": 348.26,
+     "t1": 348.34,
+     "key": "to"
+    },
+    {
+     "w": "cap,",
+     "t0": 348.42,
+     "t1": 349.26,
+     "key": "cap"
+    },
+    {
+     "w": "requiring",
+     "t0": 349.3,
+     "t1": 349.86,
+     "key": "requiring"
+    },
+    {
+     "w": "the",
+     "t0": 349.94,
+     "t1": 350.02,
+     "key": "the"
+    },
+    {
+     "w": "pattern",
+     "t0": 350.22,
+     "t1": 350.42,
+     "key": "pattern"
+    },
+    {
+     "w": "on",
+     "t0": 350.5,
+     "t1": 350.66,
+     "key": "on"
+    },
+    {
+     "w": "each",
+     "t0": 350.74,
+     "t1": 350.98,
+     "key": "each"
+    },
+    {
+     "w": "shared",
+     "t0": 351.06,
+     "t1": 351.38,
+     "key": "shared"
+    },
+    {
+     "w": "cap",
+     "t0": 351.46,
+     "t1": 351.94,
+     "key": "cap"
+    },
+    {
+     "w": "to",
+     "t0": 352.02,
+     "t1": 352.1,
+     "key": "to"
+    },
+    {
+     "w": "look",
+     "t0": 352.18,
+     "t1": 352.26,
+     "key": "look"
+    },
+    {
+     "w": "the",
+     "t0": 352.34,
+     "t1": 352.5,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 352.7,
+     "t1": 352.9,
+     "key": "same"
+    },
+    {
+     "w": "from",
+     "t0": 352.98,
+     "t1": 353.14,
+     "key": "from"
+    },
+    {
+     "w": "both",
+     "t0": 353.3,
+     "t1": 353.46,
+     "key": "both"
+    },
+    {
+     "w": "sides.",
+     "t0": 353.54,
+     "t1": 354.74,
+     "key": "sides"
+    }
+   ]
+  },
+  {
+   "id": "E6",
+   "act": "quantum",
+   "start": 355.44,
+   "speech": [
+    355.44,
+    367.44
+   ],
+   "text": "Every pattern that the shared cap could carry is one way of getting from the start of the lower diamond to the end of the upper one, so each gives one more arrow for the chain.",
+   "words": [
+    {
+     "w": "Every",
+     "t0": 355.44,
+     "t1": 355.68,
+     "key": "every"
+    },
+    {
+     "w": "pattern",
+     "t0": 355.84,
+     "t1": 356.24,
+     "key": "pattern"
+    },
+    {
+     "w": "that",
+     "t0": 356.32,
+     "t1": 356.48,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 356.56,
+     "t1": 356.64,
+     "key": "the"
+    },
+    {
+     "w": "shared",
+     "t0": 356.8,
+     "t1": 356.96,
+     "key": "shared"
+    },
+    {
+     "w": "cap",
+     "t0": 357.04,
+     "t1": 357.28,
+     "key": "cap"
+    },
+    {
+     "w": "could",
+     "t0": 357.4,
+     "t1": 357.52,
+     "key": "could"
+    },
+    {
+     "w": "carry",
+     "t0": 357.6,
+     "t1": 358.32,
+     "key": "carry"
+    },
+    {
+     "w": "is",
+     "t0": 358.4,
+     "t1": 358.64,
+     "key": "is"
+    },
+    {
+     "w": "one",
+     "t0": 358.72,
+     "t1": 358.88,
+     "key": "one"
+    },
+    {
+     "w": "way",
+     "t0": 358.96,
+     "t1": 359.12,
+     "key": "way"
+    },
+    {
+     "w": "of",
+     "t0": 359.2,
+     "t1": 359.28,
+     "key": "of"
+    },
+    {
+     "w": "getting",
+     "t0": 359.36,
+     "t1": 359.68,
+     "key": "getting"
+    },
+    {
+     "w": "from",
+     "t0": 359.76,
+     "t1": 359.84,
+     "key": "from"
+    },
+    {
+     "w": "the",
+     "t0": 359.92,
+     "t1": 360.0,
+     "key": "the"
+    },
+    {
+     "w": "start",
+     "t0": 360.16,
+     "t1": 360.4,
+     "key": "start"
+    },
+    {
+     "w": "of",
+     "t0": 360.48,
+     "t1": 360.56,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 360.64,
+     "t1": 360.72,
+     "key": "the"
+    },
+    {
+     "w": "lower",
+     "t0": 360.88,
+     "t1": 361.04,
+     "key": "lower"
+    },
+    {
+     "w": "diamond",
+     "t0": 361.44,
+     "t1": 361.84,
+     "key": "diamond"
+    },
+    {
+     "w": "to",
+     "t0": 361.88,
+     "t1": 361.92,
+     "key": "to"
+    },
+    {
+     "w": "the",
+     "t0": 362.0,
+     "t1": 362.16,
+     "key": "the"
+    },
+    {
+     "w": "end",
+     "t0": 362.24,
+     "t1": 362.48,
+     "key": "end"
+    },
+    {
+     "w": "of",
+     "t0": 362.52,
+     "t1": 362.56,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 362.64,
+     "t1": 362.72,
+     "key": "the"
+    },
+    {
+     "w": "upper",
+     "t0": 362.8,
+     "t1": 363.04,
+     "key": "upper"
+    },
+    {
+     "w": "one,",
+     "t0": 363.12,
+     "t1": 363.96,
+     "key": "one"
+    },
+    {
+     "w": "so",
+     "t0": 364.0,
+     "t1": 364.24,
+     "key": "so"
+    },
+    {
+     "w": "each",
+     "t0": 364.32,
+     "t1": 364.64,
+     "key": "each"
+    },
+    {
+     "w": "gives",
+     "t0": 364.72,
+     "t1": 365.04,
+     "key": "gives"
+    },
+    {
+     "w": "one",
+     "t0": 365.12,
+     "t1": 365.28,
+     "key": "one"
+    },
+    {
+     "w": "more",
+     "t0": 365.36,
+     "t1": 365.6,
+     "key": "more"
+    },
+    {
+     "w": "arrow",
+     "t0": 365.68,
+     "t1": 366.0,
+     "key": "arrow"
+    },
+    {
+     "w": "for",
+     "t0": 366.08,
+     "t1": 366.16,
+     "key": "for"
+    },
+    {
+     "w": "the",
+     "t0": 366.24,
+     "t1": 366.32,
+     "key": "the"
+    },
+    {
+     "w": "chain.",
+     "t0": 366.84,
+     "t1": 367.44,
+     "key": "chain"
+    }
+   ]
+  },
+  {
+   "id": "E7",
+   "act": "quantum",
+   "start": 368.14,
+   "speech": [
+    368.14,
+    379.82
+   ],
+   "text": "Repeating such joins, cap to cap in time and rim to rim in space, lets the same recipe cover as large a stretch of spacetime as we wish.",
+   "words": [
+    {
+     "w": "Repeating",
+     "t0": 368.14,
+     "t1": 368.7,
+     "key": "repeating"
+    },
+    {
+     "w": "such",
+     "t0": 368.86,
+     "t1": 369.1,
+     "key": "such"
+    },
+    {
+     "w": "joins,",
+     "t0": 369.18,
+     "t1": 369.98,
+     "key": "joins"
+    },
+    {
+     "w": "cap",
+     "t0": 370.06,
+     "t1": 370.3,
+     "key": "cap"
+    },
+    {
+     "w": "to",
+     "t0": 370.38,
+     "t1": 370.46,
+     "key": "to"
+    },
+    {
+     "w": "cap",
+     "t0": 370.54,
+     "t1": 370.86,
+     "key": "cap"
+    },
+    {
+     "w": "in",
+     "t0": 370.94,
+     "t1": 371.1,
+     "key": "in"
+    },
+    {
+     "w": "time",
+     "t0": 371.18,
+     "t1": 371.9,
+     "key": "time"
+    },
+    {
+     "w": "and",
+     "t0": 372.02,
+     "t1": 372.14,
+     "key": "and"
+    },
+    {
+     "w": "rim",
+     "t0": 372.3,
+     "t1": 372.46,
+     "key": "rim"
+    },
+    {
+     "w": "to",
+     "t0": 372.54,
+     "t1": 372.62,
+     "key": "to"
+    },
+    {
+     "w": "rim",
+     "t0": 372.7,
+     "t1": 373.02,
+     "key": "rim"
+    },
+    {
+     "w": "in",
+     "t0": 373.1,
+     "t1": 373.26,
+     "key": "in"
+    },
+    {
+     "w": "space,",
+     "t0": 373.34,
+     "t1": 374.34,
+     "key": "space"
+    },
+    {
+     "w": "lets",
+     "t0": 374.38,
+     "t1": 374.62,
+     "key": "lets"
+    },
+    {
+     "w": "the",
+     "t0": 374.7,
+     "t1": 374.86,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 375.02,
+     "t1": 375.18,
+     "key": "same"
+    },
+    {
+     "w": "recipe",
+     "t0": 375.26,
+     "t1": 375.74,
+     "key": "recipe"
+    },
+    {
+     "w": "cover",
+     "t0": 375.82,
+     "t1": 376.14,
+     "key": "cover"
+    },
+    {
+     "w": "as",
+     "t0": 376.22,
+     "t1": 376.38,
+     "key": "as"
+    },
+    {
+     "w": "large",
+     "t0": 376.46,
+     "t1": 376.7,
+     "key": "large"
+    },
+    {
+     "w": "a",
+     "t0": 376.78,
+     "t1": 376.86,
+     "key": "a"
+    },
+    {
+     "w": "stretch",
+     "t0": 376.94,
+     "t1": 377.18,
+     "key": "stretch"
+    },
+    {
+     "w": "of",
+     "t0": 377.26,
+     "t1": 377.34,
+     "key": "of"
+    },
+    {
+     "w": "spacetime",
+     "t0": 377.5,
+     "t1": 378.22,
+     "key": "spacetime"
+    },
+    {
+     "w": "as",
+     "t0": 378.3,
+     "t1": 378.38,
+     "key": "as"
+    },
+    {
+     "w": "we",
+     "t0": 378.46,
+     "t1": 378.62,
+     "key": "we"
+    },
+    {
+     "w": "wish.",
+     "t0": 379.18,
+     "t1": 379.82,
+     "key": "wish"
+    }
+   ]
+  },
+  {
+   "id": "E8",
+   "act": "quantum",
+   "start": 380.52,
+   "speech": [
+    380.52,
+    396.36
+   ],
+   "text": "A central claim of the paper is that the chain at each join stays under a fixed ceiling, however many patterns are included and however fine their ripples, because the chances of all outcomes always add up to one.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 380.52,
+     "t1": 380.68,
+     "key": "a"
+    },
+    {
+     "w": "central",
+     "t0": 380.88,
+     "t1": 381.08,
+     "key": "central"
+    },
+    {
+     "w": "claim",
+     "t0": 381.16,
+     "t1": 381.48,
+     "key": "claim"
+    },
+    {
+     "w": "of",
+     "t0": 381.56,
+     "t1": 381.64,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 381.72,
+     "t1": 381.8,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 382.12,
+     "t1": 382.44,
+     "key": "paper"
+    },
+    {
+     "w": "is",
+     "t0": 382.52,
+     "t1": 382.6,
+     "key": "is"
+    },
+    {
+     "w": "that",
+     "t0": 382.68,
+     "t1": 382.84,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 382.92,
+     "t1": 383.0,
+     "key": "the"
+    },
+    {
+     "w": "chain",
+     "t0": 383.08,
+     "t1": 383.4,
+     "key": "chain"
+    },
+    {
+     "w": "at",
+     "t0": 383.52,
+     "t1": 383.64,
+     "key": "at"
+    },
+    {
+     "w": "each",
+     "t0": 383.72,
+     "t1": 383.96,
+     "key": "each"
+    },
+    {
+     "w": "join",
+     "t0": 384.04,
+     "t1": 384.6,
+     "key": "join"
+    },
+    {
+     "w": "stays",
+     "t0": 384.68,
+     "t1": 385.08,
+     "key": "stays"
+    },
+    {
+     "w": "under",
+     "t0": 385.16,
+     "t1": 385.4,
+     "key": "under"
+    },
+    {
+     "w": "a",
+     "t0": 385.56,
+     "t1": 385.6,
+     "key": "a"
+    },
+    {
+     "w": "fixed",
+     "t0": 385.64,
+     "t1": 386.04,
+     "key": "fixed"
+    },
+    {
+     "w": "ceiling,",
+     "t0": 386.12,
+     "t1": 387.04,
+     "key": "ceiling"
+    },
+    {
+     "w": "however",
+     "t0": 387.08,
+     "t1": 387.48,
+     "key": "however"
+    },
+    {
+     "w": "many",
+     "t0": 387.6,
+     "t1": 387.72,
+     "key": "many"
+    },
+    {
+     "w": "patterns",
+     "t0": 387.8,
+     "t1": 388.12,
+     "key": "patterns"
+    },
+    {
+     "w": "are",
+     "t0": 388.2,
+     "t1": 388.28,
+     "key": "are"
+    },
+    {
+     "w": "included",
+     "t0": 388.72,
+     "t1": 389.16,
+     "key": "included"
+    },
+    {
+     "w": "and",
+     "t0": 389.24,
+     "t1": 389.32,
+     "key": "and"
+    },
+    {
+     "w": "however",
+     "t0": 389.4,
+     "t1": 389.88,
+     "key": "however"
+    },
+    {
+     "w": "fine",
+     "t0": 389.96,
+     "t1": 390.28,
+     "key": "fine"
+    },
+    {
+     "w": "their",
+     "t0": 390.4,
+     "t1": 390.52,
+     "key": "their"
+    },
+    {
+     "w": "ripples,",
+     "t0": 390.64,
+     "t1": 391.587,
+     "key": "ripples"
+    },
+    {
+     "w": "because",
+     "t0": 391.693,
+     "t1": 391.8,
+     "key": "because"
+    },
+    {
+     "w": "the",
+     "t0": 391.88,
+     "t1": 391.96,
+     "key": "the"
+    },
+    {
+     "w": "chances",
+     "t0": 392.04,
+     "t1": 392.52,
+     "key": "chances"
+    },
+    {
+     "w": "of",
+     "t0": 392.64,
+     "t1": 392.76,
+     "key": "of"
+    },
+    {
+     "w": "all",
+     "t0": 392.84,
+     "t1": 393.0,
+     "key": "all"
+    },
+    {
+     "w": "outcomes",
+     "t0": 393.08,
+     "t1": 393.88,
+     "key": "outcomes"
+    },
+    {
+     "w": "always",
+     "t0": 393.96,
+     "t1": 394.36,
+     "key": "always"
+    },
+    {
+     "w": "add",
+     "t0": 394.52,
+     "t1": 394.6,
+     "key": "add"
+    },
+    {
+     "w": "up",
+     "t0": 394.68,
+     "t1": 394.84,
+     "key": "up"
+    },
+    {
+     "w": "to",
+     "t0": 394.92,
+     "t1": 395.08,
+     "key": "to"
+    },
+    {
+     "w": "one.",
+     "t0": 395.16,
+     "t1": 396.36,
+     "key": "one"
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "act": "check",
+   "start": 398.06,
+   "speech": [
+    398.06,
+    408.86
+   ],
+   "text": "If these sums are finite, we should ask how an infinity could ever arise, and the paper illustrates one way with an example small enough to follow.",
+   "words": [
+    {
+     "w": "If",
+     "t0": 398.06,
+     "t1": 398.22,
+     "key": "if"
+    },
+    {
+     "w": "these",
+     "t0": 398.3,
+     "t1": 398.54,
+     "key": "these"
+    },
+    {
+     "w": "sums",
+     "t0": 398.62,
+     "t1": 398.9,
+     "key": "sums"
+    },
+    {
+     "w": "are",
+     "t0": 398.94,
+     "t1": 399.1,
+     "key": "are"
+    },
+    {
+     "w": "finite,",
+     "t0": 399.18,
+     "t1": 400.1,
+     "key": "finite"
+    },
+    {
+     "w": "we",
+     "t0": 400.14,
+     "t1": 400.22,
+     "key": "we"
+    },
+    {
+     "w": "should",
+     "t0": 400.3,
+     "t1": 400.38,
+     "key": "should"
+    },
+    {
+     "w": "ask",
+     "t0": 400.54,
+     "t1": 400.78,
+     "key": "ask"
+    },
+    {
+     "w": "how",
+     "t0": 400.86,
+     "t1": 401.02,
+     "key": "how"
+    },
+    {
+     "w": "an",
+     "t0": 401.06,
+     "t1": 401.1,
+     "key": "an"
+    },
+    {
+     "w": "infinity",
+     "t0": 401.18,
+     "t1": 401.9,
+     "key": "infinity"
+    },
+    {
+     "w": "could",
+     "t0": 401.98,
+     "t1": 402.22,
+     "key": "could"
+    },
+    {
+     "w": "ever",
+     "t0": 402.3,
+     "t1": 402.54,
+     "key": "ever"
+    },
+    {
+     "w": "arise,",
+     "t0": 402.7,
+     "t1": 403.767,
+     "key": "arise"
+    },
+    {
+     "w": "and",
+     "t0": 403.793,
+     "t1": 403.82,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 403.9,
+     "t1": 403.98,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 404.06,
+     "t1": 404.46,
+     "key": "paper"
+    },
+    {
+     "w": "illustrates",
+     "t0": 404.54,
+     "t1": 405.18,
+     "key": "illustrates"
+    },
+    {
+     "w": "one",
+     "t0": 405.26,
+     "t1": 405.5,
+     "key": "one"
+    },
+    {
+     "w": "way",
+     "t0": 405.74,
+     "t1": 405.98,
+     "key": "way"
+    },
+    {
+     "w": "with",
+     "t0": 406.02,
+     "t1": 406.06,
+     "key": "with"
+    },
+    {
+     "w": "an",
+     "t0": 406.14,
+     "t1": 406.22,
+     "key": "an"
+    },
+    {
+     "w": "example",
+     "t0": 406.54,
+     "t1": 406.86,
+     "key": "example"
+    },
+    {
+     "w": "small",
+     "t0": 407.02,
+     "t1": 407.26,
+     "key": "small"
+    },
+    {
+     "w": "enough",
+     "t0": 407.34,
+     "t1": 407.58,
+     "key": "enough"
+    },
+    {
+     "w": "to",
+     "t0": 407.66,
+     "t1": 407.74,
+     "key": "to"
+    },
+    {
+     "w": "follow.",
+     "t0": 407.82,
+     "t1": 408.86,
+     "key": "follow"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "act": "check",
+   "start": 409.56,
+   "speech": [
+    409.56,
+    420.68
+   ],
+   "text": "On a single cone, a pair of gravitons appears at one point on the wall and disappears at a later one, and we want the total arrow for that happening.",
+   "words": [
+    {
+     "w": "On",
+     "t0": 409.56,
+     "t1": 409.72,
+     "key": "on"
+    },
+    {
+     "w": "a",
+     "t0": 409.8,
+     "t1": 409.88,
+     "key": "a"
+    },
+    {
+     "w": "single",
+     "t0": 410.08,
+     "t1": 410.28,
+     "key": "single"
+    },
+    {
+     "w": "cone,",
+     "t0": 410.36,
+     "t1": 411.12,
+     "key": "cone"
+    },
+    {
+     "w": "a",
+     "t0": 411.16,
+     "t1": 411.24,
+     "key": "a"
+    },
+    {
+     "w": "pair",
+     "t0": 411.32,
+     "t1": 411.48,
+     "key": "pair"
+    },
+    {
+     "w": "of",
+     "t0": 411.56,
+     "t1": 411.72,
+     "key": "of"
+    },
+    {
+     "w": "gravitons",
+     "t0": 411.84,
+     "t1": 412.44,
+     "key": "gravitons"
+    },
+    {
+     "w": "appears",
+     "t0": 412.52,
+     "t1": 413.0,
+     "key": "appears"
+    },
+    {
+     "w": "at",
+     "t0": 413.12,
+     "t1": 413.24,
+     "key": "at"
+    },
+    {
+     "w": "one",
+     "t0": 413.32,
+     "t1": 413.48,
+     "key": "one"
+    },
+    {
+     "w": "point",
+     "t0": 413.56,
+     "t1": 413.8,
+     "key": "point"
+    },
+    {
+     "w": "on",
+     "t0": 413.88,
+     "t1": 413.96,
+     "key": "on"
+    },
+    {
+     "w": "the",
+     "t0": 414.0,
+     "t1": 414.04,
+     "key": "the"
+    },
+    {
+     "w": "wall",
+     "t0": 414.12,
+     "t1": 414.76,
+     "key": "wall"
+    },
+    {
+     "w": "and",
+     "t0": 414.84,
+     "t1": 415.0,
+     "key": "and"
+    },
+    {
+     "w": "disappears",
+     "t0": 415.08,
+     "t1": 415.72,
+     "key": "disappears"
+    },
+    {
+     "w": "at",
+     "t0": 415.8,
+     "t1": 415.88,
+     "key": "at"
+    },
+    {
+     "w": "a",
+     "t0": 415.96,
+     "t1": 416.04,
+     "key": "a"
+    },
+    {
+     "w": "later",
+     "t0": 416.2,
+     "t1": 416.36,
+     "key": "later"
+    },
+    {
+     "w": "one,",
+     "t0": 416.44,
+     "t1": 417.293,
+     "key": "one"
+    },
+    {
+     "w": "and",
+     "t0": 417.347,
+     "t1": 417.4,
+     "key": "and"
+    },
+    {
+     "w": "we",
+     "t0": 417.48,
+     "t1": 417.64,
+     "key": "we"
+    },
+    {
+     "w": "want",
+     "t0": 417.76,
+     "t1": 417.88,
+     "key": "want"
+    },
+    {
+     "w": "the",
+     "t0": 417.96,
+     "t1": 418.04,
+     "key": "the"
+    },
+    {
+     "w": "total",
+     "t0": 418.12,
+     "t1": 418.52,
+     "key": "total"
+    },
+    {
+     "w": "arrow",
+     "t0": 418.68,
+     "t1": 419.0,
+     "key": "arrow"
+    },
+    {
+     "w": "for",
+     "t0": 419.08,
+     "t1": 419.16,
+     "key": "for"
+    },
+    {
+     "w": "that",
+     "t0": 419.28,
+     "t1": 419.4,
+     "key": "that"
+    },
+    {
+     "w": "happening.",
+     "t0": 419.44,
+     "t1": 420.68,
+     "key": "happening"
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "act": "check",
+   "start": 421.38,
+   "speech": [
+    421.38,
+    429.46
+   ],
+   "text": "The pair can have any wavelength, so there is one arrow to add for each, all the way down to the very shortest.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 421.38,
+     "t1": 421.54,
+     "key": "the"
+    },
+    {
+     "w": "pair",
+     "t0": 421.62,
+     "t1": 421.86,
+     "key": "pair"
+    },
+    {
+     "w": "can",
+     "t0": 421.94,
+     "t1": 422.1,
+     "key": "can"
+    },
+    {
+     "w": "have",
+     "t0": 422.26,
+     "t1": 422.42,
+     "key": "have"
+    },
+    {
+     "w": "any",
+     "t0": 422.5,
+     "t1": 422.74,
+     "key": "any"
+    },
+    {
+     "w": "wavelength,",
+     "t0": 422.82,
+     "t1": 423.913,
+     "key": "wavelength"
+    },
+    {
+     "w": "so",
+     "t0": 423.967,
+     "t1": 424.02,
+     "key": "so"
+    },
+    {
+     "w": "there",
+     "t0": 424.06,
+     "t1": 424.1,
+     "key": "there"
+    },
+    {
+     "w": "is",
+     "t0": 424.18,
+     "t1": 424.34,
+     "key": "is"
+    },
+    {
+     "w": "one",
+     "t0": 424.42,
+     "t1": 424.58,
+     "key": "one"
+    },
+    {
+     "w": "arrow",
+     "t0": 424.74,
+     "t1": 425.06,
+     "key": "arrow"
+    },
+    {
+     "w": "to",
+     "t0": 425.14,
+     "t1": 425.22,
+     "key": "to"
+    },
+    {
+     "w": "add",
+     "t0": 425.3,
+     "t1": 425.46,
+     "key": "add"
+    },
+    {
+     "w": "for",
+     "t0": 425.54,
+     "t1": 425.7,
+     "key": "for"
+    },
+    {
+     "w": "each,",
+     "t0": 425.78,
+     "t1": 426.46,
+     "key": "each"
+    },
+    {
+     "w": "all",
+     "t0": 426.5,
+     "t1": 426.66,
+     "key": "all"
+    },
+    {
+     "w": "the",
+     "t0": 426.7,
+     "t1": 426.74,
+     "key": "the"
+    },
+    {
+     "w": "way",
+     "t0": 426.82,
+     "t1": 426.98,
+     "key": "way"
+    },
+    {
+     "w": "down",
+     "t0": 427.06,
+     "t1": 427.38,
+     "key": "down"
+    },
+    {
+     "w": "to",
+     "t0": 427.42,
+     "t1": 427.46,
+     "key": "to"
+    },
+    {
+     "w": "the",
+     "t0": 427.54,
+     "t1": 427.7,
+     "key": "the"
+    },
+    {
+     "w": "very",
+     "t0": 427.78,
+     "t1": 428.1,
+     "key": "very"
+    },
+    {
+     "w": "shortest.",
+     "t0": 428.26,
+     "t1": 429.46,
+     "key": "shortest"
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "act": "check",
+   "start": 430.16,
+   "speech": [
+    430.16,
+    441.76
+   ],
+   "text": "Each arrow is shorter than the one before and is turned by one more step of the same angle, an angle that the author sets in proportion to the strength of gravity.",
+   "words": [
+    {
+     "w": "Each",
+     "t0": 430.16,
+     "t1": 430.4,
+     "key": "each"
+    },
+    {
+     "w": "arrow",
+     "t0": 430.56,
+     "t1": 430.88,
+     "key": "arrow"
+    },
+    {
+     "w": "is",
+     "t0": 431.04,
+     "t1": 431.2,
+     "key": "is"
+    },
+    {
+     "w": "shorter",
+     "t0": 431.28,
+     "t1": 431.76,
+     "key": "shorter"
+    },
+    {
+     "w": "than",
+     "t0": 431.84,
+     "t1": 431.92,
+     "key": "than"
+    },
+    {
+     "w": "the",
+     "t0": 431.96,
+     "t1": 432.0,
+     "key": "the"
+    },
+    {
+     "w": "one",
+     "t0": 432.08,
+     "t1": 432.24,
+     "key": "one"
+    },
+    {
+     "w": "before",
+     "t0": 432.32,
+     "t1": 433.2,
+     "key": "before"
+    },
+    {
+     "w": "and",
+     "t0": 433.28,
+     "t1": 433.36,
+     "key": "and"
+    },
+    {
+     "w": "is",
+     "t0": 433.44,
+     "t1": 433.52,
+     "key": "is"
+    },
+    {
+     "w": "turned",
+     "t0": 433.6,
+     "t1": 433.92,
+     "key": "turned"
+    },
+    {
+     "w": "by",
+     "t0": 434.0,
+     "t1": 434.24,
+     "key": "by"
+    },
+    {
+     "w": "one",
+     "t0": 434.32,
+     "t1": 434.48,
+     "key": "one"
+    },
+    {
+     "w": "more",
+     "t0": 434.56,
+     "t1": 434.8,
+     "key": "more"
+    },
+    {
+     "w": "step",
+     "t0": 434.88,
+     "t1": 435.28,
+     "key": "step"
+    },
+    {
+     "w": "of",
+     "t0": 435.32,
+     "t1": 435.36,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 435.44,
+     "t1": 435.6,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 435.68,
+     "t1": 435.92,
+     "key": "same"
+    },
+    {
+     "w": "angle,",
+     "t0": 436.08,
+     "t1": 437.04,
+     "key": "angle"
+    },
+    {
+     "w": "an",
+     "t0": 437.12,
+     "t1": 437.2,
+     "key": "an"
+    },
+    {
+     "w": "angle",
+     "t0": 437.28,
+     "t1": 437.68,
+     "key": "angle"
+    },
+    {
+     "w": "that",
+     "t0": 437.76,
+     "t1": 437.84,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 437.92,
+     "t1": 438.0,
+     "key": "the"
+    },
+    {
+     "w": "author",
+     "t0": 438.08,
+     "t1": 438.4,
+     "key": "author"
+    },
+    {
+     "w": "sets",
+     "t0": 438.48,
+     "t1": 438.8,
+     "key": "sets"
+    },
+    {
+     "w": "in",
+     "t0": 438.88,
+     "t1": 438.96,
+     "key": "in"
+    },
+    {
+     "w": "proportion",
+     "t0": 439.08,
+     "t1": 439.68,
+     "key": "proportion"
+    },
+    {
+     "w": "to",
+     "t0": 439.76,
+     "t1": 439.84,
+     "key": "to"
+    },
+    {
+     "w": "the",
+     "t0": 439.92,
+     "t1": 440.0,
+     "key": "the"
+    },
+    {
+     "w": "strength",
+     "t0": 440.08,
+     "t1": 440.4,
+     "key": "strength"
+    },
+    {
+     "w": "of",
+     "t0": 440.48,
+     "t1": 440.56,
+     "key": "of"
+    },
+    {
+     "w": "gravity.",
+     "t0": 441.12,
+     "t1": 441.76,
+     "key": "gravity"
+    }
+   ]
+  },
+  {
+   "id": "F5",
+   "act": "check",
+   "start": 442.46,
+   "speech": [
+    442.46,
+    455.42
+   ],
+   "text": "Laid tip to tail, the arrows shrink quickly enough to curl into a spiral that closes on a single point, so the total is finite, and the paper gives its exact value.",
+   "words": [
+    {
+     "w": "Laid",
+     "t0": 442.46,
+     "t1": 442.86,
+     "key": "laid"
+    },
+    {
+     "w": "tip",
+     "t0": 442.94,
+     "t1": 443.1,
+     "key": "tip"
+    },
+    {
+     "w": "to",
+     "t0": 443.18,
+     "t1": 443.26,
+     "key": "to"
+    },
+    {
+     "w": "tail,",
+     "t0": 443.34,
+     "t1": 444.14,
+     "key": "tail"
+    },
+    {
+     "w": "the",
+     "t0": 444.22,
+     "t1": 444.3,
+     "key": "the"
+    },
+    {
+     "w": "arrows",
+     "t0": 444.38,
+     "t1": 444.78,
+     "key": "arrows"
+    },
+    {
+     "w": "shrink",
+     "t0": 444.86,
+     "t1": 445.18,
+     "key": "shrink"
+    },
+    {
+     "w": "quickly",
+     "t0": 445.26,
+     "t1": 445.58,
+     "key": "quickly"
+    },
+    {
+     "w": "enough",
+     "t0": 445.66,
+     "t1": 445.98,
+     "key": "enough"
+    },
+    {
+     "w": "to",
+     "t0": 446.06,
+     "t1": 446.22,
+     "key": "to"
+    },
+    {
+     "w": "curl",
+     "t0": 446.3,
+     "t1": 446.54,
+     "key": "curl"
+    },
+    {
+     "w": "into",
+     "t0": 446.62,
+     "t1": 446.86,
+     "key": "into"
+    },
+    {
+     "w": "a",
+     "t0": 446.94,
+     "t1": 447.02,
+     "key": "a"
+    },
+    {
+     "w": "spiral",
+     "t0": 447.14,
+     "t1": 447.82,
+     "key": "spiral"
+    },
+    {
+     "w": "that",
+     "t0": 447.94,
+     "t1": 448.06,
+     "key": "that"
+    },
+    {
+     "w": "closes",
+     "t0": 448.1,
+     "t1": 448.62,
+     "key": "closes"
+    },
+    {
+     "w": "on",
+     "t0": 448.7,
+     "t1": 448.78,
+     "key": "on"
+    },
+    {
+     "w": "a",
+     "t0": 448.86,
+     "t1": 448.94,
+     "key": "a"
+    },
+    {
+     "w": "single",
+     "t0": 449.02,
+     "t1": 449.42,
+     "key": "single"
+    },
+    {
+     "w": "point,",
+     "t0": 449.62,
+     "t1": 450.46,
+     "key": "point"
+    },
+    {
+     "w": "so",
+     "t0": 450.54,
+     "t1": 450.62,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 450.7,
+     "t1": 450.78,
+     "key": "the"
+    },
+    {
+     "w": "total",
+     "t0": 450.86,
+     "t1": 451.26,
+     "key": "total"
+    },
+    {
+     "w": "is",
+     "t0": 451.34,
+     "t1": 451.5,
+     "key": "is"
+    },
+    {
+     "w": "finite,",
+     "t0": 451.58,
+     "t1": 452.487,
+     "key": "finite"
+    },
+    {
+     "w": "and",
+     "t0": 452.513,
+     "t1": 452.54,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 452.62,
+     "t1": 452.7,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 452.78,
+     "t1": 453.26,
+     "key": "paper"
+    },
+    {
+     "w": "gives",
+     "t0": 453.34,
+     "t1": 453.5,
+     "key": "gives"
+    },
+    {
+     "w": "its",
+     "t0": 453.58,
+     "t1": 453.66,
+     "key": "its"
+    },
+    {
+     "w": "exact",
+     "t0": 453.74,
+     "t1": 454.3,
+     "key": "exact"
+    },
+    {
+     "w": "value.",
+     "t0": 454.38,
+     "t1": 455.42,
+     "key": "value"
+    }
+   ]
+  },
+  {
+   "id": "F6",
+   "act": "check",
+   "start": 456.12,
+   "speech": [
+    456.12,
+    467.0
+   ],
+   "text": "The standard method works in a different order, because it begins by treating gravity as weak, which here means treating every arrow as if it had hardly turned.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 456.12,
+     "t1": 456.2,
+     "key": "the"
+    },
+    {
+     "w": "standard",
+     "t0": 456.28,
+     "t1": 456.68,
+     "key": "standard"
+    },
+    {
+     "w": "method",
+     "t0": 456.76,
+     "t1": 457.24,
+     "key": "method"
+    },
+    {
+     "w": "works",
+     "t0": 457.32,
+     "t1": 457.56,
+     "key": "works"
+    },
+    {
+     "w": "in",
+     "t0": 457.64,
+     "t1": 457.72,
+     "key": "in"
+    },
+    {
+     "w": "a",
+     "t0": 457.8,
+     "t1": 457.88,
+     "key": "a"
+    },
+    {
+     "w": "different",
+     "t0": 457.96,
+     "t1": 458.28,
+     "key": "different"
+    },
+    {
+     "w": "order,",
+     "t0": 458.36,
+     "t1": 459.04,
+     "key": "order"
+    },
+    {
+     "w": "because",
+     "t0": 459.08,
+     "t1": 459.32,
+     "key": "because"
+    },
+    {
+     "w": "it",
+     "t0": 459.36,
+     "t1": 459.4,
+     "key": "it"
+    },
+    {
+     "w": "begins",
+     "t0": 459.48,
+     "t1": 460.04,
+     "key": "begins"
+    },
+    {
+     "w": "by",
+     "t0": 460.16,
+     "t1": 460.28,
+     "key": "by"
+    },
+    {
+     "w": "treating",
+     "t0": 460.36,
+     "t1": 460.68,
+     "key": "treating"
+    },
+    {
+     "w": "gravity",
+     "t0": 460.76,
+     "t1": 461.24,
+     "key": "gravity"
+    },
+    {
+     "w": "as",
+     "t0": 461.32,
+     "t1": 461.48,
+     "key": "as"
+    },
+    {
+     "w": "weak,",
+     "t0": 461.56,
+     "t1": 462.32,
+     "key": "weak"
+    },
+    {
+     "w": "which",
+     "t0": 462.36,
+     "t1": 462.52,
+     "key": "which"
+    },
+    {
+     "w": "here",
+     "t0": 462.6,
+     "t1": 463.08,
+     "key": "here"
+    },
+    {
+     "w": "means",
+     "t0": 463.24,
+     "t1": 463.4,
+     "key": "means"
+    },
+    {
+     "w": "treating",
+     "t0": 463.48,
+     "t1": 463.88,
+     "key": "treating"
+    },
+    {
+     "w": "every",
+     "t0": 463.96,
+     "t1": 464.28,
+     "key": "every"
+    },
+    {
+     "w": "arrow",
+     "t0": 464.36,
+     "t1": 464.76,
+     "key": "arrow"
+    },
+    {
+     "w": "as",
+     "t0": 464.84,
+     "t1": 464.92,
+     "key": "as"
+    },
+    {
+     "w": "if",
+     "t0": 464.96,
+     "t1": 465.0,
+     "key": "if"
+    },
+    {
+     "w": "it",
+     "t0": 465.08,
+     "t1": 465.16,
+     "key": "it"
+    },
+    {
+     "w": "had",
+     "t0": 465.28,
+     "t1": 465.4,
+     "key": "had"
+    },
+    {
+     "w": "hardly",
+     "t0": 465.56,
+     "t1": 465.88,
+     "key": "hardly"
+    },
+    {
+     "w": "turned.",
+     "t0": 465.96,
+     "t1": 467.0,
+     "key": "turned"
+    }
+   ]
+  },
+  {
+   "id": "F7",
+   "act": "check",
+   "start": 467.7,
+   "speech": [
+    467.7,
+    476.82
+   ],
+   "text": "It straightens each arrow, puts the turning back as a series of corrections, and only then adds over all the wavelengths.",
+   "words": [
+    {
+     "w": "It",
+     "t0": 467.7,
+     "t1": 467.86,
+     "key": "it"
+    },
+    {
+     "w": "straightens",
+     "t0": 468.06,
+     "t1": 468.58,
+     "key": "straightens"
+    },
+    {
+     "w": "each",
+     "t0": 468.66,
+     "t1": 468.9,
+     "key": "each"
+    },
+    {
+     "w": "arrow,",
+     "t0": 468.98,
+     "t1": 469.74,
+     "key": "arrow"
+    },
+    {
+     "w": "puts",
+     "t0": 469.78,
+     "t1": 470.02,
+     "key": "puts"
+    },
+    {
+     "w": "the",
+     "t0": 470.1,
+     "t1": 470.18,
+     "key": "the"
+    },
+    {
+     "w": "turning",
+     "t0": 470.3,
+     "t1": 470.66,
+     "key": "turning"
+    },
+    {
+     "w": "back",
+     "t0": 470.74,
+     "t1": 471.06,
+     "key": "back"
+    },
+    {
+     "w": "as",
+     "t0": 471.14,
+     "t1": 471.22,
+     "key": "as"
+    },
+    {
+     "w": "a",
+     "t0": 471.38,
+     "t1": 471.42,
+     "key": "a"
+    },
+    {
+     "w": "series",
+     "t0": 471.46,
+     "t1": 471.78,
+     "key": "series"
+    },
+    {
+     "w": "of",
+     "t0": 471.86,
+     "t1": 471.94,
+     "key": "of"
+    },
+    {
+     "w": "corrections,",
+     "t0": 472.02,
+     "t1": 473.1,
+     "key": "corrections"
+    },
+    {
+     "w": "and",
+     "t0": 473.14,
+     "t1": 473.3,
+     "key": "and"
+    },
+    {
+     "w": "only",
+     "t0": 473.38,
+     "t1": 473.7,
+     "key": "only"
+    },
+    {
+     "w": "then",
+     "t0": 473.78,
+     "t1": 474.18,
+     "key": "then"
+    },
+    {
+     "w": "adds",
+     "t0": 474.26,
+     "t1": 474.5,
+     "key": "adds"
+    },
+    {
+     "w": "over",
+     "t0": 474.66,
+     "t1": 474.98,
+     "key": "over"
+    },
+    {
+     "w": "all",
+     "t0": 475.14,
+     "t1": 475.3,
+     "key": "all"
+    },
+    {
+     "w": "the",
+     "t0": 475.38,
+     "t1": 475.46,
+     "key": "the"
+    },
+    {
+     "w": "wavelengths.",
+     "t0": 475.5,
+     "t1": 476.82,
+     "key": "wavelengths"
+    }
+   ]
+  },
+  {
+   "id": "F8",
+   "act": "check",
+   "start": 477.52,
+   "speech": [
+    477.52,
+    495.6
+   ],
+   "text": "Shorter wavelengths have turned further and need bigger corrections, so the first corrections shrink only slowly and all point the same way. However tall their pile has grown, the next stretch of pieces adds at least another half, so it never stops growing.",
+   "words": [
+    {
+     "w": "Shorter",
+     "t0": 477.52,
+     "t1": 477.92,
+     "key": "shorter"
+    },
+    {
+     "w": "wavelengths",
+     "t0": 478.0,
+     "t1": 478.6,
+     "key": "wavelengths"
+    },
+    {
+     "w": "have",
+     "t0": 478.64,
+     "t1": 478.8,
+     "key": "have"
+    },
+    {
+     "w": "turned",
+     "t0": 478.88,
+     "t1": 479.2,
+     "key": "turned"
+    },
+    {
+     "w": "further",
+     "t0": 479.28,
+     "t1": 479.84,
+     "key": "further"
+    },
+    {
+     "w": "and",
+     "t0": 479.92,
+     "t1": 480.08,
+     "key": "and"
+    },
+    {
+     "w": "need",
+     "t0": 480.24,
+     "t1": 480.4,
+     "key": "need"
+    },
+    {
+     "w": "bigger",
+     "t0": 480.44,
+     "t1": 480.72,
+     "key": "bigger"
+    },
+    {
+     "w": "corrections,",
+     "t0": 480.8,
+     "t1": 481.96,
+     "key": "corrections"
+    },
+    {
+     "w": "so",
+     "t0": 482.0,
+     "t1": 482.08,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 482.16,
+     "t1": 482.24,
+     "key": "the"
+    },
+    {
+     "w": "first",
+     "t0": 482.32,
+     "t1": 482.56,
+     "key": "first"
+    },
+    {
+     "w": "corrections",
+     "t0": 482.64,
+     "t1": 483.28,
+     "key": "corrections"
+    },
+    {
+     "w": "shrink",
+     "t0": 483.36,
+     "t1": 483.68,
+     "key": "shrink"
+    },
+    {
+     "w": "only",
+     "t0": 483.76,
+     "t1": 484.08,
+     "key": "only"
+    },
+    {
+     "w": "slowly",
+     "t0": 484.16,
+     "t1": 484.88,
+     "key": "slowly"
+    },
+    {
+     "w": "and",
+     "t0": 484.96,
+     "t1": 485.12,
+     "key": "and"
+    },
+    {
+     "w": "all",
+     "t0": 485.2,
+     "t1": 485.44,
+     "key": "all"
+    },
+    {
+     "w": "point",
+     "t0": 485.52,
+     "t1": 485.76,
+     "key": "point"
+    },
+    {
+     "w": "the",
+     "t0": 485.84,
+     "t1": 485.92,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 486.0,
+     "t1": 486.24,
+     "key": "same"
+    },
+    {
+     "w": "way.",
+     "t0": 486.32,
+     "t1": 487.32,
+     "key": "way"
+    },
+    {
+     "w": "However",
+     "t0": 487.36,
+     "t1": 487.84,
+     "key": "however"
+    },
+    {
+     "w": "tall",
+     "t0": 487.92,
+     "t1": 488.24,
+     "key": "tall"
+    },
+    {
+     "w": "their",
+     "t0": 488.36,
+     "t1": 488.48,
+     "key": "their"
+    },
+    {
+     "w": "pile",
+     "t0": 488.64,
+     "t1": 488.8,
+     "key": "pile"
+    },
+    {
+     "w": "has",
+     "t0": 488.88,
+     "t1": 489.04,
+     "key": "has"
+    },
+    {
+     "w": "grown,",
+     "t0": 489.48,
+     "t1": 489.973,
+     "key": "grown"
+    },
+    {
+     "w": "the",
+     "t0": 490.027,
+     "t1": 490.08,
+     "key": "the"
+    },
+    {
+     "w": "next",
+     "t0": 490.2,
+     "t1": 490.32,
+     "key": "next"
+    },
+    {
+     "w": "stretch",
+     "t0": 490.4,
+     "t1": 490.64,
+     "key": "stretch"
+    },
+    {
+     "w": "of",
+     "t0": 490.72,
+     "t1": 490.8,
+     "key": "of"
+    },
+    {
+     "w": "pieces",
+     "t0": 490.88,
+     "t1": 491.36,
+     "key": "pieces"
+    },
+    {
+     "w": "adds",
+     "t0": 491.44,
+     "t1": 491.6,
+     "key": "adds"
+    },
+    {
+     "w": "at",
+     "t0": 491.68,
+     "t1": 491.84,
+     "key": "at"
+    },
+    {
+     "w": "least",
+     "t0": 491.92,
+     "t1": 492.16,
+     "key": "least"
+    },
+    {
+     "w": "another",
+     "t0": 492.24,
+     "t1": 492.56,
+     "key": "another"
+    },
+    {
+     "w": "half,",
+     "t0": 492.96,
+     "t1": 493.387,
+     "key": "half"
+    },
+    {
+     "w": "so",
+     "t0": 493.413,
+     "t1": 493.44,
+     "key": "so"
+    },
+    {
+     "w": "it",
+     "t0": 493.52,
+     "t1": 493.76,
+     "key": "it"
+    },
+    {
+     "w": "never",
+     "t0": 493.92,
+     "t1": 494.08,
+     "key": "never"
+    },
+    {
+     "w": "stops",
+     "t0": 494.16,
+     "t1": 494.4,
+     "key": "stops"
+    },
+    {
+     "w": "growing.",
+     "t0": 494.48,
+     "t1": 495.6,
+     "key": "growing"
+    }
+   ]
+  },
+  {
+   "id": "F9",
+   "act": "check",
+   "start": 496.3,
+   "speech": [
+    496.3,
+    509.34
+   ],
+   "text": "In this example, then, the infinity comes from the order of the steps, because straightening assumes that the arrows have barely turned, and for short enough wavelengths they have turned a long way.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 496.3,
+     "t1": 496.46,
+     "key": "in"
+    },
+    {
+     "w": "this",
+     "t0": 496.54,
+     "t1": 496.62,
+     "key": "this"
+    },
+    {
+     "w": "example,",
+     "t0": 496.7,
+     "t1": 497.26,
+     "key": "example"
+    },
+    {
+     "w": "then,",
+     "t0": 497.38,
+     "t1": 497.98,
+     "key": "then"
+    },
+    {
+     "w": "the",
+     "t0": 498.06,
+     "t1": 498.1,
+     "key": "the"
+    },
+    {
+     "w": "infinity",
+     "t0": 498.14,
+     "t1": 498.86,
+     "key": "infinity"
+    },
+    {
+     "w": "comes",
+     "t0": 498.94,
+     "t1": 499.18,
+     "key": "comes"
+    },
+    {
+     "w": "from",
+     "t0": 499.26,
+     "t1": 499.42,
+     "key": "from"
+    },
+    {
+     "w": "the",
+     "t0": 499.54,
+     "t1": 499.66,
+     "key": "the"
+    },
+    {
+     "w": "order",
+     "t0": 499.74,
+     "t1": 499.98,
+     "key": "order"
+    },
+    {
+     "w": "of",
+     "t0": 500.06,
+     "t1": 500.14,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 500.22,
+     "t1": 500.3,
+     "key": "the"
+    },
+    {
+     "w": "steps,",
+     "t0": 500.38,
+     "t1": 501.34,
+     "key": "steps"
+    },
+    {
+     "w": "because",
+     "t0": 501.5,
+     "t1": 501.66,
+     "key": "because"
+    },
+    {
+     "w": "straightening",
+     "t0": 501.74,
+     "t1": 502.38,
+     "key": "straightening"
+    },
+    {
+     "w": "assumes",
+     "t0": 502.46,
+     "t1": 502.94,
+     "key": "assumes"
+    },
+    {
+     "w": "that",
+     "t0": 503.02,
+     "t1": 503.1,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 503.18,
+     "t1": 503.26,
+     "key": "the"
+    },
+    {
+     "w": "arrows",
+     "t0": 503.34,
+     "t1": 503.74,
+     "key": "arrows"
+    },
+    {
+     "w": "have",
+     "t0": 503.86,
+     "t1": 503.98,
+     "key": "have"
+    },
+    {
+     "w": "barely",
+     "t0": 504.1,
+     "t1": 504.38,
+     "key": "barely"
+    },
+    {
+     "w": "turned,",
+     "t0": 504.46,
+     "t1": 505.313,
+     "key": "turned"
+    },
+    {
+     "w": "and",
+     "t0": 505.367,
+     "t1": 505.42,
+     "key": "and"
+    },
+    {
+     "w": "for",
+     "t0": 505.5,
+     "t1": 505.58,
+     "key": "for"
+    },
+    {
+     "w": "short",
+     "t0": 505.66,
+     "t1": 505.82,
+     "key": "short"
+    },
+    {
+     "w": "enough",
+     "t0": 505.9,
+     "t1": 506.14,
+     "key": "enough"
+    },
+    {
+     "w": "wavelengths",
+     "t0": 506.22,
+     "t1": 507.1,
+     "key": "wavelengths"
+    },
+    {
+     "w": "they",
+     "t0": 507.18,
+     "t1": 507.26,
+     "key": "they"
+    },
+    {
+     "w": "have",
+     "t0": 507.34,
+     "t1": 507.42,
+     "key": "have"
+    },
+    {
+     "w": "turned",
+     "t0": 507.5,
+     "t1": 507.74,
+     "key": "turned"
+    },
+    {
+     "w": "a",
+     "t0": 507.82,
+     "t1": 507.9,
+     "key": "a"
+    },
+    {
+     "w": "long",
+     "t0": 507.98,
+     "t1": 508.22,
+     "key": "long"
+    },
+    {
+     "w": "way.",
+     "t0": 508.3,
+     "t1": 509.34,
+     "key": "way"
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "act": "check",
+   "start": 510.04,
+   "speech": [
+    510.04,
+    524.12
+   ],
+   "text": "This leaves the infinity that Goroff and Sagnotti found untouched, since the paper has not redone their calculation, although it shows in one small case how such a result can come from the method.",
+   "words": [
+    {
+     "w": "This",
+     "t0": 510.04,
+     "t1": 510.28,
+     "key": "this"
+    },
+    {
+     "w": "leaves",
+     "t0": 510.36,
+     "t1": 510.68,
+     "key": "leaves"
+    },
+    {
+     "w": "the",
+     "t0": 510.72,
+     "t1": 510.76,
+     "key": "the"
+    },
+    {
+     "w": "infinity",
+     "t0": 510.84,
+     "t1": 511.48,
+     "key": "infinity"
+    },
+    {
+     "w": "that",
+     "t0": 511.56,
+     "t1": 511.8,
+     "key": "that"
+    },
+    {
+     "w": "Gorroff",
+     "t0": 511.84,
+     "t1": 512.28,
+     "key": "gorroff"
+    },
+    {
+     "w": "and",
+     "t0": 512.36,
+     "t1": 512.44,
+     "key": "and"
+    },
+    {
+     "w": "Sanyotti",
+     "t0": 512.48,
+     "t1": 513.08,
+     "key": "sanyotti"
+    },
+    {
+     "w": "found",
+     "t0": 513.36,
+     "t1": 513.64,
+     "key": "found"
+    },
+    {
+     "w": "untouched,",
+     "t0": 513.72,
+     "t1": 515.0,
+     "key": "untouched"
+    },
+    {
+     "w": "since",
+     "t0": 515.08,
+     "t1": 515.16,
+     "key": "since"
+    },
+    {
+     "w": "the",
+     "t0": 515.24,
+     "t1": 515.32,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 515.52,
+     "t1": 515.72,
+     "key": "paper"
+    },
+    {
+     "w": "has",
+     "t0": 515.84,
+     "t1": 515.96,
+     "key": "has"
+    },
+    {
+     "w": "not",
+     "t0": 516.04,
+     "t1": 516.28,
+     "key": "not"
+    },
+    {
+     "w": "redone",
+     "t0": 516.44,
+     "t1": 516.76,
+     "key": "redone"
+    },
+    {
+     "w": "their",
+     "t0": 516.84,
+     "t1": 517.0,
+     "key": "their"
+    },
+    {
+     "w": "calculation,",
+     "t0": 517.12,
+     "t1": 518.48,
+     "key": "calculation"
+    },
+    {
+     "w": "although",
+     "t0": 518.52,
+     "t1": 518.76,
+     "key": "although"
+    },
+    {
+     "w": "it",
+     "t0": 518.84,
+     "t1": 518.92,
+     "key": "it"
+    },
+    {
+     "w": "shows",
+     "t0": 519.0,
+     "t1": 519.4,
+     "key": "shows"
+    },
+    {
+     "w": "in",
+     "t0": 519.48,
+     "t1": 519.64,
+     "key": "in"
+    },
+    {
+     "w": "one",
+     "t0": 519.72,
+     "t1": 519.96,
+     "key": "one"
+    },
+    {
+     "w": "small",
+     "t0": 520.04,
+     "t1": 520.36,
+     "key": "small"
+    },
+    {
+     "w": "case",
+     "t0": 520.72,
+     "t1": 521.08,
+     "key": "case"
+    },
+    {
+     "w": "how",
+     "t0": 521.16,
+     "t1": 521.4,
+     "key": "how"
+    },
+    {
+     "w": "such",
+     "t0": 521.48,
+     "t1": 521.56,
+     "key": "such"
+    },
+    {
+     "w": "a",
+     "t0": 521.64,
+     "t1": 521.68,
+     "key": "a"
+    },
+    {
+     "w": "result",
+     "t0": 521.72,
+     "t1": 522.2,
+     "key": "result"
+    },
+    {
+     "w": "can",
+     "t0": 522.32,
+     "t1": 522.44,
+     "key": "can"
+    },
+    {
+     "w": "come",
+     "t0": 522.6,
+     "t1": 522.76,
+     "key": "come"
+    },
+    {
+     "w": "from",
+     "t0": 522.84,
+     "t1": 522.92,
+     "key": "from"
+    },
+    {
+     "w": "the",
+     "t0": 523.0,
+     "t1": 523.08,
+     "key": "the"
+    },
+    {
+     "w": "method.",
+     "t0": 523.56,
+     "t1": 524.12,
+     "key": "method"
+    }
+   ]
+  },
+  {
+   "id": "G1",
+   "act": "finite",
+   "start": 525.82,
+   "speech": [
+    525.82,
+    535.66
+   ],
+   "text": "The clock now becomes a tool for counting, because the paper specifies the size of a diamond by a limit that its reading may not exceed.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 525.82,
+     "t1": 525.98,
+     "key": "the"
+    },
+    {
+     "w": "clock",
+     "t0": 526.06,
+     "t1": 526.38,
+     "key": "clock"
+    },
+    {
+     "w": "now",
+     "t0": 526.46,
+     "t1": 526.7,
+     "key": "now"
+    },
+    {
+     "w": "becomes",
+     "t0": 526.82,
+     "t1": 527.18,
+     "key": "becomes"
+    },
+    {
+     "w": "a",
+     "t0": 527.26,
+     "t1": 527.34,
+     "key": "a"
+    },
+    {
+     "w": "tool",
+     "t0": 527.42,
+     "t1": 527.74,
+     "key": "tool"
+    },
+    {
+     "w": "for",
+     "t0": 527.82,
+     "t1": 527.98,
+     "key": "for"
+    },
+    {
+     "w": "counting,",
+     "t0": 528.18,
+     "t1": 529.06,
+     "key": "counting"
+    },
+    {
+     "w": "because",
+     "t0": 529.1,
+     "t1": 529.34,
+     "key": "because"
+    },
+    {
+     "w": "the",
+     "t0": 529.42,
+     "t1": 529.5,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 529.58,
+     "t1": 529.98,
+     "key": "paper"
+    },
+    {
+     "w": "specifies",
+     "t0": 530.06,
+     "t1": 530.7,
+     "key": "specifies"
+    },
+    {
+     "w": "the",
+     "t0": 530.78,
+     "t1": 530.86,
+     "key": "the"
+    },
+    {
+     "w": "size",
+     "t0": 530.94,
+     "t1": 531.18,
+     "key": "size"
+    },
+    {
+     "w": "of",
+     "t0": 531.26,
+     "t1": 531.34,
+     "key": "of"
+    },
+    {
+     "w": "a",
+     "t0": 531.38,
+     "t1": 531.42,
+     "key": "a"
+    },
+    {
+     "w": "diamond",
+     "t0": 531.5,
+     "t1": 532.3,
+     "key": "diamond"
+    },
+    {
+     "w": "by",
+     "t0": 532.38,
+     "t1": 532.46,
+     "key": "by"
+    },
+    {
+     "w": "a",
+     "t0": 532.54,
+     "t1": 532.62,
+     "key": "a"
+    },
+    {
+     "w": "limit",
+     "t0": 532.86,
+     "t1": 533.1,
+     "key": "limit"
+    },
+    {
+     "w": "that",
+     "t0": 533.18,
+     "t1": 533.26,
+     "key": "that"
+    },
+    {
+     "w": "its",
+     "t0": 533.38,
+     "t1": 533.5,
+     "key": "its"
+    },
+    {
+     "w": "reading",
+     "t0": 533.58,
+     "t1": 533.98,
+     "key": "reading"
+    },
+    {
+     "w": "may",
+     "t0": 534.06,
+     "t1": 534.14,
+     "key": "may"
+    },
+    {
+     "w": "not",
+     "t0": 534.22,
+     "t1": 534.38,
+     "key": "not"
+    },
+    {
+     "w": "exceed.",
+     "t0": 534.5,
+     "t1": 535.66,
+     "key": "exceed"
+    }
+   ]
+  },
+  {
+   "id": "G2",
+   "act": "finite",
+   "start": 536.36,
+   "speech": [
+    536.36,
+    547.08
+   ],
+   "text": "A bigger rim means a longer wall and a later reading, so the limit caps the size of the diamond, and whatever is left over is an allowance for waves.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 536.36,
+     "t1": 536.44,
+     "key": "a"
+    },
+    {
+     "w": "bigger",
+     "t0": 536.52,
+     "t1": 536.84,
+     "key": "bigger"
+    },
+    {
+     "w": "rim",
+     "t0": 536.92,
+     "t1": 537.32,
+     "key": "rim"
+    },
+    {
+     "w": "means",
+     "t0": 537.4,
+     "t1": 537.64,
+     "key": "means"
+    },
+    {
+     "w": "a",
+     "t0": 537.72,
+     "t1": 537.8,
+     "key": "a"
+    },
+    {
+     "w": "longer",
+     "t0": 537.92,
+     "t1": 538.2,
+     "key": "longer"
+    },
+    {
+     "w": "wall",
+     "t0": 538.28,
+     "t1": 538.76,
+     "key": "wall"
+    },
+    {
+     "w": "and",
+     "t0": 538.84,
+     "t1": 538.92,
+     "key": "and"
+    },
+    {
+     "w": "a",
+     "t0": 539.0,
+     "t1": 539.08,
+     "key": "a"
+    },
+    {
+     "w": "later",
+     "t0": 539.28,
+     "t1": 539.48,
+     "key": "later"
+    },
+    {
+     "w": "reading,",
+     "t0": 539.92,
+     "t1": 540.4,
+     "key": "reading"
+    },
+    {
+     "w": "so",
+     "t0": 540.44,
+     "t1": 540.52,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 540.6,
+     "t1": 540.76,
+     "key": "the"
+    },
+    {
+     "w": "limit",
+     "t0": 540.96,
+     "t1": 541.16,
+     "key": "limit"
+    },
+    {
+     "w": "caps",
+     "t0": 541.24,
+     "t1": 541.56,
+     "key": "caps"
+    },
+    {
+     "w": "the",
+     "t0": 541.64,
+     "t1": 541.8,
+     "key": "the"
+    },
+    {
+     "w": "size",
+     "t0": 541.96,
+     "t1": 542.12,
+     "key": "size"
+    },
+    {
+     "w": "of",
+     "t0": 542.2,
+     "t1": 542.28,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 542.32,
+     "t1": 542.36,
+     "key": "the"
+    },
+    {
+     "w": "diamond,",
+     "t0": 542.44,
+     "t1": 543.213,
+     "key": "diamond"
+    },
+    {
+     "w": "and",
+     "t0": 543.267,
+     "t1": 543.32,
+     "key": "and"
+    },
+    {
+     "w": "whatever",
+     "t0": 543.52,
+     "t1": 543.72,
+     "key": "whatever"
+    },
+    {
+     "w": "is",
+     "t0": 543.8,
+     "t1": 543.88,
+     "key": "is"
+    },
+    {
+     "w": "left",
+     "t0": 543.96,
+     "t1": 544.2,
+     "key": "left"
+    },
+    {
+     "w": "over",
+     "t0": 544.28,
+     "t1": 544.76,
+     "key": "over"
+    },
+    {
+     "w": "is",
+     "t0": 544.84,
+     "t1": 544.92,
+     "key": "is"
+    },
+    {
+     "w": "an",
+     "t0": 544.96,
+     "t1": 545.0,
+     "key": "an"
+    },
+    {
+     "w": "allowance",
+     "t0": 545.08,
+     "t1": 545.64,
+     "key": "allowance"
+    },
+    {
+     "w": "for",
+     "t0": 545.72,
+     "t1": 545.88,
+     "key": "for"
+    },
+    {
+     "w": "waves.",
+     "t0": 546.44,
+     "t1": 547.08,
+     "key": "waves"
+    }
+   ]
+  },
+  {
+   "id": "G3",
+   "act": "finite",
+   "start": 547.78,
+   "speech": [
+    547.78,
+    558.18
+   ],
+   "text": "Every graviton on the wall spends part of that allowance, because waves only push the reading later, and fine ripples spend more of it than gentle ones.",
+   "words": [
+    {
+     "w": "Every",
+     "t0": 547.78,
+     "t1": 548.02,
+     "key": "every"
+    },
+    {
+     "w": "graviton",
+     "t0": 548.18,
+     "t1": 548.74,
+     "key": "graviton"
+    },
+    {
+     "w": "on",
+     "t0": 548.78,
+     "t1": 548.82,
+     "key": "on"
+    },
+    {
+     "w": "the",
+     "t0": 548.9,
+     "t1": 548.98,
+     "key": "the"
+    },
+    {
+     "w": "wall",
+     "t0": 549.06,
+     "t1": 549.46,
+     "key": "wall"
+    },
+    {
+     "w": "spends",
+     "t0": 549.62,
+     "t1": 550.02,
+     "key": "spends"
+    },
+    {
+     "w": "part",
+     "t0": 550.1,
+     "t1": 550.34,
+     "key": "part"
+    },
+    {
+     "w": "of",
+     "t0": 550.42,
+     "t1": 550.5,
+     "key": "of"
+    },
+    {
+     "w": "that",
+     "t0": 550.58,
+     "t1": 550.66,
+     "key": "that"
+    },
+    {
+     "w": "allowance,",
+     "t0": 550.74,
+     "t1": 551.62,
+     "key": "allowance"
+    },
+    {
+     "w": "because",
+     "t0": 551.78,
+     "t1": 551.94,
+     "key": "because"
+    },
+    {
+     "w": "waves",
+     "t0": 552.02,
+     "t1": 552.42,
+     "key": "waves"
+    },
+    {
+     "w": "only",
+     "t0": 552.58,
+     "t1": 552.82,
+     "key": "only"
+    },
+    {
+     "w": "push",
+     "t0": 552.9,
+     "t1": 553.14,
+     "key": "push"
+    },
+    {
+     "w": "the",
+     "t0": 553.18,
+     "t1": 553.22,
+     "key": "the"
+    },
+    {
+     "w": "reading",
+     "t0": 553.3,
+     "t1": 553.62,
+     "key": "reading"
+    },
+    {
+     "w": "later,",
+     "t0": 553.7,
+     "t1": 554.58,
+     "key": "later"
+    },
+    {
+     "w": "and",
+     "t0": 554.66,
+     "t1": 554.74,
+     "key": "and"
+    },
+    {
+     "w": "fine",
+     "t0": 554.82,
+     "t1": 555.06,
+     "key": "fine"
+    },
+    {
+     "w": "ripples",
+     "t0": 555.18,
+     "t1": 555.62,
+     "key": "ripples"
+    },
+    {
+     "w": "spend",
+     "t0": 555.66,
+     "t1": 555.94,
+     "key": "spend"
+    },
+    {
+     "w": "more",
+     "t0": 556.02,
+     "t1": 556.18,
+     "key": "more"
+    },
+    {
+     "w": "of",
+     "t0": 556.26,
+     "t1": 556.34,
+     "key": "of"
+    },
+    {
+     "w": "it",
+     "t0": 556.42,
+     "t1": 556.5,
+     "key": "it"
+    },
+    {
+     "w": "than",
+     "t0": 556.58,
+     "t1": 556.74,
+     "key": "than"
+    },
+    {
+     "w": "gentle",
+     "t0": 556.82,
+     "t1": 557.14,
+     "key": "gentle"
+    },
+    {
+     "w": "ones.",
+     "t0": 557.22,
+     "t1": 558.18,
+     "key": "ones"
+    }
+   ]
+  },
+  {
+   "id": "G4",
+   "act": "finite",
+   "start": 558.88,
+   "speech": [
+    558.88,
+    572.48
+   ],
+   "text": "Only so many kinds of graviton are cheap enough to fit, and only so many of each, so the possible arrangements can be listed one by one, each being one distinct state of the diamond.",
+   "words": [
+    {
+     "w": "Only",
+     "t0": 558.88,
+     "t1": 559.12,
+     "key": "only"
+    },
+    {
+     "w": "so",
+     "t0": 559.28,
+     "t1": 559.52,
+     "key": "so"
+    },
+    {
+     "w": "many",
+     "t0": 559.64,
+     "t1": 559.76,
+     "key": "many"
+    },
+    {
+     "w": "kinds",
+     "t0": 559.84,
+     "t1": 560.24,
+     "key": "kinds"
+    },
+    {
+     "w": "of",
+     "t0": 560.32,
+     "t1": 560.4,
+     "key": "of"
+    },
+    {
+     "w": "graviton",
+     "t0": 560.48,
+     "t1": 561.12,
+     "key": "graviton"
+    },
+    {
+     "w": "are",
+     "t0": 561.2,
+     "t1": 561.36,
+     "key": "are"
+    },
+    {
+     "w": "cheap",
+     "t0": 561.44,
+     "t1": 561.6,
+     "key": "cheap"
+    },
+    {
+     "w": "enough",
+     "t0": 561.68,
+     "t1": 561.92,
+     "key": "enough"
+    },
+    {
+     "w": "to",
+     "t0": 562.0,
+     "t1": 562.08,
+     "key": "to"
+    },
+    {
+     "w": "fit,",
+     "t0": 562.16,
+     "t1": 562.96,
+     "key": "fit"
+    },
+    {
+     "w": "and",
+     "t0": 563.04,
+     "t1": 563.12,
+     "key": "and"
+    },
+    {
+     "w": "only",
+     "t0": 563.2,
+     "t1": 563.52,
+     "key": "only"
+    },
+    {
+     "w": "so",
+     "t0": 563.64,
+     "t1": 563.76,
+     "key": "so"
+    },
+    {
+     "w": "many",
+     "t0": 563.88,
+     "t1": 564.0,
+     "key": "many"
+    },
+    {
+     "w": "of",
+     "t0": 564.08,
+     "t1": 564.16,
+     "key": "of"
+    },
+    {
+     "w": "each,",
+     "t0": 564.24,
+     "t1": 565.12,
+     "key": "each"
+    },
+    {
+     "w": "so",
+     "t0": 565.2,
+     "t1": 565.28,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 565.36,
+     "t1": 565.44,
+     "key": "the"
+    },
+    {
+     "w": "possible",
+     "t0": 565.52,
+     "t1": 565.92,
+     "key": "possible"
+    },
+    {
+     "w": "arrangements",
+     "t0": 566.04,
+     "t1": 566.72,
+     "key": "arrangements"
+    },
+    {
+     "w": "can",
+     "t0": 566.8,
+     "t1": 566.88,
+     "key": "can"
+    },
+    {
+     "w": "be",
+     "t0": 566.96,
+     "t1": 567.04,
+     "key": "be"
+    },
+    {
+     "w": "listed",
+     "t0": 567.12,
+     "t1": 567.6,
+     "key": "listed"
+    },
+    {
+     "w": "one",
+     "t0": 567.68,
+     "t1": 567.92,
+     "key": "one"
+    },
+    {
+     "w": "by",
+     "t0": 568.0,
+     "t1": 568.24,
+     "key": "by"
+    },
+    {
+     "w": "one,",
+     "t0": 568.32,
+     "t1": 569.08,
+     "key": "one"
+    },
+    {
+     "w": "each",
+     "t0": 569.12,
+     "t1": 569.44,
+     "key": "each"
+    },
+    {
+     "w": "being",
+     "t0": 569.6,
+     "t1": 569.76,
+     "key": "being"
+    },
+    {
+     "w": "one",
+     "t0": 569.84,
+     "t1": 570.08,
+     "key": "one"
+    },
+    {
+     "w": "distinct",
+     "t0": 570.36,
+     "t1": 570.64,
+     "key": "distinct"
+    },
+    {
+     "w": "state",
+     "t0": 570.8,
+     "t1": 571.12,
+     "key": "state"
+    },
+    {
+     "w": "of",
+     "t0": 571.16,
+     "t1": 571.2,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 571.28,
+     "t1": 571.36,
+     "key": "the"
+    },
+    {
+     "w": "diamond.",
+     "t0": 571.88,
+     "t1": 572.48,
+     "key": "diamond"
+    }
+   ]
+  },
+  {
+   "id": "G5",
+   "act": "finite",
+   "start": 573.18,
+   "speech": [
+    573.18,
+    584.62
+   ],
+   "text": "This is only a sketch, and the paper's own argument takes a different route, yet its conclusion is that a large diamond has a finite number of distinct states.",
+   "words": [
+    {
+     "w": "This",
+     "t0": 573.18,
+     "t1": 573.34,
+     "key": "this"
+    },
+    {
+     "w": "is",
+     "t0": 573.42,
+     "t1": 573.58,
+     "key": "is"
+    },
+    {
+     "w": "only",
+     "t0": 573.74,
+     "t1": 573.9,
+     "key": "only"
+    },
+    {
+     "w": "a",
+     "t0": 573.98,
+     "t1": 574.06,
+     "key": "a"
+    },
+    {
+     "w": "sketch,",
+     "t0": 574.18,
+     "t1": 574.94,
+     "key": "sketch"
+    },
+    {
+     "w": "and",
+     "t0": 575.02,
+     "t1": 575.1,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 575.14,
+     "t1": 575.18,
+     "key": "the"
+    },
+    {
+     "w": "paper's",
+     "t0": 575.26,
+     "t1": 575.66,
+     "key": "paper's"
+    },
+    {
+     "w": "own",
+     "t0": 575.74,
+     "t1": 575.98,
+     "key": "own"
+    },
+    {
+     "w": "argument",
+     "t0": 576.06,
+     "t1": 576.62,
+     "key": "argument"
+    },
+    {
+     "w": "takes",
+     "t0": 576.74,
+     "t1": 576.86,
+     "key": "takes"
+    },
+    {
+     "w": "a",
+     "t0": 576.94,
+     "t1": 577.02,
+     "key": "a"
+    },
+    {
+     "w": "different",
+     "t0": 577.1,
+     "t1": 577.42,
+     "key": "different"
+    },
+    {
+     "w": "route,",
+     "t0": 577.5,
+     "t1": 578.38,
+     "key": "route"
+    },
+    {
+     "w": "yet",
+     "t0": 578.54,
+     "t1": 578.7,
+     "key": "yet"
+    },
+    {
+     "w": "its",
+     "t0": 578.78,
+     "t1": 578.86,
+     "key": "its"
+    },
+    {
+     "w": "conclusion",
+     "t0": 578.94,
+     "t1": 579.74,
+     "key": "conclusion"
+    },
+    {
+     "w": "is",
+     "t0": 579.82,
+     "t1": 579.9,
+     "key": "is"
+    },
+    {
+     "w": "that",
+     "t0": 579.98,
+     "t1": 580.06,
+     "key": "that"
+    },
+    {
+     "w": "a",
+     "t0": 580.14,
+     "t1": 580.22,
+     "key": "a"
+    },
+    {
+     "w": "large",
+     "t0": 580.3,
+     "t1": 580.62,
+     "key": "large"
+    },
+    {
+     "w": "diamond",
+     "t0": 580.7,
+     "t1": 581.26,
+     "key": "diamond"
+    },
+    {
+     "w": "has",
+     "t0": 581.34,
+     "t1": 581.42,
+     "key": "has"
+    },
+    {
+     "w": "a",
+     "t0": 581.66,
+     "t1": 581.7,
+     "key": "a"
+    },
+    {
+     "w": "finite",
+     "t0": 581.74,
+     "t1": 582.22,
+     "key": "finite"
+    },
+    {
+     "w": "number",
+     "t0": 582.42,
+     "t1": 582.62,
+     "key": "number"
+    },
+    {
+     "w": "of",
+     "t0": 582.7,
+     "t1": 582.78,
+     "key": "of"
+    },
+    {
+     "w": "distinct",
+     "t0": 582.86,
+     "t1": 583.42,
+     "key": "distinct"
+    },
+    {
+     "w": "states.",
+     "t0": 583.5,
+     "t1": 584.62,
+     "key": "states"
+    }
+   ]
+  },
+  {
+   "id": "G6",
+   "act": "finite",
+   "start": 585.32,
+   "speech": [
+    585.32,
+    599.48
+   ],
+   "text": "The author contrasts this with a simpler model universe that has a single dimension of space, where gravitational waves do not exist and the matter inside a region leaves its clock unchanged.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 585.32,
+     "t1": 585.48,
+     "key": "the"
+    },
+    {
+     "w": "author",
+     "t0": 585.56,
+     "t1": 585.88,
+     "key": "author"
+    },
+    {
+     "w": "contrasts",
+     "t0": 585.96,
+     "t1": 586.68,
+     "key": "contrasts"
+    },
+    {
+     "w": "this",
+     "t0": 586.76,
+     "t1": 587.08,
+     "key": "this"
+    },
+    {
+     "w": "with",
+     "t0": 587.16,
+     "t1": 587.32,
+     "key": "with"
+    },
+    {
+     "w": "a",
+     "t0": 587.4,
+     "t1": 587.48,
+     "key": "a"
+    },
+    {
+     "w": "simpler",
+     "t0": 587.56,
+     "t1": 587.88,
+     "key": "simpler"
+    },
+    {
+     "w": "model",
+     "t0": 587.96,
+     "t1": 588.28,
+     "key": "model"
+    },
+    {
+     "w": "universe",
+     "t0": 588.36,
+     "t1": 589.16,
+     "key": "universe"
+    },
+    {
+     "w": "that",
+     "t0": 589.24,
+     "t1": 589.32,
+     "key": "that"
+    },
+    {
+     "w": "has",
+     "t0": 589.4,
+     "t1": 589.48,
+     "key": "has"
+    },
+    {
+     "w": "a",
+     "t0": 589.56,
+     "t1": 589.64,
+     "key": "a"
+    },
+    {
+     "w": "single",
+     "t0": 589.72,
+     "t1": 590.04,
+     "key": "single"
+    },
+    {
+     "w": "dimension",
+     "t0": 590.12,
+     "t1": 590.6,
+     "key": "dimension"
+    },
+    {
+     "w": "of",
+     "t0": 590.68,
+     "t1": 590.76,
+     "key": "of"
+    },
+    {
+     "w": "space,",
+     "t0": 590.84,
+     "t1": 591.72,
+     "key": "space"
+    },
+    {
+     "w": "where",
+     "t0": 591.84,
+     "t1": 591.96,
+     "key": "where"
+    },
+    {
+     "w": "gravitational",
+     "t0": 592.08,
+     "t1": 592.76,
+     "key": "gravitational"
+    },
+    {
+     "w": "waves",
+     "t0": 592.84,
+     "t1": 593.32,
+     "key": "waves"
+    },
+    {
+     "w": "do",
+     "t0": 593.4,
+     "t1": 593.48,
+     "key": "do"
+    },
+    {
+     "w": "not",
+     "t0": 593.56,
+     "t1": 593.72,
+     "key": "not"
+    },
+    {
+     "w": "exist",
+     "t0": 593.8,
+     "t1": 594.76,
+     "key": "exist"
+    },
+    {
+     "w": "and",
+     "t0": 594.84,
+     "t1": 594.92,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 595.0,
+     "t1": 595.08,
+     "key": "the"
+    },
+    {
+     "w": "matter",
+     "t0": 595.24,
+     "t1": 595.4,
+     "key": "matter"
+    },
+    {
+     "w": "inside",
+     "t0": 595.48,
+     "t1": 595.88,
+     "key": "inside"
+    },
+    {
+     "w": "a",
+     "t0": 595.96,
+     "t1": 596.04,
+     "key": "a"
+    },
+    {
+     "w": "region",
+     "t0": 596.44,
+     "t1": 596.84,
+     "key": "region"
+    },
+    {
+     "w": "leaves",
+     "t0": 596.92,
+     "t1": 597.16,
+     "key": "leaves"
+    },
+    {
+     "w": "its",
+     "t0": 597.28,
+     "t1": 597.4,
+     "key": "its"
+    },
+    {
+     "w": "clock",
+     "t0": 597.48,
+     "t1": 597.8,
+     "key": "clock"
+    },
+    {
+     "w": "unchanged.",
+     "t0": 597.88,
+     "t1": 599.48,
+     "key": "unchanged"
+    }
+   ]
+  },
+  {
+   "id": "G7",
+   "act": "finite",
+   "start": 600.18,
+   "speech": [
+    600.18,
+    609.14
+   ],
+   "text": "There, matter can be arranged in endlessly many ways under the same limit, so the count of states never ends.",
+   "words": [
+    {
+     "w": "There,",
+     "t0": 600.18,
+     "t1": 600.98,
+     "key": "there"
+    },
+    {
+     "w": "matter",
+     "t0": 601.06,
+     "t1": 601.38,
+     "key": "matter"
+    },
+    {
+     "w": "can",
+     "t0": 601.46,
+     "t1": 601.54,
+     "key": "can"
+    },
+    {
+     "w": "be",
+     "t0": 601.62,
+     "t1": 601.7,
+     "key": "be"
+    },
+    {
+     "w": "arranged",
+     "t0": 601.82,
+     "t1": 602.34,
+     "key": "arranged"
+    },
+    {
+     "w": "in",
+     "t0": 602.42,
+     "t1": 602.66,
+     "key": "in"
+    },
+    {
+     "w": "endlessly",
+     "t0": 602.74,
+     "t1": 603.38,
+     "key": "endlessly"
+    },
+    {
+     "w": "many",
+     "t0": 603.46,
+     "t1": 603.7,
+     "key": "many"
+    },
+    {
+     "w": "ways",
+     "t0": 603.78,
+     "t1": 604.26,
+     "key": "ways"
+    },
+    {
+     "w": "under",
+     "t0": 604.34,
+     "t1": 604.5,
+     "key": "under"
+    },
+    {
+     "w": "the",
+     "t0": 604.58,
+     "t1": 604.74,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 604.9,
+     "t1": 605.06,
+     "key": "same"
+    },
+    {
+     "w": "limit,",
+     "t0": 605.14,
+     "t1": 606.14,
+     "key": "limit"
+    },
+    {
+     "w": "so",
+     "t0": 606.18,
+     "t1": 606.26,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 606.34,
+     "t1": 606.42,
+     "key": "the"
+    },
+    {
+     "w": "count",
+     "t0": 606.5,
+     "t1": 606.74,
+     "key": "count"
+    },
+    {
+     "w": "of",
+     "t0": 606.82,
+     "t1": 606.9,
+     "key": "of"
+    },
+    {
+     "w": "states",
+     "t0": 607.06,
+     "t1": 607.62,
+     "key": "states"
+    },
+    {
+     "w": "never",
+     "t0": 607.78,
+     "t1": 607.94,
+     "key": "never"
+    },
+    {
+     "w": "ends.",
+     "t0": 608.02,
+     "t1": 609.14,
+     "key": "ends"
+    }
+   ]
+  },
+  {
+   "id": "G8",
+   "act": "finite",
+   "start": 609.84,
+   "speech": [
+    609.84,
+    618.88
+   ],
+   "text": "The paper concludes that the tie between gravitational waves and the clock is what keeps the count finite in four dimensions.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 609.84,
+     "t1": 610.0,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 610.08,
+     "t1": 610.4,
+     "key": "paper"
+    },
+    {
+     "w": "concludes",
+     "t0": 610.52,
+     "t1": 611.12,
+     "key": "concludes"
+    },
+    {
+     "w": "that",
+     "t0": 611.2,
+     "t1": 611.36,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 611.44,
+     "t1": 611.52,
+     "key": "the"
+    },
+    {
+     "w": "tie",
+     "t0": 611.6,
+     "t1": 611.92,
+     "key": "tie"
+    },
+    {
+     "w": "between",
+     "t0": 612.16,
+     "t1": 612.4,
+     "key": "between"
+    },
+    {
+     "w": "gravitational",
+     "t0": 612.48,
+     "t1": 613.28,
+     "key": "gravitational"
+    },
+    {
+     "w": "waves",
+     "t0": 613.36,
+     "t1": 613.84,
+     "key": "waves"
+    },
+    {
+     "w": "and",
+     "t0": 613.92,
+     "t1": 614.0,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 614.08,
+     "t1": 614.16,
+     "key": "the"
+    },
+    {
+     "w": "clock",
+     "t0": 614.24,
+     "t1": 614.96,
+     "key": "clock"
+    },
+    {
+     "w": "is",
+     "t0": 615.04,
+     "t1": 615.12,
+     "key": "is"
+    },
+    {
+     "w": "what",
+     "t0": 615.24,
+     "t1": 615.36,
+     "key": "what"
+    },
+    {
+     "w": "keeps",
+     "t0": 615.44,
+     "t1": 615.68,
+     "key": "keeps"
+    },
+    {
+     "w": "the",
+     "t0": 615.76,
+     "t1": 615.84,
+     "key": "the"
+    },
+    {
+     "w": "count",
+     "t0": 615.92,
+     "t1": 616.24,
+     "key": "count"
+    },
+    {
+     "w": "finite",
+     "t0": 616.32,
+     "t1": 616.88,
+     "key": "finite"
+    },
+    {
+     "w": "in",
+     "t0": 616.96,
+     "t1": 617.12,
+     "key": "in"
+    },
+    {
+     "w": "four",
+     "t0": 617.2,
+     "t1": 617.36,
+     "key": "four"
+    },
+    {
+     "w": "dimensions.",
+     "t0": 617.44,
+     "t1": 618.88,
+     "key": "dimensions"
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "act": "blackhole",
+   "start": 620.58,
+   "speech": [
+    620.58,
+    632.18
+   ],
+   "text": "A finite count of states can be compared with black holes, which Bekenstein and Hawking showed to have an entropy, a measure of how many hidden arrangements they could be in.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 620.58,
+     "t1": 620.74,
+     "key": "a"
+    },
+    {
+     "w": "finite",
+     "t0": 620.82,
+     "t1": 621.22,
+     "key": "finite"
+    },
+    {
+     "w": "count",
+     "t0": 621.3,
+     "t1": 621.54,
+     "key": "count"
+    },
+    {
+     "w": "of",
+     "t0": 621.62,
+     "t1": 621.78,
+     "key": "of"
+    },
+    {
+     "w": "states",
+     "t0": 621.86,
+     "t1": 622.34,
+     "key": "states"
+    },
+    {
+     "w": "can",
+     "t0": 622.42,
+     "t1": 622.5,
+     "key": "can"
+    },
+    {
+     "w": "be",
+     "t0": 622.58,
+     "t1": 622.66,
+     "key": "be"
+    },
+    {
+     "w": "compared",
+     "t0": 622.82,
+     "t1": 623.22,
+     "key": "compared"
+    },
+    {
+     "w": "with",
+     "t0": 623.3,
+     "t1": 623.46,
+     "key": "with"
+    },
+    {
+     "w": "black",
+     "t0": 623.62,
+     "t1": 623.78,
+     "key": "black"
+    },
+    {
+     "w": "holes,",
+     "t0": 624.22,
+     "t1": 624.7,
+     "key": "holes"
+    },
+    {
+     "w": "which",
+     "t0": 624.74,
+     "t1": 624.9,
+     "key": "which"
+    },
+    {
+     "w": "Bekenstein",
+     "t0": 624.98,
+     "t1": 625.62,
+     "key": "bekenstein"
+    },
+    {
+     "w": "and",
+     "t0": 625.7,
+     "t1": 625.78,
+     "key": "and"
+    },
+    {
+     "w": "Hawking",
+     "t0": 625.86,
+     "t1": 626.42,
+     "key": "hawking"
+    },
+    {
+     "w": "showed",
+     "t0": 626.54,
+     "t1": 626.74,
+     "key": "showed"
+    },
+    {
+     "w": "to",
+     "t0": 626.82,
+     "t1": 626.9,
+     "key": "to"
+    },
+    {
+     "w": "have",
+     "t0": 626.98,
+     "t1": 627.06,
+     "key": "have"
+    },
+    {
+     "w": "an",
+     "t0": 627.18,
+     "t1": 627.3,
+     "key": "an"
+    },
+    {
+     "w": "entropy,",
+     "t0": 627.38,
+     "t1": 628.313,
+     "key": "entropy"
+    },
+    {
+     "w": "a",
+     "t0": 628.367,
+     "t1": 628.42,
+     "key": "a"
+    },
+    {
+     "w": "measure",
+     "t0": 628.62,
+     "t1": 628.82,
+     "key": "measure"
+    },
+    {
+     "w": "of",
+     "t0": 628.9,
+     "t1": 629.06,
+     "key": "of"
+    },
+    {
+     "w": "how",
+     "t0": 629.18,
+     "t1": 629.3,
+     "key": "how"
+    },
+    {
+     "w": "many",
+     "t0": 629.46,
+     "t1": 629.62,
+     "key": "many"
+    },
+    {
+     "w": "hidden",
+     "t0": 629.74,
+     "t1": 629.86,
+     "key": "hidden"
+    },
+    {
+     "w": "arrangements",
+     "t0": 629.94,
+     "t1": 630.66,
+     "key": "arrangements"
+    },
+    {
+     "w": "they",
+     "t0": 630.74,
+     "t1": 630.82,
+     "key": "they"
+    },
+    {
+     "w": "could",
+     "t0": 630.9,
+     "t1": 630.98,
+     "key": "could"
+    },
+    {
+     "w": "be",
+     "t0": 631.06,
+     "t1": 631.22,
+     "key": "be"
+    },
+    {
+     "w": "in.",
+     "t0": 631.3,
+     "t1": 632.18,
+     "key": "in"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "act": "blackhole",
+   "start": 632.88,
+   "speech": [
+    632.88,
+    642.48
+   ],
+   "text": "Their formula sets it equal to one quarter of the area of the black hole's surface, counted in a unit built from the constants of nature.",
+   "words": [
+    {
+     "w": "Their",
+     "t0": 632.88,
+     "t1": 633.12,
+     "key": "their"
+    },
+    {
+     "w": "formula",
+     "t0": 633.2,
+     "t1": 633.76,
+     "key": "formula"
+    },
+    {
+     "w": "sets",
+     "t0": 633.84,
+     "t1": 634.08,
+     "key": "sets"
+    },
+    {
+     "w": "it",
+     "t0": 634.16,
+     "t1": 634.32,
+     "key": "it"
+    },
+    {
+     "w": "equal",
+     "t0": 634.4,
+     "t1": 634.72,
+     "key": "equal"
+    },
+    {
+     "w": "to",
+     "t0": 634.8,
+     "t1": 635.04,
+     "key": "to"
+    },
+    {
+     "w": "one",
+     "t0": 635.12,
+     "t1": 635.36,
+     "key": "one"
+    },
+    {
+     "w": "quarter",
+     "t0": 635.44,
+     "t1": 635.92,
+     "key": "quarter"
+    },
+    {
+     "w": "of",
+     "t0": 636.0,
+     "t1": 636.08,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 636.16,
+     "t1": 636.24,
+     "key": "the"
+    },
+    {
+     "w": "area",
+     "t0": 636.32,
+     "t1": 636.72,
+     "key": "area"
+    },
+    {
+     "w": "of",
+     "t0": 636.8,
+     "t1": 636.88,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 636.96,
+     "t1": 637.04,
+     "key": "the"
+    },
+    {
+     "w": "black",
+     "t0": 637.16,
+     "t1": 637.28,
+     "key": "black"
+    },
+    {
+     "w": "hole's",
+     "t0": 637.36,
+     "t1": 637.68,
+     "key": "hole's"
+    },
+    {
+     "w": "surface,",
+     "t0": 637.76,
+     "t1": 638.8,
+     "key": "surface"
+    },
+    {
+     "w": "counted",
+     "t0": 638.88,
+     "t1": 639.2,
+     "key": "counted"
+    },
+    {
+     "w": "in",
+     "t0": 639.24,
+     "t1": 639.28,
+     "key": "in"
+    },
+    {
+     "w": "a",
+     "t0": 639.44,
+     "t1": 639.52,
+     "key": "a"
+    },
+    {
+     "w": "unit",
+     "t0": 639.6,
+     "t1": 640.0,
+     "key": "unit"
+    },
+    {
+     "w": "built",
+     "t0": 640.12,
+     "t1": 640.24,
+     "key": "built"
+    },
+    {
+     "w": "from",
+     "t0": 640.32,
+     "t1": 640.4,
+     "key": "from"
+    },
+    {
+     "w": "the",
+     "t0": 640.48,
+     "t1": 640.56,
+     "key": "the"
+    },
+    {
+     "w": "constants",
+     "t0": 640.64,
+     "t1": 641.12,
+     "key": "constants"
+    },
+    {
+     "w": "of",
+     "t0": 641.2,
+     "t1": 641.28,
+     "key": "of"
+    },
+    {
+     "w": "nature.",
+     "t0": 641.36,
+     "t1": 642.48,
+     "key": "nature"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "act": "blackhole",
+   "start": 643.18,
+   "speech": [
+    643.18,
+    653.98
+   ],
+   "text": "The paper places the rim of a diamond on that surface, where light trying to escape hangs in place, and sums over the states of the diamond.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 643.18,
+     "t1": 643.34,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 643.42,
+     "t1": 643.74,
+     "key": "paper"
+    },
+    {
+     "w": "places",
+     "t0": 643.82,
+     "t1": 644.3,
+     "key": "places"
+    },
+    {
+     "w": "the",
+     "t0": 644.42,
+     "t1": 644.54,
+     "key": "the"
+    },
+    {
+     "w": "rim",
+     "t0": 644.7,
+     "t1": 644.86,
+     "key": "rim"
+    },
+    {
+     "w": "of",
+     "t0": 644.94,
+     "t1": 645.02,
+     "key": "of"
+    },
+    {
+     "w": "a",
+     "t0": 645.1,
+     "t1": 645.18,
+     "key": "a"
+    },
+    {
+     "w": "diamond",
+     "t0": 645.26,
+     "t1": 645.82,
+     "key": "diamond"
+    },
+    {
+     "w": "on",
+     "t0": 645.9,
+     "t1": 646.06,
+     "key": "on"
+    },
+    {
+     "w": "that",
+     "t0": 646.18,
+     "t1": 646.3,
+     "key": "that"
+    },
+    {
+     "w": "surface,",
+     "t0": 646.38,
+     "t1": 647.3,
+     "key": "surface"
+    },
+    {
+     "w": "where",
+     "t0": 647.34,
+     "t1": 647.5,
+     "key": "where"
+    },
+    {
+     "w": "light",
+     "t0": 647.58,
+     "t1": 647.98,
+     "key": "light"
+    },
+    {
+     "w": "trying",
+     "t0": 648.06,
+     "t1": 648.3,
+     "key": "trying"
+    },
+    {
+     "w": "to",
+     "t0": 648.38,
+     "t1": 648.46,
+     "key": "to"
+    },
+    {
+     "w": "escape",
+     "t0": 648.9,
+     "t1": 649.34,
+     "key": "escape"
+    },
+    {
+     "w": "hangs",
+     "t0": 649.42,
+     "t1": 649.78,
+     "key": "hangs"
+    },
+    {
+     "w": "in",
+     "t0": 649.82,
+     "t1": 649.98,
+     "key": "in"
+    },
+    {
+     "w": "place,",
+     "t0": 650.42,
+     "t1": 650.94,
+     "key": "place"
+    },
+    {
+     "w": "and",
+     "t0": 651.02,
+     "t1": 651.1,
+     "key": "and"
+    },
+    {
+     "w": "sums",
+     "t0": 651.18,
+     "t1": 651.54,
+     "key": "sums"
+    },
+    {
+     "w": "over",
+     "t0": 651.58,
+     "t1": 651.82,
+     "key": "over"
+    },
+    {
+     "w": "the",
+     "t0": 651.9,
+     "t1": 652.06,
+     "key": "the"
+    },
+    {
+     "w": "states",
+     "t0": 652.14,
+     "t1": 652.46,
+     "key": "states"
+    },
+    {
+     "w": "of",
+     "t0": 652.54,
+     "t1": 652.62,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 652.66,
+     "t1": 652.7,
+     "key": "the"
+    },
+    {
+     "w": "diamond.",
+     "t0": 652.78,
+     "t1": 653.98,
+     "key": "diamond"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "act": "blackhole",
+   "start": 654.68,
+   "speech": [
+    654.68,
+    667.16
+   ],
+   "text": "Each state enters with a weight set by the area of the rim, and the main part of the answer is that same area divided by four, as Bekenstein and Hawking found.",
+   "words": [
+    {
+     "w": "Each",
+     "t0": 654.68,
+     "t1": 655.0,
+     "key": "each"
+    },
+    {
+     "w": "state",
+     "t0": 655.08,
+     "t1": 655.48,
+     "key": "state"
+    },
+    {
+     "w": "enters",
+     "t0": 655.64,
+     "t1": 656.12,
+     "key": "enters"
+    },
+    {
+     "w": "with",
+     "t0": 656.2,
+     "t1": 656.28,
+     "key": "with"
+    },
+    {
+     "w": "a",
+     "t0": 656.36,
+     "t1": 656.44,
+     "key": "a"
+    },
+    {
+     "w": "weight",
+     "t0": 656.68,
+     "t1": 656.92,
+     "key": "weight"
+    },
+    {
+     "w": "set",
+     "t0": 657.0,
+     "t1": 657.24,
+     "key": "set"
+    },
+    {
+     "w": "by",
+     "t0": 657.32,
+     "t1": 657.4,
+     "key": "by"
+    },
+    {
+     "w": "the",
+     "t0": 657.48,
+     "t1": 657.64,
+     "key": "the"
+    },
+    {
+     "w": "area",
+     "t0": 657.72,
+     "t1": 658.04,
+     "key": "area"
+    },
+    {
+     "w": "of",
+     "t0": 658.12,
+     "t1": 658.2,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 658.28,
+     "t1": 658.36,
+     "key": "the"
+    },
+    {
+     "w": "rim,",
+     "t0": 658.44,
+     "t1": 659.32,
+     "key": "rim"
+    },
+    {
+     "w": "and",
+     "t0": 659.4,
+     "t1": 659.48,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 659.56,
+     "t1": 659.64,
+     "key": "the"
+    },
+    {
+     "w": "main",
+     "t0": 659.72,
+     "t1": 659.96,
+     "key": "main"
+    },
+    {
+     "w": "part",
+     "t0": 660.04,
+     "t1": 660.2,
+     "key": "part"
+    },
+    {
+     "w": "of",
+     "t0": 660.28,
+     "t1": 660.36,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 660.4,
+     "t1": 660.44,
+     "key": "the"
+    },
+    {
+     "w": "answer",
+     "t0": 660.52,
+     "t1": 661.16,
+     "key": "answer"
+    },
+    {
+     "w": "is",
+     "t0": 661.24,
+     "t1": 661.32,
+     "key": "is"
+    },
+    {
+     "w": "that",
+     "t0": 661.4,
+     "t1": 661.64,
+     "key": "that"
+    },
+    {
+     "w": "same",
+     "t0": 661.72,
+     "t1": 662.04,
+     "key": "same"
+    },
+    {
+     "w": "area",
+     "t0": 662.2,
+     "t1": 662.6,
+     "key": "area"
+    },
+    {
+     "w": "divided",
+     "t0": 662.68,
+     "t1": 663.16,
+     "key": "divided"
+    },
+    {
+     "w": "by",
+     "t0": 663.24,
+     "t1": 663.48,
+     "key": "by"
+    },
+    {
+     "w": "four,",
+     "t0": 663.56,
+     "t1": 664.24,
+     "key": "four"
+    },
+    {
+     "w": "as",
+     "t0": 664.28,
+     "t1": 664.44,
+     "key": "as"
+    },
+    {
+     "w": "Bekenstein",
+     "t0": 664.48,
+     "t1": 665.16,
+     "key": "bekenstein"
+    },
+    {
+     "w": "and",
+     "t0": 665.24,
+     "t1": 665.32,
+     "key": "and"
+    },
+    {
+     "w": "Hawking",
+     "t0": 665.4,
+     "t1": 665.88,
+     "key": "hawking"
+    },
+    {
+     "w": "found.",
+     "t0": 665.96,
+     "t1": 667.16,
+     "key": "found"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "act": "blackhole",
+   "start": 667.86,
+   "speech": [
+    667.86,
+    682.26
+   ],
+   "text": "The answer also carries a small correction containing one specific fraction, which, counted under matching conditions, equals the one Ashoke Sen calculated years earlier by a different route.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 667.86,
+     "t1": 667.94,
+     "key": "the"
+    },
+    {
+     "w": "answer",
+     "t0": 668.02,
+     "t1": 668.5,
+     "key": "answer"
+    },
+    {
+     "w": "also",
+     "t0": 668.66,
+     "t1": 668.98,
+     "key": "also"
+    },
+    {
+     "w": "carries",
+     "t0": 669.06,
+     "t1": 669.46,
+     "key": "carries"
+    },
+    {
+     "w": "a",
+     "t0": 669.54,
+     "t1": 669.62,
+     "key": "a"
+    },
+    {
+     "w": "small",
+     "t0": 669.7,
+     "t1": 670.02,
+     "key": "small"
+    },
+    {
+     "w": "correction",
+     "t0": 670.1,
+     "t1": 670.9,
+     "key": "correction"
+    },
+    {
+     "w": "containing",
+     "t0": 671.02,
+     "t1": 671.54,
+     "key": "containing"
+    },
+    {
+     "w": "one",
+     "t0": 671.62,
+     "t1": 671.86,
+     "key": "one"
+    },
+    {
+     "w": "specific",
+     "t0": 671.94,
+     "t1": 672.5,
+     "key": "specific"
+    },
+    {
+     "w": "fraction,",
+     "t0": 673.02,
+     "t1": 673.58,
+     "key": "fraction"
+    },
+    {
+     "w": "which,",
+     "t0": 673.62,
+     "t1": 674.3,
+     "key": "which"
+    },
+    {
+     "w": "counted",
+     "t0": 674.34,
+     "t1": 674.74,
+     "key": "counted"
+    },
+    {
+     "w": "under",
+     "t0": 674.82,
+     "t1": 675.06,
+     "key": "under"
+    },
+    {
+     "w": "matching",
+     "t0": 675.26,
+     "t1": 675.46,
+     "key": "matching"
+    },
+    {
+     "w": "conditions,",
+     "t0": 676.02,
+     "t1": 676.62,
+     "key": "conditions"
+    },
+    {
+     "w": "equals",
+     "t0": 676.66,
+     "t1": 677.06,
+     "key": "equals"
+    },
+    {
+     "w": "the",
+     "t0": 677.14,
+     "t1": 677.22,
+     "key": "the"
+    },
+    {
+     "w": "one",
+     "t0": 677.3,
+     "t1": 677.54,
+     "key": "one"
+    },
+    {
+     "w": "Ashoke",
+     "t0": 677.66,
+     "t1": 678.02,
+     "key": "ashoke"
+    },
+    {
+     "w": "Sen",
+     "t0": 678.18,
+     "t1": 678.34,
+     "key": "sen"
+    },
+    {
+     "w": "calculated",
+     "t0": 678.42,
+     "t1": 679.22,
+     "key": "calculated"
+    },
+    {
+     "w": "years",
+     "t0": 679.3,
+     "t1": 679.62,
+     "key": "years"
+    },
+    {
+     "w": "earlier",
+     "t0": 679.7,
+     "t1": 680.42,
+     "key": "earlier"
+    },
+    {
+     "w": "by",
+     "t0": 680.5,
+     "t1": 680.58,
+     "key": "by"
+    },
+    {
+     "w": "a",
+     "t0": 680.74,
+     "t1": 680.873,
+     "key": "a"
+    },
+    {
+     "w": "different",
+     "t0": 681.007,
+     "t1": 681.14,
+     "key": "different"
+    },
+    {
+     "w": "route.",
+     "t0": 681.22,
+     "t1": 682.26,
+     "key": "route"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "act": "blackhole",
+   "start": 682.96,
+   "speech": [
+    682.96,
+    694.88
+   ],
+   "text": "Agreement of that kind cannot prove the proposal, although, if the calculation holds up, it shows the framework reproducing results that physicists already trust.",
+   "words": [
+    {
+     "w": "Agreement",
+     "t0": 682.96,
+     "t1": 683.52,
+     "key": "agreement"
+    },
+    {
+     "w": "of",
+     "t0": 683.6,
+     "t1": 683.68,
+     "key": "of"
+    },
+    {
+     "w": "that",
+     "t0": 683.76,
+     "t1": 684.0,
+     "key": "that"
+    },
+    {
+     "w": "kind",
+     "t0": 684.08,
+     "t1": 684.48,
+     "key": "kind"
+    },
+    {
+     "w": "cannot",
+     "t0": 684.56,
+     "t1": 685.04,
+     "key": "cannot"
+    },
+    {
+     "w": "prove",
+     "t0": 685.12,
+     "t1": 685.44,
+     "key": "prove"
+    },
+    {
+     "w": "the",
+     "t0": 685.52,
+     "t1": 685.6,
+     "key": "the"
+    },
+    {
+     "w": "proposal,",
+     "t0": 686.12,
+     "t1": 686.68,
+     "key": "proposal"
+    },
+    {
+     "w": "although,",
+     "t0": 686.72,
+     "t1": 687.493,
+     "key": "although"
+    },
+    {
+     "w": "if",
+     "t0": 687.547,
+     "t1": 687.6,
+     "key": "if"
+    },
+    {
+     "w": "the",
+     "t0": 687.64,
+     "t1": 687.68,
+     "key": "the"
+    },
+    {
+     "w": "calculation",
+     "t0": 687.76,
+     "t1": 688.4,
+     "key": "calculation"
+    },
+    {
+     "w": "holds",
+     "t0": 688.56,
+     "t1": 688.72,
+     "key": "holds"
+    },
+    {
+     "w": "up,",
+     "t0": 688.8,
+     "t1": 689.4,
+     "key": "up"
+    },
+    {
+     "w": "it",
+     "t0": 689.44,
+     "t1": 689.6,
+     "key": "it"
+    },
+    {
+     "w": "shows",
+     "t0": 689.68,
+     "t1": 689.92,
+     "key": "shows"
+    },
+    {
+     "w": "the",
+     "t0": 690.0,
+     "t1": 690.16,
+     "key": "the"
+    },
+    {
+     "w": "framework",
+     "t0": 690.48,
+     "t1": 690.8,
+     "key": "framework"
+    },
+    {
+     "w": "reproducing",
+     "t0": 690.88,
+     "t1": 691.52,
+     "key": "reproducing"
+    },
+    {
+     "w": "results",
+     "t0": 691.6,
+     "t1": 692.16,
+     "key": "results"
+    },
+    {
+     "w": "that",
+     "t0": 692.24,
+     "t1": 692.4,
+     "key": "that"
+    },
+    {
+     "w": "physicists",
+     "t0": 692.48,
+     "t1": 693.2,
+     "key": "physicists"
+    },
+    {
+     "w": "already",
+     "t0": 693.28,
+     "t1": 693.76,
+     "key": "already"
+    },
+    {
+     "w": "trust.",
+     "t0": 693.84,
+     "t1": 694.88,
+     "key": "trust"
+    }
+   ]
+  },
+  {
+   "id": "I1",
+   "act": "close",
+   "start": 696.58,
+   "speech": [
+    696.58,
+    711.14
+   ],
+   "text": "A theory of quantum gravity must also give back the world we know, and when the patterns held at once differ only slightly, so that neighbouring diamonds agree, the paper recovers Einstein's equations.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 696.58,
+     "t1": 696.66,
+     "key": "a"
+    },
+    {
+     "w": "theory",
+     "t0": 696.82,
+     "t1": 697.14,
+     "key": "theory"
+    },
+    {
+     "w": "of",
+     "t0": 697.22,
+     "t1": 697.3,
+     "key": "of"
+    },
+    {
+     "w": "quantum",
+     "t0": 697.38,
+     "t1": 697.78,
+     "key": "quantum"
+    },
+    {
+     "w": "gravity",
+     "t0": 697.86,
+     "t1": 698.5,
+     "key": "gravity"
+    },
+    {
+     "w": "must",
+     "t0": 698.58,
+     "t1": 698.9,
+     "key": "must"
+    },
+    {
+     "w": "also",
+     "t0": 698.98,
+     "t1": 699.38,
+     "key": "also"
+    },
+    {
+     "w": "give",
+     "t0": 699.5,
+     "t1": 699.62,
+     "key": "give"
+    },
+    {
+     "w": "back",
+     "t0": 699.7,
+     "t1": 699.94,
+     "key": "back"
+    },
+    {
+     "w": "the",
+     "t0": 700.02,
+     "t1": 700.1,
+     "key": "the"
+    },
+    {
+     "w": "world",
+     "t0": 700.18,
+     "t1": 700.42,
+     "key": "world"
+    },
+    {
+     "w": "we",
+     "t0": 700.5,
+     "t1": 700.66,
+     "key": "we"
+    },
+    {
+     "w": "know,",
+     "t0": 701.14,
+     "t1": 701.66,
+     "key": "know"
+    },
+    {
+     "w": "and",
+     "t0": 701.7,
+     "t1": 701.78,
+     "key": "and"
+    },
+    {
+     "w": "when",
+     "t0": 701.86,
+     "t1": 701.94,
+     "key": "when"
+    },
+    {
+     "w": "the",
+     "t0": 702.02,
+     "t1": 702.1,
+     "key": "the"
+    },
+    {
+     "w": "patterns",
+     "t0": 702.18,
+     "t1": 702.58,
+     "key": "patterns"
+    },
+    {
+     "w": "held",
+     "t0": 702.66,
+     "t1": 702.82,
+     "key": "held"
+    },
+    {
+     "w": "at",
+     "t0": 702.9,
+     "t1": 703.06,
+     "key": "at"
+    },
+    {
+     "w": "once",
+     "t0": 703.14,
+     "t1": 703.54,
+     "key": "once"
+    },
+    {
+     "w": "differ",
+     "t0": 703.62,
+     "t1": 703.94,
+     "key": "differ"
+    },
+    {
+     "w": "only",
+     "t0": 704.02,
+     "t1": 704.34,
+     "key": "only"
+    },
+    {
+     "w": "slightly,",
+     "t0": 704.42,
+     "t1": 705.34,
+     "key": "slightly"
+    },
+    {
+     "w": "so",
+     "t0": 705.38,
+     "t1": 705.46,
+     "key": "so"
+    },
+    {
+     "w": "that",
+     "t0": 705.54,
+     "t1": 705.7,
+     "key": "that"
+    },
+    {
+     "w": "neighbouring",
+     "t0": 705.78,
+     "t1": 706.26,
+     "key": "neighbouring"
+    },
+    {
+     "w": "diamonds",
+     "t0": 706.46,
+     "t1": 706.7,
+     "key": "diamonds"
+    },
+    {
+     "w": "agree,",
+     "t0": 706.74,
+     "t1": 707.82,
+     "key": "agree"
+    },
+    {
+     "w": "the",
+     "t0": 707.86,
+     "t1": 707.94,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 708.02,
+     "t1": 708.42,
+     "key": "paper"
+    },
+    {
+     "w": "recovers",
+     "t0": 708.58,
+     "t1": 709.14,
+     "key": "recovers"
+    },
+    {
+     "w": "Einstein's",
+     "t0": 709.22,
+     "t1": 709.78,
+     "key": "einstein's"
+    },
+    {
+     "w": "equations.",
+     "t0": 709.86,
+     "t1": 711.14,
+     "key": "equations"
+    }
+   ]
+  },
+  {
+   "id": "I2",
+   "act": "close",
+   "start": 711.84,
+   "speech": [
+    711.84,
+    724.0
+   ],
+   "text": "How far to trust all this is a separate question, because the paper is only days old and has not yet been through peer review or independent checking by other physicists.",
+   "words": [
+    {
+     "w": "How",
+     "t0": 711.84,
+     "t1": 712.0,
+     "key": "how"
+    },
+    {
+     "w": "far",
+     "t0": 712.16,
+     "t1": 712.32,
+     "key": "far"
+    },
+    {
+     "w": "to",
+     "t0": 712.4,
+     "t1": 712.56,
+     "key": "to"
+    },
+    {
+     "w": "trust",
+     "t0": 712.64,
+     "t1": 712.96,
+     "key": "trust"
+    },
+    {
+     "w": "all",
+     "t0": 713.04,
+     "t1": 713.2,
+     "key": "all"
+    },
+    {
+     "w": "this",
+     "t0": 713.28,
+     "t1": 713.68,
+     "key": "this"
+    },
+    {
+     "w": "is",
+     "t0": 713.76,
+     "t1": 713.84,
+     "key": "is"
+    },
+    {
+     "w": "a",
+     "t0": 713.92,
+     "t1": 714.0,
+     "key": "a"
+    },
+    {
+     "w": "separate",
+     "t0": 714.08,
+     "t1": 714.48,
+     "key": "separate"
+    },
+    {
+     "w": "question,",
+     "t0": 714.56,
+     "t1": 715.627,
+     "key": "question"
+    },
+    {
+     "w": "because",
+     "t0": 715.733,
+     "t1": 715.84,
+     "key": "because"
+    },
+    {
+     "w": "the",
+     "t0": 715.92,
+     "t1": 716.0,
+     "key": "the"
+    },
+    {
+     "w": "paper",
+     "t0": 716.2,
+     "t1": 716.4,
+     "key": "paper"
+    },
+    {
+     "w": "is",
+     "t0": 716.48,
+     "t1": 716.64,
+     "key": "is"
+    },
+    {
+     "w": "only",
+     "t0": 716.84,
+     "t1": 717.04,
+     "key": "only"
+    },
+    {
+     "w": "days",
+     "t0": 717.12,
+     "t1": 717.44,
+     "key": "days"
+    },
+    {
+     "w": "old",
+     "t0": 717.52,
+     "t1": 718.16,
+     "key": "old"
+    },
+    {
+     "w": "and",
+     "t0": 718.24,
+     "t1": 718.32,
+     "key": "and"
+    },
+    {
+     "w": "has",
+     "t0": 718.4,
+     "t1": 718.48,
+     "key": "has"
+    },
+    {
+     "w": "not",
+     "t0": 718.56,
+     "t1": 718.72,
+     "key": "not"
+    },
+    {
+     "w": "yet",
+     "t0": 718.84,
+     "t1": 718.96,
+     "key": "yet"
+    },
+    {
+     "w": "been",
+     "t0": 719.04,
+     "t1": 719.28,
+     "key": "been"
+    },
+    {
+     "w": "through",
+     "t0": 719.44,
+     "t1": 719.6,
+     "key": "through"
+    },
+    {
+     "w": "peer",
+     "t0": 719.68,
+     "t1": 719.84,
+     "key": "peer"
+    },
+    {
+     "w": "review",
+     "t0": 719.92,
+     "t1": 720.56,
+     "key": "review"
+    },
+    {
+     "w": "or",
+     "t0": 720.64,
+     "t1": 720.88,
+     "key": "or"
+    },
+    {
+     "w": "independent",
+     "t0": 720.96,
+     "t1": 721.52,
+     "key": "independent"
+    },
+    {
+     "w": "checking",
+     "t0": 721.6,
+     "t1": 722.08,
+     "key": "checking"
+    },
+    {
+     "w": "by",
+     "t0": 722.2,
+     "t1": 722.32,
+     "key": "by"
+    },
+    {
+     "w": "other",
+     "t0": 722.4,
+     "t1": 722.56,
+     "key": "other"
+    },
+    {
+     "w": "physicists.",
+     "t0": 722.64,
+     "t1": 724.0,
+     "key": "physicists"
+    }
+   ]
+  },
+  {
+   "id": "I3",
+   "act": "close",
+   "start": 724.7,
+   "speech": [
+    724.7,
+    737.5
+   ],
+   "text": "It describes gravity with no matter in it, it offers some key steps as strong evidence that falls short of proof, and it makes no prediction that an experiment could test today.",
+   "words": [
+    {
+     "w": "It",
+     "t0": 724.7,
+     "t1": 724.86,
+     "key": "it"
+    },
+    {
+     "w": "describes",
+     "t0": 724.98,
+     "t1": 725.5,
+     "key": "describes"
+    },
+    {
+     "w": "gravity",
+     "t0": 725.58,
+     "t1": 726.14,
+     "key": "gravity"
+    },
+    {
+     "w": "with",
+     "t0": 726.22,
+     "t1": 726.46,
+     "key": "with"
+    },
+    {
+     "w": "no",
+     "t0": 726.62,
+     "t1": 726.78,
+     "key": "no"
+    },
+    {
+     "w": "matter",
+     "t0": 726.86,
+     "t1": 727.18,
+     "key": "matter"
+    },
+    {
+     "w": "in",
+     "t0": 727.26,
+     "t1": 727.34,
+     "key": "in"
+    },
+    {
+     "w": "it,",
+     "t0": 727.7,
+     "t1": 728.113,
+     "key": "it"
+    },
+    {
+     "w": "it",
+     "t0": 728.167,
+     "t1": 728.22,
+     "key": "it"
+    },
+    {
+     "w": "offers",
+     "t0": 728.42,
+     "t1": 728.62,
+     "key": "offers"
+    },
+    {
+     "w": "some",
+     "t0": 728.74,
+     "t1": 728.86,
+     "key": "some"
+    },
+    {
+     "w": "key",
+     "t0": 728.94,
+     "t1": 729.18,
+     "key": "key"
+    },
+    {
+     "w": "steps",
+     "t0": 729.26,
+     "t1": 729.66,
+     "key": "steps"
+    },
+    {
+     "w": "as",
+     "t0": 729.74,
+     "t1": 729.9,
+     "key": "as"
+    },
+    {
+     "w": "strong",
+     "t0": 729.98,
+     "t1": 730.3,
+     "key": "strong"
+    },
+    {
+     "w": "evidence",
+     "t0": 730.34,
+     "t1": 730.94,
+     "key": "evidence"
+    },
+    {
+     "w": "that",
+     "t0": 731.06,
+     "t1": 731.18,
+     "key": "that"
+    },
+    {
+     "w": "falls",
+     "t0": 731.26,
+     "t1": 731.58,
+     "key": "falls"
+    },
+    {
+     "w": "short",
+     "t0": 731.66,
+     "t1": 731.98,
+     "key": "short"
+    },
+    {
+     "w": "of",
+     "t0": 732.1,
+     "t1": 732.22,
+     "key": "of"
+    },
+    {
+     "w": "proof,",
+     "t0": 732.7,
+     "t1": 733.207,
+     "key": "proof"
+    },
+    {
+     "w": "and",
+     "t0": 733.233,
+     "t1": 733.26,
+     "key": "and"
+    },
+    {
+     "w": "it",
+     "t0": 733.34,
+     "t1": 733.42,
+     "key": "it"
+    },
+    {
+     "w": "makes",
+     "t0": 733.5,
+     "t1": 733.82,
+     "key": "makes"
+    },
+    {
+     "w": "no",
+     "t0": 733.9,
+     "t1": 734.06,
+     "key": "no"
+    },
+    {
+     "w": "prediction",
+     "t0": 734.14,
+     "t1": 734.78,
+     "key": "prediction"
+    },
+    {
+     "w": "that",
+     "t0": 734.82,
+     "t1": 734.86,
+     "key": "that"
+    },
+    {
+     "w": "an",
+     "t0": 734.94,
+     "t1": 735.02,
+     "key": "an"
+    },
+    {
+     "w": "experiment",
+     "t0": 735.42,
+     "t1": 735.82,
+     "key": "experiment"
+    },
+    {
+     "w": "could",
+     "t0": 735.94,
+     "t1": 736.06,
+     "key": "could"
+    },
+    {
+     "w": "test",
+     "t0": 736.22,
+     "t1": 736.38,
+     "key": "test"
+    },
+    {
+     "w": "today.",
+     "t0": 736.9,
+     "t1": 737.5,
+     "key": "today"
+    }
+   ]
+  },
+  {
+   "id": "I4",
+   "act": "close",
+   "start": 738.2,
+   "speech": [
+    738.2,
+    755.24
+   ],
+   "text": "The author also writes that several of its calculations and proofs were developed over many months in collaboration with an artificial intelligence, a model called GPT-6 Astra, with computing time provided by OpenAI.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 738.2,
+     "t1": 738.36,
+     "key": "the"
+    },
+    {
+     "w": "author",
+     "t0": 738.44,
+     "t1": 738.84,
+     "key": "author"
+    },
+    {
+     "w": "also",
+     "t0": 739.0,
+     "t1": 739.32,
+     "key": "also"
+    },
+    {
+     "w": "writes",
+     "t0": 739.4,
+     "t1": 739.8,
+     "key": "writes"
+    },
+    {
+     "w": "that",
+     "t0": 739.88,
+     "t1": 740.12,
+     "key": "that"
+    },
+    {
+     "w": "several",
+     "t0": 740.2,
+     "t1": 740.52,
+     "key": "several"
+    },
+    {
+     "w": "of",
+     "t0": 740.56,
+     "t1": 740.6,
+     "key": "of"
+    },
+    {
+     "w": "its",
+     "t0": 740.72,
+     "t1": 740.84,
+     "key": "its"
+    },
+    {
+     "w": "calculations",
+     "t0": 741.08,
+     "t1": 741.72,
+     "key": "calculations"
+    },
+    {
+     "w": "and",
+     "t0": 741.8,
+     "t1": 741.88,
+     "key": "and"
+    },
+    {
+     "w": "proofs",
+     "t0": 741.96,
+     "t1": 742.627,
+     "key": "proofs"
+    },
+    {
+     "w": "were",
+     "t0": 742.653,
+     "t1": 742.68,
+     "key": "were"
+    },
+    {
+     "w": "developed",
+     "t0": 742.76,
+     "t1": 743.32,
+     "key": "developed"
+    },
+    {
+     "w": "over",
+     "t0": 743.4,
+     "t1": 743.72,
+     "key": "over"
+    },
+    {
+     "w": "many",
+     "t0": 743.88,
+     "t1": 744.04,
+     "key": "many"
+    },
+    {
+     "w": "months",
+     "t0": 744.4,
+     "t1": 744.76,
+     "key": "months"
+    },
+    {
+     "w": "in",
+     "t0": 744.8,
+     "t1": 744.84,
+     "key": "in"
+    },
+    {
+     "w": "collaboration",
+     "t0": 744.92,
+     "t1": 745.72,
+     "key": "collaboration"
+    },
+    {
+     "w": "with",
+     "t0": 745.8,
+     "t1": 745.88,
+     "key": "with"
+    },
+    {
+     "w": "an",
+     "t0": 746.0,
+     "t1": 746.12,
+     "key": "an"
+    },
+    {
+     "w": "artificial",
+     "t0": 746.2,
+     "t1": 746.76,
+     "key": "artificial"
+    },
+    {
+     "w": "intelligence,",
+     "t0": 747.4,
+     "t1": 748.08,
+     "key": "intelligence"
+    },
+    {
+     "w": "a",
+     "t0": 748.12,
+     "t1": 748.2,
+     "key": "a"
+    },
+    {
+     "w": "model",
+     "t0": 748.4,
+     "t1": 748.6,
+     "key": "model"
+    },
+    {
+     "w": "called",
+     "t0": 748.68,
+     "t1": 749.08,
+     "key": "called"
+    },
+    {
+     "w": "G",
+     "t0": 749.16,
+     "t1": 749.24,
+     "key": "g"
+    },
+    {
+     "w": "P",
+     "t0": 749.32,
+     "t1": 749.48,
+     "key": "p"
+    },
+    {
+     "w": "T",
+     "t0": 749.56,
+     "t1": 749.8,
+     "key": "t"
+    },
+    {
+     "w": "six",
+     "t0": 749.96,
+     "t1": 750.28,
+     "key": "six"
+    },
+    {
+     "w": "Astra,",
+     "t0": 750.36,
+     "t1": 751.28,
+     "key": "astra"
+    },
+    {
+     "w": "with",
+     "t0": 751.32,
+     "t1": 751.4,
+     "key": "with"
+    },
+    {
+     "w": "computing",
+     "t0": 751.6,
+     "t1": 751.96,
+     "key": "computing"
+    },
+    {
+     "w": "time",
+     "t0": 752.04,
+     "t1": 752.36,
+     "key": "time"
+    },
+    {
+     "w": "provided",
+     "t0": 752.68,
+     "t1": 753.0,
+     "key": "provided"
+    },
+    {
+     "w": "by",
+     "t0": 753.12,
+     "t1": 753.24,
+     "key": "by"
+    },
+    {
+     "w": "Open",
+     "t0": 753.32,
+     "t1": 753.64,
+     "key": "open"
+    },
+    {
+     "w": "A",
+     "t0": 753.8,
+     "t1": 753.96,
+     "key": "a"
+    },
+    {
+     "w": "I.",
+     "t0": 754.2,
+     "t1": 755.24,
+     "key": "i"
+    }
+   ]
+  },
+  {
+   "id": "I5",
+   "act": "close",
+   "start": 755.94,
+   "speech": [
+    755.94,
+    769.62
+   ],
+   "text": "Whatever the verdict, the proposal describes a spacetime assembled from regions bounded by light, each with its own clock, and each able to hold only what that clock allows.",
+   "words": [
+    {
+     "w": "Whatever",
+     "t0": 755.94,
+     "t1": 756.26,
+     "key": "whatever"
+    },
+    {
+     "w": "the",
+     "t0": 756.34,
+     "t1": 756.42,
+     "key": "the"
+    },
+    {
+     "w": "verdict,",
+     "t0": 756.5,
+     "t1": 757.38,
+     "key": "verdict"
+    },
+    {
+     "w": "the",
+     "t0": 757.46,
+     "t1": 757.54,
+     "key": "the"
+    },
+    {
+     "w": "proposal",
+     "t0": 757.82,
+     "t1": 758.1,
+     "key": "proposal"
+    },
+    {
+     "w": "describes",
+     "t0": 758.22,
+     "t1": 758.74,
+     "key": "describes"
+    },
+    {
+     "w": "a",
+     "t0": 758.82,
+     "t1": 758.9,
+     "key": "a"
+    },
+    {
+     "w": "spacetime",
+     "t0": 758.98,
+     "t1": 759.78,
+     "key": "spacetime"
+    },
+    {
+     "w": "assembled",
+     "t0": 759.86,
+     "t1": 760.5,
+     "key": "assembled"
+    },
+    {
+     "w": "from",
+     "t0": 760.58,
+     "t1": 760.74,
+     "key": "from"
+    },
+    {
+     "w": "regions",
+     "t0": 760.82,
+     "t1": 761.38,
+     "key": "regions"
+    },
+    {
+     "w": "bounded",
+     "t0": 761.54,
+     "t1": 762.02,
+     "key": "bounded"
+    },
+    {
+     "w": "by",
+     "t0": 762.1,
+     "t1": 762.26,
+     "key": "by"
+    },
+    {
+     "w": "light,",
+     "t0": 762.34,
+     "t1": 763.3,
+     "key": "light"
+    },
+    {
+     "w": "each",
+     "t0": 763.38,
+     "t1": 763.7,
+     "key": "each"
+    },
+    {
+     "w": "with",
+     "t0": 763.78,
+     "t1": 763.94,
+     "key": "with"
+    },
+    {
+     "w": "its",
+     "t0": 764.06,
+     "t1": 764.18,
+     "key": "its"
+    },
+    {
+     "w": "own",
+     "t0": 764.26,
+     "t1": 764.5,
+     "key": "own"
+    },
+    {
+     "w": "clock,",
+     "t0": 764.58,
+     "t1": 765.54,
+     "key": "clock"
+    },
+    {
+     "w": "and",
+     "t0": 765.66,
+     "t1": 765.78,
+     "key": "and"
+    },
+    {
+     "w": "each",
+     "t0": 765.86,
+     "t1": 766.18,
+     "key": "each"
+    },
+    {
+     "w": "able",
+     "t0": 766.42,
+     "t1": 766.66,
+     "key": "able"
+    },
+    {
+     "w": "to",
+     "t0": 766.74,
+     "t1": 766.82,
+     "key": "to"
+    },
+    {
+     "w": "hold",
+     "t0": 766.9,
+     "t1": 767.3,
+     "key": "hold"
+    },
+    {
+     "w": "only",
+     "t0": 767.38,
+     "t1": 767.78,
+     "key": "only"
+    },
+    {
+     "w": "what",
+     "t0": 767.9,
+     "t1": 768.02,
+     "key": "what"
+    },
+    {
+     "w": "that",
+     "t0": 768.14,
+     "t1": 768.26,
+     "key": "that"
+    },
+    {
+     "w": "clock",
+     "t0": 768.34,
+     "t1": 768.66,
+     "key": "clock"
+    },
+    {
+     "w": "allows.",
+     "t0": 768.74,
+     "t1": 769.62,
+     "key": "allows"
+    }
+   ]
+  }
+ ]
+}

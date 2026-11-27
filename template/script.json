@@ -1,0 +1,62 @@
+{
+ "title": "Working Title",
+ "tier": 5,
+ "paper": {
+  "title": "The paper's full title",
+  "authors": "A. Author, B. Author \\& C. Author",
+  "affiliations": "University One, Institute Two",
+  "id": "arXiv:0000.00000",
+  "date": "1 January 2026",
+  "credits": "illustrations: our own \\textperiodcentered\\ data and formulas: the paper, as credited on screen"
+ },
+ "credit": "Author, Author \\& Author, arXiv:0000.00000 (CC BY 4.0)",
+ "voice": {
+  "id": "qxTFXDYbGcR8GaHSjczg",
+  "name": "James",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.8
+  }
+ },
+ "wpm": 138,
+ "tail": 9.0,
+ "lint_allow": [
+  "wave",
+  "waves",
+  "field"
+ ],
+ "keep": [
+  "phrase that must stay on one caption line",
+  "Author Name"
+ ],
+ "music": {
+  "peak": "C2",
+  "sections": {
+   "A1": [
+    "a simple, warm opening motif on felt piano over a soft pad, unhurried",
+    "curious, inviting"
+   ]
+  }
+ },
+ "segments": [
+  {
+   "id": "A1",
+   "act": "open",
+   "text": "Open on the concrete thing: the real object, the real data or the real puzzle, in one long and patient sentence that a curious listener can follow."
+  },
+  {
+   "id": "A2",
+   "act": "open",
+   "text": "Introduce the team by name, for example the physicists at ETH Zürich and Cambridge, and say in plain words what they did, because the title card lands at the end of this line.",
+   "say": "Introduce the team by name, for example the physicists at E.T.H. Zürich and Cambridge, and say in plain words what they did, because the title card lands at the end of this line.",
+   "pause": 2.4
+  },
+  {
+   "id": "B1",
+   "act": "mechanism",
+   "text": "Build the smallest mechanism that explains the result, one idea per sentence, joined by because, so and which means."
+  }
+ ],
+ "_say": "A segment's optional 'say' is the same sentence spelled for the voice (names, acronyms); captions and the critic use 'text'."
+}

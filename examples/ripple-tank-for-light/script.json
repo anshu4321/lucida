@@ -1,0 +1,164 @@
+{
+ "title": "A Ripple Tank for Light",
+ "voice": {
+  "id": "qxTFXDYbGcR8GaHSjczg",
+  "name": "James",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.8
+  }
+ },
+ "wpm": 138,
+ "lint_allow": [
+  "field",
+  "fields",
+  "wave",
+  "waves",
+  "light",
+  "flake",
+  "pulse",
+  "pulses",
+  "crystal",
+  "camera",
+  "image",
+  "ripple",
+  "ripples",
+  "phase",
+  "green",
+  "greens",
+  "reference",
+  "simulation",
+  "cycle",
+  "cycles",
+  "frame",
+  "frames",
+  "microscope",
+  "pixel",
+  "crest",
+  "crests",
+  "laser",
+  "width",
+  "copy",
+  "copies"
+ ],
+ "segments": [
+  {
+   "id": "A1",
+   "act": "open",
+   "text": "In a school ripple tank you can watch water waves bend around an obstacle and overlap behind it, because they move slowly enough for the eye to follow every crest."
+  },
+  {
+   "id": "A2",
+   "act": "open",
+   "text": "Light is also a wave, but its electric field swings back and forth hundreds of trillions of times every second, which is far beyond the reach of any camera."
+  },
+  {
+   "id": "A3",
+   "act": "open",
+   "text": "Each pixel therefore adds up energy over countless cycles and reports the average of the field squared, which throws away both its sign and the timing of its crests."
+  },
+  {
+   "id": "A4",
+   "act": "open",
+   "text": "Even simulations of microscopes usually end with that same squaring, so the way an image forms is something we normally calculate rather than watch."
+  },
+  {
+   "id": "A5",
+   "act": "open",
+   "text": "Arjun Ashoka, Juhwan Lim, Akshay Rao and Dmitry Zimin, of the Cavendish Laboratory and ETH Zürich, have built a microscope that records the field itself, an all-optical ripple tank in their own words.",
+   "say": "Arjun Ashoka, Joo-hwan Lim, Akshay Rao and Dmitry Zimin, of the Cavendish Laboratory and E.T.H. Zurich, have built a microscope that records the field itself, an all-optical ripple tank in their own words.",
+   "pause": 2.4
+  },
+  {
+   "id": "B1",
+   "act": "method",
+   "text": "A camera cannot tell a crest from a trough, because a negative field, once squared, is exactly as bright as a positive one."
+  },
+  {
+   "id": "B2",
+   "act": "method",
+   "text": "Adding a strong reference wave changes this, since the brightness then gains a cross term, twice the product of the two fields, so a crest now brightens the pixel and a trough darkens it."
+  },
+  {
+   "id": "B3",
+   "act": "method",
+   "text": "Delaying the reference by a fraction of a cycle changes which part of the wave that term picks out, so frames taken at successive delays trace the oscillation of the field at every pixel."
+  },
+  {
+   "id": "B4",
+   "act": "method",
+   "text": "In the experiment, the reference comes from a strong copy of the same laser pulse, which meets the image inside a crystal only a few micrometres thick."
+  },
+  {
+   "id": "B5",
+   "act": "method",
+   "text": "Inside it, the strong pulse doubles its frequency into an even green glow, while the two copies together produce light of the same colour that carries the image, and these two waves interfere on the camera."
+  },
+  {
+   "id": "B6",
+   "act": "method",
+   "text": "Both copies come from one pulse, so the random drift of the crests in an ordinary laser affects them equally and cancels, which means that no special stabilisation is needed.",
+   "pause": 1.0
+  },
+  {
+   "id": "C1",
+   "act": "flake",
+   "text": "Their test object is a thick flake of molybdenum ditelluride, a layered material that absorbs and bends light at this wavelength, so an ordinary image shows it only as a dark shape."
+  },
+  {
+   "id": "C2",
+   "act": "flake",
+   "text": "Recorded as a field, the same flake becomes a moving pattern that swings from positive to negative within one cycle, weaker and later wherever the light has passed through it."
+  },
+  {
+   "id": "C3",
+   "act": "flake",
+   "text": "Splitting each pixel's recording into frequencies also yields its phase, which tells when the crests arrived, and a map of that timing outlines the flake's edges far more sharply than the ordinary image does.",
+   "pause": 1.0
+  },
+  {
+   "id": "D1",
+   "act": "ripples",
+   "text": "Filtering out the slowly varying part of each frame, which is mostly light that went straight through, leaves only the waves scattered sideways by the boundary of the flake."
+  },
+  {
+   "id": "D2",
+   "act": "ripples",
+   "text": "Ripples from different sides overlap into standing waves, whose crests turn into troughs half a cycle later while the pattern itself stays in place."
+  },
+  {
+   "id": "D3",
+   "act": "ripples",
+   "text": "The recording also shows these fine ripples building up later than the main pulse, because the scattered light must first cross the flake before it can interfere, and a standard simulation agrees.",
+   "pause": 1.0
+  },
+  {
+   "id": "E1",
+   "act": "surprise",
+   "text": "The surprise is the width of the pulse, which varies across the flake in the measurement but not in the simulation, where the refractive index is held fixed."
+  },
+  {
+   "id": "E2",
+   "act": "surprise",
+   "text": "Ordinary dispersion cannot account for that, because the flake is only micrometres in size and the pulse is spectrally narrow, which points instead to the way the material's electrons respond to the light."
+  },
+  {
+   "id": "E3",
+   "act": "surprise",
+   "text": "The authors suggest that the standing waves drive a polarisation in the flake that takes time to fade, though their present signal-to-noise cannot yet show whether the pulse loses spectrum or gains a chirp.",
+   "say": "The authors suggest that the standing waves drive a polarisation in the flake that takes time to fade, though their present signal to noise cannot yet show whether the pulse loses spectrum or gains a chirp.",
+   "pause": 1.0
+  },
+  {
+   "id": "F1",
+   "act": "close",
+   "text": "Rotating the crystal even selects which direction of oscillation is sampled, so two recordings combine into moving field lines that flow around the edge of the flake."
+  },
+  {
+   "id": "F2",
+   "act": "close",
+   "text": "By keeping the wave instead of its average, this ripple tank of light gives simulations a ground truth and opens a new way of looking at materials."
+  }
+ ]
+}

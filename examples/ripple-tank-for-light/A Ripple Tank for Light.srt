@@ -1,0 +1,334 @@
+1
+00:00:01,300 --> 00:00:04,600
+In a school ripple tank
+you can watch water waves
+
+2
+00:00:04,600 --> 00:00:09,020
+bend around an obstacle and overlap
+behind it, because they move
+
+3
+00:00:09,020 --> 00:00:12,370
+slowly enough for the eye
+to follow every crest.
+
+4
+00:00:13,160 --> 00:00:18,220
+Light is also a wave, but
+its electric field swings back and forth
+
+5
+00:00:18,220 --> 00:00:21,310
+hundreds of trillions
+of times every second,
+
+6
+00:00:21,660 --> 00:00:24,270
+which is far beyond
+the reach of any camera.
+
+7
+00:00:25,580 --> 00:00:30,200
+Each pixel therefore adds up
+energy over countless cycles
+
+8
+00:00:30,200 --> 00:00:33,300
+and reports the average
+of the field squared,
+
+9
+00:00:33,300 --> 00:00:37,530
+which throws away both its sign
+and the timing of its crests.
+
+10
+00:00:38,840 --> 00:00:43,670
+Even simulations of microscopes
+usually end with that same squaring,
+
+11
+00:00:44,160 --> 00:00:49,610
+so the way an image forms is something
+we normally calculate rather than watch.
+
+12
+00:00:51,000 --> 00:00:56,380
+Arjun Ashoka, Juhwan Lim,
+Akshay Rao and Dmitry Zimin,
+
+13
+00:00:56,380 --> 00:00:59,900
+of the Cavendish Laboratory
+and ETH Zürich,
+
+14
+00:00:59,900 --> 00:01:03,690
+have built a microscope
+that records the field itself,
+
+15
+00:01:04,120 --> 00:01:07,470
+an all-optical ripple tank
+in their own words.
+
+16
+00:01:11,100 --> 00:01:16,020
+A camera cannot tell a crest
+from a trough, because a negative field,
+
+17
+00:01:16,020 --> 00:01:19,890
+once squared, is exactly
+as bright as a positive one.
+
+18
+00:01:21,160 --> 00:01:24,300
+Adding a strong reference wave
+changes this,
+
+19
+00:01:24,300 --> 00:01:29,720
+since the brightness then gains a cross
+term, twice the product of the two fields,
+
+20
+00:01:29,720 --> 00:01:34,150
+so a crest now brightens the pixel
+and a trough darkens it.
+
+21
+00:01:35,480 --> 00:01:38,760
+Delaying the reference
+by a fraction of a cycle
+
+22
+00:01:38,760 --> 00:01:42,010
+changes which part of the wave
+that term picks out,
+
+23
+00:01:42,420 --> 00:01:45,420
+so frames taken at successive delays
+
+24
+00:01:45,420 --> 00:01:48,770
+trace the oscillation
+of the field at every pixel.
+
+25
+00:01:49,920 --> 00:01:51,340
+In the experiment,
+
+26
+00:01:51,340 --> 00:01:55,740
+the reference comes from a strong
+copy of the same laser pulse,
+
+27
+00:01:55,740 --> 00:02:00,570
+which meets the image inside a crystal
+only a few micrometres thick.
+
+28
+00:02:01,820 --> 00:02:07,510
+Inside it, the strong pulse doubles
+its frequency into an even green glow,
+
+29
+00:02:07,920 --> 00:02:09,820
+while the two copies together
+
+30
+00:02:09,820 --> 00:02:13,190
+produce light of the same
+colour that carries the image,
+
+31
+00:02:13,660 --> 00:02:16,610
+and these two waves
+interfere on the camera.
+
+32
+00:02:17,900 --> 00:02:20,620
+Both copies come from one pulse,
+
+33
+00:02:20,620 --> 00:02:24,280
+so the random drift of the crests
+in an ordinary laser
+
+34
+00:02:24,280 --> 00:02:26,920
+affects them equally and cancels,
+
+35
+00:02:26,920 --> 00:02:30,270
+which means that no special
+stabilisation is needed.
+
+36
+00:02:32,460 --> 00:02:37,300
+Their test object is a thick
+flake of molybdenum ditelluride,
+
+37
+00:02:37,300 --> 00:02:41,610
+a layered material that absorbs
+and bends light at this wavelength,
+
+38
+00:02:42,040 --> 00:02:45,950
+so an ordinary image shows
+it only as a dark shape.
+
+39
+00:02:46,720 --> 00:02:51,260
+Recorded as a field, the same
+flake becomes a moving pattern
+
+40
+00:02:51,260 --> 00:02:55,380
+that swings from positive
+to negative within one cycle,
+
+41
+00:02:55,380 --> 00:02:59,010
+weaker and later wherever
+the light has passed through it.
+
+42
+00:03:00,270 --> 00:03:05,620
+Splitting each pixel's recording into
+frequencies also yields its phase,
+
+43
+00:03:05,620 --> 00:03:09,880
+which tells when the crests arrived,
+and a map of that timing
+
+44
+00:03:09,880 --> 00:03:14,730
+outlines the flake's edges far more
+sharply than the ordinary image does.
+
+45
+00:03:17,020 --> 00:03:20,600
+Filtering out the slowly
+varying part of each frame,
+
+46
+00:03:20,600 --> 00:03:23,130
+which is mostly light
+that went straight through,
+
+47
+00:03:23,560 --> 00:03:27,890
+leaves only the waves scattered
+sideways by the boundary of the flake.
+
+48
+00:03:29,100 --> 00:03:33,240
+Ripples from different sides
+overlap into standing waves,
+
+49
+00:03:33,240 --> 00:03:36,920
+whose crests turn into
+troughs half a cycle later
+
+50
+00:03:36,920 --> 00:03:39,550
+while the pattern itself stays in place.
+
+51
+00:03:40,880 --> 00:03:43,780
+The recording also
+shows these fine ripples
+
+52
+00:03:43,780 --> 00:03:46,260
+building up later than the main pulse,
+
+53
+00:03:46,260 --> 00:03:51,000
+because the scattered light must first
+cross the flake before it can interfere,
+
+54
+00:03:51,000 --> 00:03:53,310
+and a standard simulation agrees.
+
+55
+00:03:55,560 --> 00:03:58,380
+The surprise is the width of the pulse,
+
+56
+00:03:58,380 --> 00:04:01,180
+which varies across the flake
+in the measurement
+
+57
+00:04:01,180 --> 00:04:05,870
+but not in the simulation,
+where the refractive index is held fixed.
+
+58
+00:04:07,100 --> 00:04:11,660
+Ordinary dispersion cannot account
+for that, because the flake is only
+
+59
+00:04:11,660 --> 00:04:15,730
+micrometres in size and the pulse
+is spectrally narrow,
+
+60
+00:04:16,100 --> 00:04:21,050
+which points instead to the way the
+material's electrons respond to the light.
+
+61
+00:04:22,220 --> 00:04:27,260
+The authors suggest that the standing
+waves drive a polarisation in the flake
+
+62
+00:04:27,260 --> 00:04:31,580
+that takes time to fade,
+though their present signal-to-noise
+
+63
+00:04:31,580 --> 00:04:36,190
+cannot yet show whether the pulse
+loses spectrum or gains a chirp.
+
+64
+00:04:38,580 --> 00:04:43,470
+Rotating the crystal even selects
+which direction of oscillation is sampled,
+
+65
+00:04:43,860 --> 00:04:47,620
+so two recordings combine
+into moving field lines
+
+66
+00:04:47,620 --> 00:04:49,970
+that flow around the edge of the flake.
+
+67
+00:04:51,180 --> 00:04:54,420
+By keeping the wave
+instead of its average,
+
+68
+00:04:54,420 --> 00:04:58,680
+this ripple tank of light gives
+simulations a ground truth
+
+69
+00:04:58,680 --> 00:05:01,890
+and opens a new way
+of looking at materials.

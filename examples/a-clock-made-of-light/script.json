@@ -1,0 +1,520 @@
+{
+ "title": "A Clock Made of Light",
+ "credit": "Venkatesa Chandrasekaran, arXiv:2611.34924 (2026)",
+ "voice": {
+  "id": "qxTFXDYbGcR8GaHSjczg",
+  "name": "James",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.55,
+   "similarity_boost": 0.8
+  }
+ },
+ "wpm": 138,
+ "tail": 10.0,
+ "lint_allow": [
+  "allowance",
+  "amplitude",
+  "amplitudes",
+  "area",
+  "arrangement",
+  "arrangements",
+  "arrow",
+  "arrows",
+  "black",
+  "cap",
+  "caps",
+  "chance",
+  "clock",
+  "cone",
+  "cones",
+  "corrections",
+  "count",
+  "diamond",
+  "diamonds",
+  "distortion",
+  "entropy",
+  "equations",
+  "event",
+  "flash",
+  "geometry",
+  "graviton",
+  "gravitons",
+  "gravity",
+  "hole",
+  "infinity",
+  "light",
+  "limit",
+  "list",
+  "lists",
+  "paper",
+  "pattern",
+  "patterns",
+  "possibilities",
+  "quantum",
+  "ray",
+  "rays",
+  "reading",
+  "readings",
+  "region",
+  "rim",
+  "ring",
+  "rings",
+  "round",
+  "size",
+  "space",
+  "spacetime",
+  "state",
+  "states",
+  "steps",
+  "strength",
+  "sum",
+  "sums",
+  "surface",
+  "term",
+  "theory",
+  "tick",
+  "ticks",
+  "time",
+  "turned",
+  "wall",
+  "wave",
+  "wavelength",
+  "wavelengths",
+  "waves"
+ ],
+ "keep": [
+  "Venkatesa Chandrasekaran",
+  "causal diamond",
+  "Goroff and Sagnotti",
+  "Bekenstein and Hawking",
+  "Ashoke Sen",
+  "GPT-6 Astra",
+  "light cones",
+  "peer review",
+  "gravitational waves",
+  "black hole",
+  "tip to tail"
+ ],
+ "segments": [
+  {
+   "id": "A1",
+   "act": "open",
+   "text": "When a lamp flashes in the dark, its light spreads outward in every direction at the same speed, like a ripple crossing a pond."
+  },
+  {
+   "id": "A2",
+   "act": "open",
+   "text": "If we stack those snapshots with time running upward, the spreading ring traces out a cone in spacetime, and since nothing outruns light, nothing that happens at the flash can get outside it."
+  },
+  {
+   "id": "A3",
+   "act": "open",
+   "text": "Einstein's theory of gravity is about these cones, because near a heavy body they lean inward, and an object released from rest falls the way they lean, toward that body."
+  },
+  {
+   "id": "A4",
+   "act": "open",
+   "text": "Quantum theory, which governs everything else in nature, allows a thing to be in many arrangements at once."
+  },
+  {
+   "id": "A5",
+   "act": "open",
+   "text": "Physicists expect the inside of a black hole and the beginning of the universe to require the same of the cones, and after most of a century no agreed theory allows it."
+  },
+  {
+   "id": "A6",
+   "act": "open",
+   "text": "A physicist at Stanford, Venkatesa Chandrasekaran, has now posted a proposal for such a theory, built from light cones, and this film explains what it claims and how its argument runs.",
+   "pause": 2.4
+  },
+  {
+   "id": "B1",
+   "act": "problem",
+   "text": "In quantum theory, every way that something could happen is given a small arrow, and to find the chance of an outcome we lay those arrows tip to tail."
+  },
+  {
+   "id": "B2",
+   "act": "problem",
+   "text": "When the arrows point every which way they cancel, and the outcome almost never occurs, whereas when they line up the total is long and the outcome is likely."
+  },
+  {
+   "id": "B3",
+   "act": "problem",
+   "text": "For a particle the different ways are paths across a fixed grid, but for gravity they are different patterns of cones, so the grid itself comes in many versions."
+  },
+  {
+   "id": "B4",
+   "act": "problem",
+   "text": "That makes it hard even to say where something happens, unless we can point to a landmark that is itself part of the pattern."
+  },
+  {
+   "id": "B5",
+   "act": "problem",
+   "text": "The deeper trouble appears when physicists calculate the chance that two gravitational waves, which are ripples in the pattern of cones, bounce off each other."
+  },
+  {
+   "id": "B6",
+   "act": "problem",
+   "text": "There are far too many arrows to add directly, so the standard method treats gravity as weak and adds them in rounds, each round a further correction to the last."
+  },
+  {
+   "id": "B7",
+   "act": "problem",
+   "text": "Goroff and Sagnotti found in the nineteen eighties that the second round of corrections comes out infinite, in a way that the theory has no means to repair.",
+   "pause": 1.0,
+   "say": "Gorroff and Sanyotti found in the nineteen eighties that the second round of corrections comes out infinite, in a way that the theory has no means to repair."
+  },
+  {
+   "id": "C1",
+   "act": "diamond",
+   "text": "The new proposal does not try to describe all of space at one moment, and it takes instead a single region whose walls are made of light."
+  },
+  {
+   "id": "C2",
+   "act": "diamond",
+   "text": "Pick one event, and a later event directly above it in time, and follow the light spreading out from the first and the light closing in on the second."
+  },
+  {
+   "id": "C3",
+   "act": "diamond",
+   "text": "The two cones meet along a rim, and the region between them, which holds everything the first event can affect that can still affect the second, is called a causal diamond."
+  },
+  {
+   "id": "C4",
+   "act": "diamond",
+   "text": "Our drawing leaves out one dimension of space, so the rim, drawn here as a ring, is really a sphere, and it supplies the landmark that was missing."
+  },
+  {
+   "id": "C5",
+   "act": "diamond",
+   "text": "The diamond also carries a kind of clock, which will later measure how much the region can hold, and it is read along a single ray of light climbing the lower wall."
+  },
+  {
+   "id": "C6",
+   "act": "diamond",
+   "text": "A ray of light can be marked with evenly spaced ticks, much as a ruler marks a straight line, with the spacing fixed by the geometry at the point where the ray begins."
+  },
+  {
+   "id": "C7",
+   "act": "diamond",
+   "text": "The number of ticks it takes to reach the rim is the reading of the clock.",
+   "pause": 1.0
+  },
+  {
+   "id": "D1",
+   "act": "waves",
+   "text": "Now recall the ripples in the pattern of cones, the gravitational waves, each of which stretches space in one direction while squeezing it in the other."
+  },
+  {
+   "id": "D2",
+   "act": "waves",
+   "text": "On a wall of light, such a wave shows up in the rings of rays that make up the wall, each ring being pulled into an oval and back again as the light climbs."
+  },
+  {
+   "id": "D3",
+   "act": "waves",
+   "text": "Einstein's equations then settle how fast the cone opens, and their rule is that any such stretching, whichever way it runs, makes the rays lean slightly toward one another."
+  },
+  {
+   "id": "D4",
+   "act": "waves",
+   "text": "A cone that carries gravitational waves therefore widens less with every tick, and its rays need more ticks to reach a rim of the same size."
+  },
+  {
+   "id": "D5",
+   "act": "waves",
+   "text": "Waves can make the clock read later, and they can never make it read earlier, which is the fact behind the paper's central result.",
+   "pause": 1.0
+  },
+  {
+   "id": "E1",
+   "act": "quantum",
+   "text": "In the quantum version of this picture, the waves on a wall come in whole units called gravitons, and the wall no longer has one definite pattern of them."
+  },
+  {
+   "id": "E2",
+   "act": "quantum",
+   "text": "Suppose the lower wall of a diamond starts with one pattern, and we ask how likely it is that the upper wall ends with another."
+  },
+  {
+   "id": "E3",
+   "act": "quantum",
+   "text": "As before, every way of getting from the first to the second contributes an arrow, and the longer the total, the greater the chance."
+  },
+  {
+   "id": "E4",
+   "act": "quantum",
+   "text": "Different patterns give different clock readings, so a single diamond can hold many readings at once."
+  },
+  {
+   "id": "E5",
+   "act": "quantum",
+   "text": "To cover a larger region, the paper slices off the tips of its diamonds and joins them cap to cap, requiring the pattern on each shared cap to look the same from both sides."
+  },
+  {
+   "id": "E6",
+   "act": "quantum",
+   "text": "Every pattern that the shared cap could carry is one way of getting from the start of the lower diamond to the end of the upper one, so each gives one more arrow for the chain."
+  },
+  {
+   "id": "E7",
+   "act": "quantum",
+   "text": "Repeating such joins, cap to cap in time and rim to rim in space, lets the same recipe cover as large a stretch of spacetime as we wish."
+  },
+  {
+   "id": "E8",
+   "act": "quantum",
+   "text": "A central claim of the paper is that the chain at each join stays under a fixed ceiling, however many patterns are included and however fine their ripples, because the chances of all outcomes always add up to one.",
+   "pause": 1.0
+  },
+  {
+   "id": "F1",
+   "act": "check",
+   "text": "If these sums are finite, we should ask how an infinity could ever arise, and the paper illustrates one way with an example small enough to follow."
+  },
+  {
+   "id": "F2",
+   "act": "check",
+   "text": "On a single cone, a pair of gravitons appears at one point on the wall and disappears at a later one, and we want the total arrow for that happening."
+  },
+  {
+   "id": "F3",
+   "act": "check",
+   "text": "The pair can have any wavelength, so there is one arrow to add for each, all the way down to the very shortest."
+  },
+  {
+   "id": "F4",
+   "act": "check",
+   "text": "Each arrow is shorter than the one before and is turned by one more step of the same angle, an angle that the author sets in proportion to the strength of gravity."
+  },
+  {
+   "id": "F5",
+   "act": "check",
+   "text": "Laid tip to tail, the arrows shrink quickly enough to curl into a spiral that closes on a single point, so the total is finite, and the paper gives its exact value."
+  },
+  {
+   "id": "F6",
+   "act": "check",
+   "text": "The standard method works in a different order, because it begins by treating gravity as weak, which here means treating every arrow as if it had hardly turned."
+  },
+  {
+   "id": "F7",
+   "act": "check",
+   "text": "It straightens each arrow, puts the turning back as a series of corrections, and only then adds over all the wavelengths."
+  },
+  {
+   "id": "F8",
+   "act": "check",
+   "text": "Shorter wavelengths have turned further and need bigger corrections, so the first corrections shrink only slowly and all point the same way. However tall their pile has grown, the next stretch of pieces adds at least another half, so it never stops growing."
+  },
+  {
+   "id": "F9",
+   "act": "check",
+   "text": "In this example, then, the infinity comes from the order of the steps, because straightening assumes that the arrows have barely turned, and for short enough wavelengths they have turned a long way."
+  },
+  {
+   "id": "F10",
+   "act": "check",
+   "text": "This leaves the infinity that Goroff and Sagnotti found untouched, since the paper has not redone their calculation, although it shows in one small case how such a result can come from the method.",
+   "pause": 1.0,
+   "say": "This leaves the infinity that Gorroff and Sanyotti found untouched, since the paper has not redone their calculation, although it shows in one small case how such a result can come from the method."
+  },
+  {
+   "id": "G1",
+   "act": "finite",
+   "text": "The clock now becomes a tool for counting, because the paper specifies the size of a diamond by a limit that its reading may not exceed."
+  },
+  {
+   "id": "G2",
+   "act": "finite",
+   "text": "A bigger rim means a longer wall and a later reading, so the limit caps the size of the diamond, and whatever is left over is an allowance for waves."
+  },
+  {
+   "id": "G3",
+   "act": "finite",
+   "text": "Every graviton on the wall spends part of that allowance, because waves only push the reading later, and fine ripples spend more of it than gentle ones."
+  },
+  {
+   "id": "G4",
+   "act": "finite",
+   "text": "Only so many kinds of graviton are cheap enough to fit, and only so many of each, so the possible arrangements can be listed one by one, each being one distinct state of the diamond."
+  },
+  {
+   "id": "G5",
+   "act": "finite",
+   "text": "This is only a sketch, and the paper's own argument takes a different route, yet its conclusion is that a large diamond has a finite number of distinct states."
+  },
+  {
+   "id": "G6",
+   "act": "finite",
+   "text": "The author contrasts this with a simpler model universe that has a single dimension of space, where gravitational waves do not exist and the matter inside a region leaves its clock unchanged."
+  },
+  {
+   "id": "G7",
+   "act": "finite",
+   "text": "There, matter can be arranged in endlessly many ways under the same limit, so the count of states never ends."
+  },
+  {
+   "id": "G8",
+   "act": "finite",
+   "text": "The paper concludes that the tie between gravitational waves and the clock is what keeps the count finite in four dimensions.",
+   "pause": 1.0
+  },
+  {
+   "id": "H1",
+   "act": "blackhole",
+   "text": "A finite count of states can be compared with black holes, which Bekenstein and Hawking showed to have an entropy, a measure of how many hidden arrangements they could be in."
+  },
+  {
+   "id": "H2",
+   "act": "blackhole",
+   "text": "Their formula sets it equal to one quarter of the area of the black hole's surface, counted in a unit built from the constants of nature."
+  },
+  {
+   "id": "H3",
+   "act": "blackhole",
+   "text": "The paper places the rim of a diamond on that surface, where light trying to escape hangs in place, and sums over the states of the diamond."
+  },
+  {
+   "id": "H4",
+   "act": "blackhole",
+   "text": "Each state enters with a weight set by the area of the rim, and the main part of the answer is that same area divided by four, as Bekenstein and Hawking found."
+  },
+  {
+   "id": "H5",
+   "act": "blackhole",
+   "text": "The answer also carries a small correction containing one specific fraction, which, counted under matching conditions, equals the one Ashoke Sen calculated years earlier by a different route."
+  },
+  {
+   "id": "H6",
+   "act": "blackhole",
+   "pause": 1.0,
+   "text": "Agreement of that kind cannot prove the proposal, although, if the calculation holds up, it shows the framework reproducing results that physicists already trust."
+  },
+  {
+   "id": "I1",
+   "act": "close",
+   "text": "A theory of quantum gravity must also give back the world we know, and when the patterns held at once differ only slightly, so that neighbouring diamonds agree, the paper recovers Einstein's equations."
+  },
+  {
+   "id": "I2",
+   "act": "close",
+   "text": "How far to trust all this is a separate question, because the paper is only days old and has not yet been through peer review or independent checking by other physicists."
+  },
+  {
+   "id": "I3",
+   "act": "close",
+   "text": "It describes gravity with no matter in it, it offers some key steps as strong evidence that falls short of proof, and it makes no prediction that an experiment could test today."
+  },
+  {
+   "id": "I4",
+   "act": "close",
+   "text": "The author also writes that several of its calculations and proofs were developed over many months in collaboration with an artificial intelligence, a model called GPT-6 Astra, with computing time provided by OpenAI.",
+   "say": "The author also writes that several of its calculations and proofs were developed over many months in collaboration with an artificial intelligence, a model called G P T six Astra, with computing time provided by Open A I."
+  },
+  {
+   "id": "I5",
+   "act": "close",
+   "text": "Whatever the verdict, the proposal describes a spacetime assembled from regions bounded by light, each with its own clock, and each able to hold only what that clock allows."
+  }
+ ],
+ "music": {
+  "global": [
+   "cinematic modern ambient score for a long-form science film about light, time and the structure of spacetime",
+   "deep warm analog synth pads, slow evolving glassy textures, sparse piano notes with long reverb, soft pulsing arpeggios like light travelling, soft sustained low strings",
+   "luminous, awe-filled, focused and intelligent, never sentimental",
+   "around 68 bpm",
+   "spacious and uncluttered so a narrator can speak clearly over it",
+   "instrumental, continuous, high production value"
+  ],
+  "negative": [
+   "vocals",
+   "lyrics",
+   "singing",
+   "spoken word",
+   "choir",
+   "drums",
+   "heavy percussion",
+   "epic trailer hits",
+   "distortion",
+   "lo-fi hip hop beat",
+   "dubstep",
+   "aggressive",
+   "brass fanfare",
+   "glitch",
+   "harsh synth leads",
+   "long silence",
+   "breakdown",
+   "cheesy",
+   "sentimental",
+   "music box",
+   "ukulele",
+   "whimsical",
+   "children's music"
+  ],
+  "peak": "G5",
+  "sections": {
+   "A1": [
+    "a dark, spacious opening: one soft bell-like pulse like a flash of light in darkness, then a low warm drone and distant piano notes with long reverb",
+    "hushed, expectant"
+   ],
+   "B1": [
+    "a clean, gently pulsing synth arpeggio over warm pads, methodical and curious",
+    "curious, focused"
+   ],
+   "B5": [
+    "the harmony darkens: a low uneasy drone under the arpeggio, unresolved",
+    "uneasy, searching, still calm"
+   ],
+   "C1": [
+    "open and luminous: glassy bell tones rising one by one over a warm pad, the feeling of a structure being built out of light",
+    "clear, hopeful"
+   ],
+   "D1": [
+    "slowly undulating pads that swell and recede like waves, with a soft ticking pulse",
+    "patient, attentive"
+   ],
+   "E1": [
+    "shimmering layered arpeggios slightly out of phase with one another over soft pads",
+    "uncertain but graceful"
+   ],
+   "F1": [
+    "a steady soft pulse with plucked synth patterns that turn and return, like a spiral closing",
+    "inquisitive, precise"
+   ],
+   "G1": [
+    "a slow build: deep pulse, evolving pads and a rising arpeggio, the sense of something large coming into view",
+    "building wonder"
+   ],
+   "G5": [
+    "the emotional peak: a wide cinematic swell of strings and synth pads, restrained and luminous, a hidden order revealed",
+    "awe, revelation"
+   ],
+   "H1": [
+    "vast and dark: a deep sub drone with high shimmering textures, slow and weightless",
+    "awed, weightless"
+   ],
+   "I1": [
+    "calm clarity: the opening motif returns on piano over warm pads",
+    "clear, settled"
+   ],
+   "I2": [
+    "sober and restrained: sparse piano notes over a held low pad",
+    "honest, careful"
+   ],
+   "A6": [
+    "the main piano motif stated warmly over swelling pads, for the title card",
+    "warm, inviting, luminous"
+   ],
+   "I5": [
+    "the opening bell pulse and piano motif return, full and warm with soft strings",
+    "resolving to a final chord that rings out and fades slowly"
+   ],
+   "H5": [
+    "warm resolution as two results agree: strings swell gently and settle",
+    "quiet satisfaction"
+   ]
+  }
+ }
+}

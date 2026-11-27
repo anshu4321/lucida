@@ -1,0 +1,616 @@
+{
+ "duration": 779.62,
+ "out": "audio",
+ "level_lufs": -19,
+ "global": [
+  "cinematic modern ambient score for a long-form science film about light, time and the structure of spacetime",
+  "deep warm analog synth pads, slow evolving glassy textures, sparse piano notes with long reverb, soft pulsing arpeggios like light travelling, soft sustained low strings",
+  "luminous, awe-filled, focused and intelligent, never sentimental",
+  "around 68 bpm",
+  "spacious and uncluttered so a narrator can speak clearly over it",
+  "instrumental, continuous, high production value"
+ ],
+ "negative": [
+  "vocals",
+  "lyrics",
+  "singing",
+  "spoken word",
+  "choir",
+  "drums",
+  "heavy percussion",
+  "epic trailer hits",
+  "distortion",
+  "lo-fi hip hop beat",
+  "dubstep",
+  "aggressive",
+  "brass fanfare",
+  "glitch",
+  "harsh synth leads",
+  "long silence",
+  "breakdown",
+  "cheesy",
+  "sentimental",
+  "music box",
+  "ukulele",
+  "whimsical",
+  "children's music"
+ ],
+ "cues": [
+  {
+   "id": "m1_open",
+   "t0": 0.0,
+   "fade_in": 0.02,
+   "fade_out": 5.0,
+   "sections": [
+    {
+     "name": "A1",
+     "until": 10.64,
+     "styles": [
+      "a dark, spacious opening: one soft bell-like pulse like a flash of light in darkness, then a low warm drone and distant piano notes with long reverb",
+      "hushed, expectant"
+     ]
+    },
+    {
+     "name": "A2",
+     "until": 25.5,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery"
+     ]
+    },
+    {
+     "name": "A3",
+     "until": 39.16,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "A4",
+     "until": 47.46,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "A5",
+     "until": 60.88,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "A6",
+     "until": 100.3,
+     "styles": [
+      "the main piano motif stated warmly over swelling pads, for the title card",
+      "warm, inviting, luminous",
+      "keeps playing at full presence to the very end, no ending, no fade out"
+     ]
+    }
+   ],
+   "crossfade": 5.0
+  },
+  {
+   "id": "m2_problem",
+   "t0": 75.6,
+   "fade_in": 4.0,
+   "fade_out": 5.0,
+   "sections": [
+    {
+     "name": "B1",
+     "until": 90.2,
+     "styles": [
+      "a clean, gently pulsing synth arpeggio over warm pads, methodical and curious",
+      "curious, focused",
+      "begins immediately in full flow at full presence, no intro, no fade in"
+     ]
+    },
+    {
+     "name": "B2",
+     "until": 103.54,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "B3",
+     "until": 116.48,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "B4",
+     "until": 125.98,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "B5",
+     "until": 137.64,
+     "styles": [
+      "the harmony darkens: a low uneasy drone under the arpeggio, unresolved",
+      "uneasy, searching, still calm"
+     ]
+    },
+    {
+     "name": "B6",
+     "until": 150.26,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "B7",
+     "until": 184.84,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm",
+      "keeps playing at full presence to the very end, no ending, no fade out"
+     ]
+    }
+   ],
+   "crossfade": 5.0,
+   "head": 4.14
+  },
+  {
+   "id": "m3_diamond_waves",
+   "t0": 160.14,
+   "fade_in": 4.0,
+   "fade_out": 5.0,
+   "sections": [
+    {
+     "name": "C1",
+     "until": 173.94,
+     "styles": [
+      "open and luminous: glassy bell tones rising one by one over a warm pad, the feeling of a structure being built out of light",
+      "clear, hopeful",
+      "begins immediately in full flow at full presence, no intro, no fade in"
+     ]
+    },
+    {
+     "name": "C2",
+     "until": 185.12,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "C3",
+     "until": 197.5,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "C4",
+     "until": 209.88,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery"
+     ]
+    },
+    {
+     "name": "C5",
+     "until": 222.42,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "C6",
+     "until": 235.36,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "C7",
+     "until": 242.42,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "D1",
+     "until": 254.32,
+     "styles": [
+      "slowly undulating pads that swell and recede like waves, with a soft ticking pulse",
+      "patient, attentive"
+     ]
+    },
+    {
+     "name": "D2",
+     "until": 266.62,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "D3",
+     "until": 280.12,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "D4",
+     "until": 291.3,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "D5",
+     "until": 323.96,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery",
+      "keeps playing at full presence to the very end, no ending, no fade out"
+     ]
+    }
+   ],
+   "crossfade": 5.0,
+   "head": 7.86
+  },
+  {
+   "id": "m4_quantum",
+   "t0": 299.26,
+   "fade_in": 4.0,
+   "fade_out": 5.0,
+   "sections": [
+    {
+     "name": "E1",
+     "until": 313.54,
+     "styles": [
+      "shimmering layered arpeggios slightly out of phase with one another over soft pads",
+      "uncertain but graceful",
+      "begins immediately in full flow at full presence, no intro, no fade in"
+     ]
+    },
+    {
+     "name": "E2",
+     "until": 323.52,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "E3",
+     "until": 333.66,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery"
+     ]
+    },
+    {
+     "name": "E4",
+     "until": 341.72,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "E5",
+     "until": 355.14,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "E6",
+     "until": 367.84,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "E7",
+     "until": 380.22,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery"
+     ]
+    },
+    {
+     "name": "E8",
+     "until": 419.76,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light",
+      "keeps playing at full presence to the very end, no ending, no fade out"
+     ]
+    }
+   ],
+   "crossfade": 5.0,
+   "head": 9.42
+  },
+  {
+   "id": "m5_check",
+   "t0": 395.06,
+   "fade_in": 4.0,
+   "fade_out": 8.0,
+   "sections": [
+    {
+     "name": "F1",
+     "until": 409.26,
+     "styles": [
+      "a steady soft pulse with plucked synth patterns that turn and return, like a spiral closing",
+      "inquisitive, precise",
+      "begins immediately in full flow at full presence, no intro, no fade in"
+     ]
+    },
+    {
+     "name": "F2",
+     "until": 421.08,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery"
+     ]
+    },
+    {
+     "name": "F3",
+     "until": 429.86,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "F4",
+     "until": 442.16,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "F5",
+     "until": 455.82,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "F6",
+     "until": 467.4,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery"
+     ]
+    },
+    {
+     "name": "F7",
+     "until": 477.22,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "F8",
+     "until": 496.0,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "F9",
+     "until": 509.74,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "F10",
+     "until": 547.52,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery",
+      "keeps playing at full presence to the very end, no ending, no fade out"
+     ]
+    }
+   ],
+   "crossfade": 11.0,
+   "head": 6.53
+  },
+  {
+   "id": "m6_finite",
+   "t0": 522.82,
+   "fade_in": 4.0,
+   "fade_out": 8.0,
+   "sections": [
+    {
+     "name": "G1",
+     "until": 536.06,
+     "styles": [
+      "a slow build: deep pulse, evolving pads and a rising arpeggio, the sense of something large coming into view",
+      "building wonder",
+      "begins immediately in full flow at full presence, no intro, no fade in"
+     ]
+    },
+    {
+     "name": "G2",
+     "until": 547.48,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "G3",
+     "until": 558.58,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "G4",
+     "until": 572.88,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "G5",
+     "until": 585.02,
+     "styles": [
+      "the emotional peak: a wide cinematic swell of strings and synth pads, restrained and luminous, a hidden order revealed",
+      "awe, revelation"
+     ]
+    },
+    {
+     "name": "G6",
+     "until": 599.88,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "G7",
+     "until": 609.54,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "G8",
+     "until": 642.28,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical",
+      "keeps playing at full presence to the very end, no ending, no fade out"
+     ]
+    }
+   ],
+   "crossfade": 11.0,
+   "head": 9.07
+  },
+  {
+   "id": "m7_blackhole_close",
+   "t0": 617.58,
+   "fade_in": 4.0,
+   "fade_out": 3.0,
+   "sections": [
+    {
+     "name": "H1",
+     "until": 632.58,
+     "styles": [
+      "vast and dark: a deep sub drone with high shimmering textures, slow and weightless",
+      "awed, weightless",
+      "begins immediately in full flow at full presence, no intro, no fade in"
+     ]
+    },
+    {
+     "name": "H2",
+     "until": 642.88,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "H3",
+     "until": 654.38,
+     "styles": [
+      "steady, clear piano arpeggios over a soft pad",
+      "attentive, methodical"
+     ]
+    },
+    {
+     "name": "H4",
+     "until": 667.56,
+     "styles": [
+      "two soft melodic lines that meet and move together",
+      "clarity, gentle discovery"
+     ]
+    },
+    {
+     "name": "H5",
+     "until": 682.66,
+     "styles": [
+      "warm resolution as two results agree: strings swell gently and settle",
+      "quiet satisfaction"
+     ]
+    },
+    {
+     "name": "H6",
+     "until": 696.28,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "I1",
+     "until": 711.54,
+     "styles": [
+      "calm clarity: the opening motif returns on piano over warm pads",
+      "clear, settled"
+     ]
+    },
+    {
+     "name": "I2",
+     "until": 724.4,
+     "styles": [
+      "sober and restrained: sparse piano notes over a held low pad",
+      "honest, careful"
+     ]
+    },
+    {
+     "name": "I3",
+     "until": 737.9,
+     "styles": [
+      "light celesta figures over warm pads",
+      "inquisitive, light"
+     ]
+    },
+    {
+     "name": "I4",
+     "until": 755.64,
+     "styles": [
+      "sparse, thoughtful felt piano over a low pad",
+      "considered, calm"
+     ]
+    },
+    {
+     "name": "I5",
+     "until": 787.62,
+     "styles": [
+      "the opening bell pulse and piano motif return, full and warm with soft strings",
+      "resolving to a final chord that rings out and fades slowly"
+     ]
+    }
+   ],
+   "head": 6.58
+  }
+ ]
+}

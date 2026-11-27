@@ -1,0 +1,3 @@
+# Optional extras
+anthropic>=1.0         # reader/read_paper.py: the paper-reader without Claude Code (needs ANTHROPIC_API_KEY)
+mlx-whisper>=0.4       # local Whisper ASR on Apple Silicon (ASR=whisper ./assemble.sh); the default ASR is ElevenLabs Scribe

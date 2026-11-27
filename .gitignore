@@ -1,0 +1,32 @@
+# secrets: never commit
+.elevenlabs_key
+*.key
+.env
+.env.*
+
+# environments and caches
+.venv
+**/.venv
+__pycache__/
+*.pyc
+.DS_Store
+
+# your films (only the folder is tracked) and generated media
+films/*
+!films/.gitkeep
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.npz
+examples/*/sources/
+examples/*/build/
+examples/*/media/
+examples/*/audio/
+examples/*/voice/
+examples/*/captions/
+examples/*/critic/frames/
+examples/*/critic/sync*/
+examples/*/critic/*.jpg
+examples/*/critic/*.wav

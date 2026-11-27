@@ -1,0 +1,101 @@
+{
+ "_doc": "The three film lengths Lucida makes, and the budget of each. The paper-reader picks a tier from the concept ladder it builds (tools/tiers.py checks the choice); every later step (script length, acts, music, QA) reads its budget from here. Calibrated on our finished films (see docs/how-it-works.md): the narrator (ElevenLabs 'James', Eleven v4) averages about 130 words per minute of finished film, pauses and end card included.",
+ "seconds_per_rung": 40,
+ "overhead_seconds": 60,
+ "words_per_minute_of_film": 130,
+ "tiers": {
+  "5": {
+   "label": "5 minutes",
+   "for": "one result or one method that a curious viewer can reach in a few steps (an instrument, a measurement, a single clever idea)",
+   "rungs_max": 6,
+   "runtime_s": [
+    300,
+    340
+   ],
+   "words": [
+    620,
+    680
+   ],
+   "lines": [
+    20,
+    25
+   ],
+   "acts": [
+    5,
+    7
+   ],
+   "music_cues": [
+    3,
+    4
+   ],
+   "tts_characters": 4000,
+   "critic_every_s": 3,
+   "sync_reviewers": 1,
+   "comprehension_gate_rounds_min": 1,
+   "referee_passes_min": 1,
+   "builders": "one per act, in parallel (forks are fine while the main context is small)"
+  },
+  "10": {
+   "label": "10 minutes",
+   "for": "a paper whose result needs two or three linked ideas, each with its own prerequisite (a new algorithm on an existing theory, a model plus its experimental test)",
+   "rungs_max": 13,
+   "runtime_s": [
+    540,
+    640
+   ],
+   "words": [
+    1200,
+    1350
+   ],
+   "lines": [
+    40,
+    46
+   ],
+   "acts": [
+    7,
+    9
+   ],
+   "music_cues": [
+    5,
+    6
+   ],
+   "tts_characters": 7500,
+   "critic_every_s": 5,
+   "sync_reviewers": 2,
+   "comprehension_gate_rounds_min": 2,
+   "referee_passes_min": 2,
+   "builders": "one fresh act-builder agent per act, in parallel, with the written brief"
+  },
+  "15": {
+   "label": "15 minutes",
+   "for": "a new framework or theory: several interlocking ideas, a long prerequisite ladder, a result that only lands once the whole structure is in place",
+   "rungs_max": 20,
+   "runtime_s": [
+    780,
+    900
+   ],
+   "words": [
+    1750,
+    1950
+   ],
+   "lines": [
+    60,
+    68
+   ],
+   "acts": [
+    9,
+    12
+   ],
+   "music_cues": [
+    6,
+    8
+   ],
+   "tts_characters": 11000,
+   "critic_every_s": 6,
+   "sync_reviewers": 3,
+   "comprehension_gate_rounds_min": 3,
+   "referee_passes_min": 3,
+   "builders": "one fresh act-builder agent per act, in parallel, with the written brief"
+  }
+ }
+}

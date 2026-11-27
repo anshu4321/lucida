@@ -1,0 +1,4236 @@
+{
+ "duration": 311.14,
+ "voice": "James",
+ "lines": [
+  {
+   "id": "A1",
+   "act": "open",
+   "start": 1.2,
+   "speech": [
+    1.2,
+    12.32
+   ],
+   "text": "In a school ripple tank you can watch water waves bend around an obstacle and overlap behind it, because they move slowly enough for the eye to follow every crest.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 1.2,
+     "t1": 1.36,
+     "key": "in"
+    },
+    {
+     "w": "a",
+     "t0": 1.4,
+     "t1": 1.44,
+     "key": "a"
+    },
+    {
+     "w": "school",
+     "t0": 1.52,
+     "t1": 1.84,
+     "key": "school"
+    },
+    {
+     "w": "ripple",
+     "t0": 1.92,
+     "t1": 2.24,
+     "key": "ripple"
+    },
+    {
+     "w": "tank",
+     "t0": 2.32,
+     "t1": 2.72,
+     "key": "tank"
+    },
+    {
+     "w": "you",
+     "t0": 2.96,
+     "t1": 3.04,
+     "key": "you"
+    },
+    {
+     "w": "can",
+     "t0": 3.12,
+     "t1": 3.2,
+     "key": "can"
+    },
+    {
+     "w": "watch",
+     "t0": 3.28,
+     "t1": 3.52,
+     "key": "watch"
+    },
+    {
+     "w": "water",
+     "t0": 3.6,
+     "t1": 3.92,
+     "key": "water"
+    },
+    {
+     "w": "waves",
+     "t0": 4.0,
+     "t1": 4.4,
+     "key": "waves"
+    },
+    {
+     "w": "bend",
+     "t0": 4.56,
+     "t1": 4.88,
+     "key": "bend"
+    },
+    {
+     "w": "around",
+     "t0": 5.04,
+     "t1": 5.2,
+     "key": "around"
+    },
+    {
+     "w": "an",
+     "t0": 5.28,
+     "t1": 5.36,
+     "key": "an"
+    },
+    {
+     "w": "obstacle",
+     "t0": 5.44,
+     "t1": 6.0,
+     "key": "obstacle"
+    },
+    {
+     "w": "and",
+     "t0": 6.08,
+     "t1": 6.24,
+     "key": "and"
+    },
+    {
+     "w": "overlap",
+     "t0": 6.4,
+     "t1": 6.88,
+     "key": "overlap"
+    },
+    {
+     "w": "behind",
+     "t0": 6.96,
+     "t1": 7.36,
+     "key": "behind"
+    },
+    {
+     "w": "it,",
+     "t0": 7.44,
+     "t1": 7.6,
+     "key": "it"
+    },
+    {
+     "w": "because",
+     "t0": 8.08,
+     "t1": 8.32,
+     "key": "because"
+    },
+    {
+     "w": "they",
+     "t0": 8.4,
+     "t1": 8.56,
+     "key": "they"
+    },
+    {
+     "w": "move",
+     "t0": 8.68,
+     "t1": 8.8,
+     "key": "move"
+    },
+    {
+     "w": "slowly",
+     "t0": 8.96,
+     "t1": 9.36,
+     "key": "slowly"
+    },
+    {
+     "w": "enough",
+     "t0": 9.44,
+     "t1": 9.76,
+     "key": "enough"
+    },
+    {
+     "w": "for",
+     "t0": 9.84,
+     "t1": 9.92,
+     "key": "for"
+    },
+    {
+     "w": "the",
+     "t0": 10.0,
+     "t1": 10.08,
+     "key": "the"
+    },
+    {
+     "w": "eye",
+     "t0": 10.16,
+     "t1": 10.4,
+     "key": "eye"
+    },
+    {
+     "w": "to",
+     "t0": 10.48,
+     "t1": 10.64,
+     "key": "to"
+    },
+    {
+     "w": "follow",
+     "t0": 10.88,
+     "t1": 11.12,
+     "key": "follow"
+    },
+    {
+     "w": "every",
+     "t0": 11.32,
+     "t1": 11.52,
+     "key": "every"
+    },
+    {
+     "w": "crest.",
+     "t0": 11.6,
+     "t1": 12.32,
+     "key": "crest"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "act": "open",
+   "start": 13.02,
+   "speech": [
+    13.02,
+    24.78
+   ],
+   "text": "Light is also a wave, but its electric field swings back and forth hundreds of trillions of times every second, which is far beyond the reach of any camera.",
+   "words": [
+    {
+     "w": "Light",
+     "t0": 13.02,
+     "t1": 13.42,
+     "key": "light"
+    },
+    {
+     "w": "is",
+     "t0": 13.58,
+     "t1": 13.82,
+     "key": "is"
+    },
+    {
+     "w": "also",
+     "t0": 13.9,
+     "t1": 14.22,
+     "key": "also"
+    },
+    {
+     "w": "a",
+     "t0": 14.3,
+     "t1": 14.38,
+     "key": "a"
+    },
+    {
+     "w": "wave,",
+     "t0": 14.46,
+     "t1": 15.26,
+     "key": "wave"
+    },
+    {
+     "w": "but",
+     "t0": 15.34,
+     "t1": 15.42,
+     "key": "but"
+    },
+    {
+     "w": "its",
+     "t0": 15.5,
+     "t1": 15.58,
+     "key": "its"
+    },
+    {
+     "w": "electric",
+     "t0": 15.82,
+     "t1": 16.06,
+     "key": "electric"
+    },
+    {
+     "w": "field",
+     "t0": 16.22,
+     "t1": 16.62,
+     "key": "field"
+    },
+    {
+     "w": "swings",
+     "t0": 16.7,
+     "t1": 17.1,
+     "key": "swings"
+    },
+    {
+     "w": "back",
+     "t0": 17.18,
+     "t1": 17.34,
+     "key": "back"
+    },
+    {
+     "w": "and",
+     "t0": 17.42,
+     "t1": 17.58,
+     "key": "and"
+    },
+    {
+     "w": "forth",
+     "t0": 17.66,
+     "t1": 18.14,
+     "key": "forth"
+    },
+    {
+     "w": "hundreds",
+     "t0": 18.18,
+     "t1": 18.62,
+     "key": "hundreds"
+    },
+    {
+     "w": "of",
+     "t0": 18.7,
+     "t1": 18.86,
+     "key": "of"
+    },
+    {
+     "w": "trillions",
+     "t0": 18.94,
+     "t1": 19.42,
+     "key": "trillions"
+    },
+    {
+     "w": "of",
+     "t0": 19.5,
+     "t1": 19.58,
+     "key": "of"
+    },
+    {
+     "w": "times",
+     "t0": 19.66,
+     "t1": 20.06,
+     "key": "times"
+    },
+    {
+     "w": "every",
+     "t0": 20.14,
+     "t1": 20.54,
+     "key": "every"
+    },
+    {
+     "w": "second,",
+     "t0": 20.62,
+     "t1": 21.62,
+     "key": "second"
+    },
+    {
+     "w": "which",
+     "t0": 21.66,
+     "t1": 21.74,
+     "key": "which"
+    },
+    {
+     "w": "is",
+     "t0": 21.82,
+     "t1": 21.98,
+     "key": "is"
+    },
+    {
+     "w": "far",
+     "t0": 22.06,
+     "t1": 22.3,
+     "key": "far"
+    },
+    {
+     "w": "beyond",
+     "t0": 22.34,
+     "t1": 22.62,
+     "key": "beyond"
+    },
+    {
+     "w": "the",
+     "t0": 22.66,
+     "t1": 22.7,
+     "key": "the"
+    },
+    {
+     "w": "reach",
+     "t0": 22.78,
+     "t1": 23.02,
+     "key": "reach"
+    },
+    {
+     "w": "of",
+     "t0": 23.14,
+     "t1": 23.26,
+     "key": "of"
+    },
+    {
+     "w": "any",
+     "t0": 23.34,
+     "t1": 23.58,
+     "key": "any"
+    },
+    {
+     "w": "camera.",
+     "t0": 24.14,
+     "t1": 24.78,
+     "key": "camera"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "act": "open",
+   "start": 25.48,
+   "speech": [
+    25.48,
+    38.04
+   ],
+   "text": "Each pixel therefore adds up energy over countless cycles and reports the average of the field squared, which throws away both its sign and the timing of its crests.",
+   "words": [
+    {
+     "w": "Each",
+     "t0": 25.48,
+     "t1": 25.72,
+     "key": "each"
+    },
+    {
+     "w": "pixel",
+     "t0": 25.88,
+     "t1": 26.36,
+     "key": "pixel"
+    },
+    {
+     "w": "therefore",
+     "t0": 26.44,
+     "t1": 27.16,
+     "key": "therefore"
+    },
+    {
+     "w": "adds",
+     "t0": 27.24,
+     "t1": 27.4,
+     "key": "adds"
+    },
+    {
+     "w": "up",
+     "t0": 27.48,
+     "t1": 27.64,
+     "key": "up"
+    },
+    {
+     "w": "energy",
+     "t0": 27.72,
+     "t1": 28.12,
+     "key": "energy"
+    },
+    {
+     "w": "over",
+     "t0": 28.28,
+     "t1": 28.52,
+     "key": "over"
+    },
+    {
+     "w": "countless",
+     "t0": 28.6,
+     "t1": 29.08,
+     "key": "countless"
+    },
+    {
+     "w": "cycles",
+     "t0": 29.16,
+     "t1": 30.12,
+     "key": "cycles"
+    },
+    {
+     "w": "and",
+     "t0": 30.2,
+     "t1": 30.28,
+     "key": "and"
+    },
+    {
+     "w": "reports",
+     "t0": 30.52,
+     "t1": 30.76,
+     "key": "reports"
+    },
+    {
+     "w": "the",
+     "t0": 30.84,
+     "t1": 31.0,
+     "key": "the"
+    },
+    {
+     "w": "average",
+     "t0": 31.08,
+     "t1": 31.48,
+     "key": "average"
+    },
+    {
+     "w": "of",
+     "t0": 31.52,
+     "t1": 31.56,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 31.64,
+     "t1": 31.8,
+     "key": "the"
+    },
+    {
+     "w": "field",
+     "t0": 32.0,
+     "t1": 32.2,
+     "key": "field"
+    },
+    {
+     "w": "squared,",
+     "t0": 32.28,
+     "t1": 33.28,
+     "key": "squared"
+    },
+    {
+     "w": "which",
+     "t0": 33.32,
+     "t1": 33.48,
+     "key": "which"
+    },
+    {
+     "w": "throws",
+     "t0": 33.56,
+     "t1": 33.8,
+     "key": "throws"
+    },
+    {
+     "w": "away",
+     "t0": 33.96,
+     "t1": 34.28,
+     "key": "away"
+    },
+    {
+     "w": "both",
+     "t0": 34.4,
+     "t1": 34.52,
+     "key": "both"
+    },
+    {
+     "w": "its",
+     "t0": 34.64,
+     "t1": 34.76,
+     "key": "its"
+    },
+    {
+     "w": "sign",
+     "t0": 34.84,
+     "t1": 35.48,
+     "key": "sign"
+    },
+    {
+     "w": "and",
+     "t0": 35.56,
+     "t1": 35.72,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 35.8,
+     "t1": 35.96,
+     "key": "the"
+    },
+    {
+     "w": "timing",
+     "t0": 36.16,
+     "t1": 36.36,
+     "key": "timing"
+    },
+    {
+     "w": "of",
+     "t0": 36.44,
+     "t1": 36.52,
+     "key": "of"
+    },
+    {
+     "w": "its",
+     "t0": 36.6,
+     "t1": 36.68,
+     "key": "its"
+    },
+    {
+     "w": "crests.",
+     "t0": 36.76,
+     "t1": 38.04,
+     "key": "crests"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "act": "open",
+   "start": 38.74,
+   "speech": [
+    38.74,
+    50.18
+   ],
+   "text": "Even simulations of microscopes usually end with that same squaring, so the way an image forms is something we normally calculate rather than watch.",
+   "words": [
+    {
+     "w": "Even",
+     "t0": 38.74,
+     "t1": 39.06,
+     "key": "even"
+    },
+    {
+     "w": "simulations",
+     "t0": 39.14,
+     "t1": 39.86,
+     "key": "simulations"
+    },
+    {
+     "w": "of",
+     "t0": 39.94,
+     "t1": 40.02,
+     "key": "of"
+    },
+    {
+     "w": "microscopes",
+     "t0": 40.1,
+     "t1": 41.06,
+     "key": "microscopes"
+    },
+    {
+     "w": "usually",
+     "t0": 41.22,
+     "t1": 41.62,
+     "key": "usually"
+    },
+    {
+     "w": "end",
+     "t0": 41.7,
+     "t1": 41.94,
+     "key": "end"
+    },
+    {
+     "w": "with",
+     "t0": 42.02,
+     "t1": 42.1,
+     "key": "with"
+    },
+    {
+     "w": "that",
+     "t0": 42.18,
+     "t1": 42.42,
+     "key": "that"
+    },
+    {
+     "w": "same",
+     "t0": 42.5,
+     "t1": 42.82,
+     "key": "same"
+    },
+    {
+     "w": "squaring,",
+     "t0": 42.9,
+     "t1": 44.1,
+     "key": "squaring"
+    },
+    {
+     "w": "so",
+     "t0": 44.18,
+     "t1": 44.5,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 44.58,
+     "t1": 44.66,
+     "key": "the"
+    },
+    {
+     "w": "way",
+     "t0": 44.74,
+     "t1": 44.82,
+     "key": "way"
+    },
+    {
+     "w": "an",
+     "t0": 44.9,
+     "t1": 45.06,
+     "key": "an"
+    },
+    {
+     "w": "image",
+     "t0": 45.22,
+     "t1": 45.38,
+     "key": "image"
+    },
+    {
+     "w": "forms",
+     "t0": 45.46,
+     "t1": 46.18,
+     "key": "forms"
+    },
+    {
+     "w": "is",
+     "t0": 46.26,
+     "t1": 46.34,
+     "key": "is"
+    },
+    {
+     "w": "something",
+     "t0": 46.42,
+     "t1": 46.74,
+     "key": "something"
+    },
+    {
+     "w": "we",
+     "t0": 46.82,
+     "t1": 46.98,
+     "key": "we"
+    },
+    {
+     "w": "normally",
+     "t0": 47.22,
+     "t1": 47.46,
+     "key": "normally"
+    },
+    {
+     "w": "calculate",
+     "t0": 47.54,
+     "t1": 48.42,
+     "key": "calculate"
+    },
+    {
+     "w": "rather",
+     "t0": 48.58,
+     "t1": 48.74,
+     "key": "rather"
+    },
+    {
+     "w": "than",
+     "t0": 48.86,
+     "t1": 48.98,
+     "key": "than"
+    },
+    {
+     "w": "watch.",
+     "t0": 49.54,
+     "t1": 50.18,
+     "key": "watch"
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "act": "open",
+   "start": 50.88,
+   "speech": [
+    50.88,
+    67.92
+   ],
+   "text": "Arjun Ashoka, Juhwan Lim, Akshay Rao and Dmitry Zimin, of the Cavendish Laboratory and ETH Z\u00fcrich, have built a microscope that records the field itself, an all-optical ripple tank in their own words.",
+   "words": [
+    {
+     "w": "Arjun",
+     "t0": 50.88,
+     "t1": 51.36,
+     "key": "arjun"
+    },
+    {
+     "w": "Ashoka,",
+     "t0": 51.44,
+     "t1": 52.32,
+     "key": "ashoka"
+    },
+    {
+     "w": "Joo-hwan",
+     "t0": 52.4,
+     "t1": 52.96,
+     "key": "joo-hwan"
+    },
+    {
+     "w": "Lim,",
+     "t0": 53.04,
+     "t1": 53.68,
+     "key": "lim"
+    },
+    {
+     "w": "Akshay",
+     "t0": 53.76,
+     "t1": 54.24,
+     "key": "akshay"
+    },
+    {
+     "w": "Rao",
+     "t0": 54.32,
+     "t1": 54.64,
+     "key": "rao"
+    },
+    {
+     "w": "and",
+     "t0": 54.88,
+     "t1": 54.96,
+     "key": "and"
+    },
+    {
+     "w": "Dmitry",
+     "t0": 55.04,
+     "t1": 55.6,
+     "key": "dmitry"
+    },
+    {
+     "w": "Zimin,",
+     "t0": 55.68,
+     "t1": 56.32,
+     "key": "zimin"
+    },
+    {
+     "w": "of",
+     "t0": 56.36,
+     "t1": 56.4,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 56.48,
+     "t1": 56.56,
+     "key": "the"
+    },
+    {
+     "w": "Cavendish",
+     "t0": 56.64,
+     "t1": 57.12,
+     "key": "cavendish"
+    },
+    {
+     "w": "Laboratory",
+     "t0": 57.28,
+     "t1": 58.0,
+     "key": "laboratory"
+    },
+    {
+     "w": "and",
+     "t0": 58.12,
+     "t1": 58.24,
+     "key": "and"
+    },
+    {
+     "w": "E.T.H.",
+     "t0": 58.32,
+     "t1": 58.88,
+     "key": "eth"
+    },
+    {
+     "w": "Zurich,",
+     "t0": 58.96,
+     "t1": 59.84,
+     "key": "zurich"
+    },
+    {
+     "w": "have",
+     "t0": 59.96,
+     "t1": 60.08,
+     "key": "have"
+    },
+    {
+     "w": "built",
+     "t0": 60.2,
+     "t1": 60.32,
+     "key": "built"
+    },
+    {
+     "w": "a",
+     "t0": 60.4,
+     "t1": 60.48,
+     "key": "a"
+    },
+    {
+     "w": "microscope",
+     "t0": 60.68,
+     "t1": 61.36,
+     "key": "microscope"
+    },
+    {
+     "w": "that",
+     "t0": 61.44,
+     "t1": 61.52,
+     "key": "that"
+    },
+    {
+     "w": "records",
+     "t0": 61.84,
+     "t1": 62.16,
+     "key": "records"
+    },
+    {
+     "w": "the",
+     "t0": 62.28,
+     "t1": 62.4,
+     "key": "the"
+    },
+    {
+     "w": "field",
+     "t0": 62.56,
+     "t1": 62.72,
+     "key": "field"
+    },
+    {
+     "w": "itself,",
+     "t0": 62.8,
+     "t1": 64.16,
+     "key": "itself"
+    },
+    {
+     "w": "an",
+     "t0": 64.24,
+     "t1": 64.32,
+     "key": "an"
+    },
+    {
+     "w": "all-optical",
+     "t0": 64.4,
+     "t1": 65.2,
+     "key": "all-optical"
+    },
+    {
+     "w": "ripple",
+     "t0": 65.28,
+     "t1": 65.6,
+     "key": "ripple"
+    },
+    {
+     "w": "tank",
+     "t0": 65.92,
+     "t1": 66.24,
+     "key": "tank"
+    },
+    {
+     "w": "in",
+     "t0": 66.32,
+     "t1": 66.4,
+     "key": "in"
+    },
+    {
+     "w": "their",
+     "t0": 66.48,
+     "t1": 66.56,
+     "key": "their"
+    },
+    {
+     "w": "own",
+     "t0": 66.64,
+     "t1": 66.8,
+     "key": "own"
+    },
+    {
+     "w": "words.",
+     "t0": 67.32,
+     "t1": 67.92,
+     "key": "words"
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "act": "method",
+   "start": 71.02,
+   "speech": [
+    71.02,
+    80.38
+   ],
+   "text": "A camera cannot tell a crest from a trough, because a negative field, once squared, is exactly as bright as a positive one.",
+   "words": [
+    {
+     "w": "A",
+     "t0": 71.02,
+     "t1": 71.18,
+     "key": "a"
+    },
+    {
+     "w": "camera",
+     "t0": 71.42,
+     "t1": 71.66,
+     "key": "camera"
+    },
+    {
+     "w": "cannot",
+     "t0": 71.82,
+     "t1": 72.14,
+     "key": "cannot"
+    },
+    {
+     "w": "tell",
+     "t0": 72.22,
+     "t1": 72.38,
+     "key": "tell"
+    },
+    {
+     "w": "a",
+     "t0": 72.42,
+     "t1": 72.46,
+     "key": "a"
+    },
+    {
+     "w": "crest",
+     "t0": 72.54,
+     "t1": 73.02,
+     "key": "crest"
+    },
+    {
+     "w": "from",
+     "t0": 73.1,
+     "t1": 73.18,
+     "key": "from"
+    },
+    {
+     "w": "a",
+     "t0": 73.26,
+     "t1": 73.34,
+     "key": "a"
+    },
+    {
+     "w": "trough,",
+     "t0": 73.42,
+     "t1": 74.18,
+     "key": "trough"
+    },
+    {
+     "w": "because",
+     "t0": 74.22,
+     "t1": 74.62,
+     "key": "because"
+    },
+    {
+     "w": "a",
+     "t0": 74.7,
+     "t1": 74.78,
+     "key": "a"
+    },
+    {
+     "w": "negative",
+     "t0": 75.02,
+     "t1": 75.26,
+     "key": "negative"
+    },
+    {
+     "w": "field,",
+     "t0": 75.34,
+     "t1": 75.94,
+     "key": "field"
+    },
+    {
+     "w": "once",
+     "t0": 75.98,
+     "t1": 76.22,
+     "key": "once"
+    },
+    {
+     "w": "squared,",
+     "t0": 76.3,
+     "t1": 77.14,
+     "key": "squared"
+    },
+    {
+     "w": "is",
+     "t0": 77.18,
+     "t1": 77.26,
+     "key": "is"
+    },
+    {
+     "w": "exactly",
+     "t0": 77.42,
+     "t1": 77.98,
+     "key": "exactly"
+    },
+    {
+     "w": "as",
+     "t0": 78.06,
+     "t1": 78.14,
+     "key": "as"
+    },
+    {
+     "w": "bright",
+     "t0": 78.22,
+     "t1": 78.54,
+     "key": "bright"
+    },
+    {
+     "w": "as",
+     "t0": 78.62,
+     "t1": 78.7,
+     "key": "as"
+    },
+    {
+     "w": "a",
+     "t0": 78.86,
+     "t1": 79.02,
+     "key": "a"
+    },
+    {
+     "w": "positive",
+     "t0": 79.18,
+     "t1": 79.34,
+     "key": "positive"
+    },
+    {
+     "w": "one.",
+     "t0": 79.42,
+     "t1": 80.38,
+     "key": "one"
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "act": "method",
+   "start": 81.08,
+   "speech": [
+    81.08,
+    94.68
+   ],
+   "text": "Adding a strong reference wave changes this, since the brightness then gains a cross term, twice the product of the two fields, so a crest now brightens the pixel and a trough darkens it.",
+   "words": [
+    {
+     "w": "Adding",
+     "t0": 81.08,
+     "t1": 81.4,
+     "key": "adding"
+    },
+    {
+     "w": "a",
+     "t0": 81.48,
+     "t1": 81.56,
+     "key": "a"
+    },
+    {
+     "w": "strong",
+     "t0": 81.64,
+     "t1": 82.04,
+     "key": "strong"
+    },
+    {
+     "w": "reference",
+     "t0": 82.28,
+     "t1": 82.52,
+     "key": "reference"
+    },
+    {
+     "w": "wave",
+     "t0": 82.6,
+     "t1": 83.0,
+     "key": "wave"
+    },
+    {
+     "w": "changes",
+     "t0": 83.24,
+     "t1": 83.48,
+     "key": "changes"
+    },
+    {
+     "w": "this,",
+     "t0": 83.56,
+     "t1": 84.24,
+     "key": "this"
+    },
+    {
+     "w": "since",
+     "t0": 84.28,
+     "t1": 84.52,
+     "key": "since"
+    },
+    {
+     "w": "the",
+     "t0": 84.6,
+     "t1": 84.68,
+     "key": "the"
+    },
+    {
+     "w": "brightness",
+     "t0": 84.96,
+     "t1": 85.24,
+     "key": "brightness"
+    },
+    {
+     "w": "then",
+     "t0": 85.32,
+     "t1": 85.56,
+     "key": "then"
+    },
+    {
+     "w": "gains",
+     "t0": 85.64,
+     "t1": 85.88,
+     "key": "gains"
+    },
+    {
+     "w": "a",
+     "t0": 85.96,
+     "t1": 86.04,
+     "key": "a"
+    },
+    {
+     "w": "cross",
+     "t0": 86.12,
+     "t1": 86.36,
+     "key": "cross"
+    },
+    {
+     "w": "term,",
+     "t0": 86.44,
+     "t1": 87.2,
+     "key": "term"
+    },
+    {
+     "w": "twice",
+     "t0": 87.24,
+     "t1": 87.56,
+     "key": "twice"
+    },
+    {
+     "w": "the",
+     "t0": 87.64,
+     "t1": 87.72,
+     "key": "the"
+    },
+    {
+     "w": "product",
+     "t0": 87.92,
+     "t1": 88.12,
+     "key": "product"
+    },
+    {
+     "w": "of",
+     "t0": 88.2,
+     "t1": 88.24,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 88.28,
+     "t1": 88.36,
+     "key": "the"
+    },
+    {
+     "w": "two",
+     "t0": 88.44,
+     "t1": 88.68,
+     "key": "two"
+    },
+    {
+     "w": "fields,",
+     "t0": 89.16,
+     "t1": 89.68,
+     "key": "fields"
+    },
+    {
+     "w": "so",
+     "t0": 89.72,
+     "t1": 89.8,
+     "key": "so"
+    },
+    {
+     "w": "a",
+     "t0": 89.96,
+     "t1": 90.0,
+     "key": "a"
+    },
+    {
+     "w": "crest",
+     "t0": 90.04,
+     "t1": 90.52,
+     "key": "crest"
+    },
+    {
+     "w": "now",
+     "t0": 90.68,
+     "t1": 90.92,
+     "key": "now"
+    },
+    {
+     "w": "brightens",
+     "t0": 91.08,
+     "t1": 91.4,
+     "key": "brightens"
+    },
+    {
+     "w": "the",
+     "t0": 91.48,
+     "t1": 91.56,
+     "key": "the"
+    },
+    {
+     "w": "pixel",
+     "t0": 91.64,
+     "t1": 92.28,
+     "key": "pixel"
+    },
+    {
+     "w": "and",
+     "t0": 92.36,
+     "t1": 92.44,
+     "key": "and"
+    },
+    {
+     "w": "a",
+     "t0": 92.6,
+     "t1": 92.64,
+     "key": "a"
+    },
+    {
+     "w": "trough",
+     "t0": 92.68,
+     "t1": 93.16,
+     "key": "trough"
+    },
+    {
+     "w": "darkens",
+     "t0": 93.24,
+     "t1": 93.64,
+     "key": "darkens"
+    },
+    {
+     "w": "it.",
+     "t0": 93.72,
+     "t1": 94.68,
+     "key": "it"
+    }
+   ]
+  },
+  {
+   "id": "B3",
+   "act": "method",
+   "start": 95.38,
+   "speech": [
+    95.38,
+    109.14
+   ],
+   "text": "Delaying the reference by a fraction of a cycle changes which part of the wave that term picks out, so frames taken at successive delays trace the oscillation of the field at every pixel.",
+   "words": [
+    {
+     "w": "Delaying",
+     "t0": 95.38,
+     "t1": 95.86,
+     "key": "delaying"
+    },
+    {
+     "w": "the",
+     "t0": 95.94,
+     "t1": 96.02,
+     "key": "the"
+    },
+    {
+     "w": "reference",
+     "t0": 96.1,
+     "t1": 96.66,
+     "key": "reference"
+    },
+    {
+     "w": "by",
+     "t0": 96.74,
+     "t1": 96.82,
+     "key": "by"
+    },
+    {
+     "w": "a",
+     "t0": 96.98,
+     "t1": 97.06,
+     "key": "a"
+    },
+    {
+     "w": "fraction",
+     "t0": 97.14,
+     "t1": 97.54,
+     "key": "fraction"
+    },
+    {
+     "w": "of",
+     "t0": 97.58,
+     "t1": 97.62,
+     "key": "of"
+    },
+    {
+     "w": "a",
+     "t0": 97.7,
+     "t1": 97.78,
+     "key": "a"
+    },
+    {
+     "w": "cycle",
+     "t0": 97.86,
+     "t1": 98.66,
+     "key": "cycle"
+    },
+    {
+     "w": "changes",
+     "t0": 98.74,
+     "t1": 99.22,
+     "key": "changes"
+    },
+    {
+     "w": "which",
+     "t0": 99.3,
+     "t1": 99.54,
+     "key": "which"
+    },
+    {
+     "w": "part",
+     "t0": 99.62,
+     "t1": 99.86,
+     "key": "part"
+    },
+    {
+     "w": "of",
+     "t0": 99.9,
+     "t1": 99.94,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 100.02,
+     "t1": 100.1,
+     "key": "the"
+    },
+    {
+     "w": "wave",
+     "t0": 100.18,
+     "t1": 100.5,
+     "key": "wave"
+    },
+    {
+     "w": "that",
+     "t0": 100.58,
+     "t1": 100.82,
+     "key": "that"
+    },
+    {
+     "w": "term",
+     "t0": 100.98,
+     "t1": 101.14,
+     "key": "term"
+    },
+    {
+     "w": "picks",
+     "t0": 101.18,
+     "t1": 101.38,
+     "key": "picks"
+    },
+    {
+     "w": "out,",
+     "t0": 101.54,
+     "t1": 102.38,
+     "key": "out"
+    },
+    {
+     "w": "so",
+     "t0": 102.42,
+     "t1": 102.82,
+     "key": "so"
+    },
+    {
+     "w": "frames",
+     "t0": 102.9,
+     "t1": 103.3,
+     "key": "frames"
+    },
+    {
+     "w": "taken",
+     "t0": 103.38,
+     "t1": 103.62,
+     "key": "taken"
+    },
+    {
+     "w": "at",
+     "t0": 103.7,
+     "t1": 103.86,
+     "key": "at"
+    },
+    {
+     "w": "successive",
+     "t0": 104.1,
+     "t1": 104.5,
+     "key": "successive"
+    },
+    {
+     "w": "delays",
+     "t0": 104.62,
+     "t1": 105.3,
+     "key": "delays"
+    },
+    {
+     "w": "trace",
+     "t0": 105.38,
+     "t1": 105.7,
+     "key": "trace"
+    },
+    {
+     "w": "the",
+     "t0": 105.78,
+     "t1": 105.94,
+     "key": "the"
+    },
+    {
+     "w": "oscillation",
+     "t0": 106.02,
+     "t1": 106.58,
+     "key": "oscillation"
+    },
+    {
+     "w": "of",
+     "t0": 106.62,
+     "t1": 106.66,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 106.74,
+     "t1": 106.9,
+     "key": "the"
+    },
+    {
+     "w": "field",
+     "t0": 107.14,
+     "t1": 107.38,
+     "key": "field"
+    },
+    {
+     "w": "at",
+     "t0": 107.5,
+     "t1": 107.62,
+     "key": "at"
+    },
+    {
+     "w": "every",
+     "t0": 107.7,
+     "t1": 108.02,
+     "key": "every"
+    },
+    {
+     "w": "pixel.",
+     "t0": 108.1,
+     "t1": 109.14,
+     "key": "pixel"
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "act": "method",
+   "start": 109.84,
+   "speech": [
+    109.84,
+    121.04
+   ],
+   "text": "In the experiment, the reference comes from a strong copy of the same laser pulse, which meets the image inside a crystal only a few micrometres thick.",
+   "words": [
+    {
+     "w": "In",
+     "t0": 109.84,
+     "t1": 110.0,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 110.04,
+     "t1": 110.08,
+     "key": "the"
+    },
+    {
+     "w": "experiment,",
+     "t0": 110.16,
+     "t1": 111.28,
+     "key": "experiment"
+    },
+    {
+     "w": "the",
+     "t0": 111.36,
+     "t1": 111.44,
+     "key": "the"
+    },
+    {
+     "w": "reference",
+     "t0": 111.72,
+     "t1": 112.0,
+     "key": "reference"
+    },
+    {
+     "w": "comes",
+     "t0": 112.16,
+     "t1": 112.32,
+     "key": "comes"
+    },
+    {
+     "w": "from",
+     "t0": 112.4,
+     "t1": 112.56,
+     "key": "from"
+    },
+    {
+     "w": "a",
+     "t0": 112.64,
+     "t1": 112.72,
+     "key": "a"
+    },
+    {
+     "w": "strong",
+     "t0": 112.8,
+     "t1": 113.2,
+     "key": "strong"
+    },
+    {
+     "w": "copy",
+     "t0": 113.44,
+     "t1": 113.68,
+     "key": "copy"
+    },
+    {
+     "w": "of",
+     "t0": 113.76,
+     "t1": 113.84,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 113.92,
+     "t1": 114.0,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 114.08,
+     "t1": 114.4,
+     "key": "same"
+    },
+    {
+     "w": "laser",
+     "t0": 114.48,
+     "t1": 114.8,
+     "key": "laser"
+    },
+    {
+     "w": "pulse,",
+     "t0": 114.88,
+     "t1": 115.76,
+     "key": "pulse"
+    },
+    {
+     "w": "which",
+     "t0": 115.84,
+     "t1": 115.92,
+     "key": "which"
+    },
+    {
+     "w": "meets",
+     "t0": 116.0,
+     "t1": 116.24,
+     "key": "meets"
+    },
+    {
+     "w": "the",
+     "t0": 116.32,
+     "t1": 116.4,
+     "key": "the"
+    },
+    {
+     "w": "image",
+     "t0": 116.48,
+     "t1": 116.8,
+     "key": "image"
+    },
+    {
+     "w": "inside",
+     "t0": 116.88,
+     "t1": 117.28,
+     "key": "inside"
+    },
+    {
+     "w": "a",
+     "t0": 117.36,
+     "t1": 117.44,
+     "key": "a"
+    },
+    {
+     "w": "crystal",
+     "t0": 117.52,
+     "t1": 118.24,
+     "key": "crystal"
+    },
+    {
+     "w": "only",
+     "t0": 118.4,
+     "t1": 118.56,
+     "key": "only"
+    },
+    {
+     "w": "a",
+     "t0": 118.8,
+     "t1": 118.907,
+     "key": "a"
+    },
+    {
+     "w": "few",
+     "t0": 119.013,
+     "t1": 119.12,
+     "key": "few"
+    },
+    {
+     "w": "micrometres",
+     "t0": 119.2,
+     "t1": 119.92,
+     "key": "micrometres"
+    },
+    {
+     "w": "thick.",
+     "t0": 120.0,
+     "t1": 121.04,
+     "key": "thick"
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "act": "method",
+   "start": 121.74,
+   "speech": [
+    121.74,
+    137.1
+   ],
+   "text": "Inside it, the strong pulse doubles its frequency into an even green glow, while the two copies together produce light of the same colour that carries the image, and these two waves interfere on the camera.",
+   "words": [
+    {
+     "w": "Inside",
+     "t0": 121.74,
+     "t1": 122.22,
+     "key": "inside"
+    },
+    {
+     "w": "it,",
+     "t0": 122.3,
+     "t1": 122.78,
+     "key": "it"
+    },
+    {
+     "w": "the",
+     "t0": 122.86,
+     "t1": 122.94,
+     "key": "the"
+    },
+    {
+     "w": "strong",
+     "t0": 123.14,
+     "t1": 123.34,
+     "key": "strong"
+    },
+    {
+     "w": "pulse",
+     "t0": 123.42,
+     "t1": 123.9,
+     "key": "pulse"
+    },
+    {
+     "w": "doubles",
+     "t0": 123.98,
+     "t1": 124.38,
+     "key": "doubles"
+    },
+    {
+     "w": "its",
+     "t0": 124.46,
+     "t1": 124.54,
+     "key": "its"
+    },
+    {
+     "w": "frequency",
+     "t0": 124.62,
+     "t1": 125.34,
+     "key": "frequency"
+    },
+    {
+     "w": "into",
+     "t0": 125.42,
+     "t1": 125.58,
+     "key": "into"
+    },
+    {
+     "w": "an",
+     "t0": 125.66,
+     "t1": 125.9,
+     "key": "an"
+    },
+    {
+     "w": "even",
+     "t0": 125.98,
+     "t1": 126.3,
+     "key": "even"
+    },
+    {
+     "w": "green",
+     "t0": 126.38,
+     "t1": 126.78,
+     "key": "green"
+    },
+    {
+     "w": "glow,",
+     "t0": 126.86,
+     "t1": 127.82,
+     "key": "glow"
+    },
+    {
+     "w": "while",
+     "t0": 127.9,
+     "t1": 128.06,
+     "key": "while"
+    },
+    {
+     "w": "the",
+     "t0": 128.14,
+     "t1": 128.22,
+     "key": "the"
+    },
+    {
+     "w": "two",
+     "t0": 128.3,
+     "t1": 128.46,
+     "key": "two"
+    },
+    {
+     "w": "copies",
+     "t0": 128.54,
+     "t1": 128.94,
+     "key": "copies"
+    },
+    {
+     "w": "together",
+     "t0": 129.02,
+     "t1": 129.74,
+     "key": "together"
+    },
+    {
+     "w": "produce",
+     "t0": 129.82,
+     "t1": 130.22,
+     "key": "produce"
+    },
+    {
+     "w": "light",
+     "t0": 130.3,
+     "t1": 130.54,
+     "key": "light"
+    },
+    {
+     "w": "of",
+     "t0": 130.62,
+     "t1": 130.7,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 130.82,
+     "t1": 130.94,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 131.1,
+     "t1": 131.26,
+     "key": "same"
+    },
+    {
+     "w": "colour",
+     "t0": 131.34,
+     "t1": 131.74,
+     "key": "colour"
+    },
+    {
+     "w": "that",
+     "t0": 131.82,
+     "t1": 131.98,
+     "key": "that"
+    },
+    {
+     "w": "carries",
+     "t0": 132.06,
+     "t1": 132.38,
+     "key": "carries"
+    },
+    {
+     "w": "the",
+     "t0": 132.46,
+     "t1": 132.54,
+     "key": "the"
+    },
+    {
+     "w": "image,",
+     "t0": 132.62,
+     "t1": 133.633,
+     "key": "image"
+    },
+    {
+     "w": "and",
+     "t0": 133.687,
+     "t1": 133.74,
+     "key": "and"
+    },
+    {
+     "w": "these",
+     "t0": 133.82,
+     "t1": 134.06,
+     "key": "these"
+    },
+    {
+     "w": "two",
+     "t0": 134.14,
+     "t1": 134.38,
+     "key": "two"
+    },
+    {
+     "w": "waves",
+     "t0": 134.66,
+     "t1": 134.94,
+     "key": "waves"
+    },
+    {
+     "w": "interfere",
+     "t0": 135.02,
+     "t1": 135.66,
+     "key": "interfere"
+    },
+    {
+     "w": "on",
+     "t0": 135.7,
+     "t1": 135.74,
+     "key": "on"
+    },
+    {
+     "w": "the",
+     "t0": 135.82,
+     "t1": 135.9,
+     "key": "the"
+    },
+    {
+     "w": "camera.",
+     "t0": 135.98,
+     "t1": 137.1,
+     "key": "camera"
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "act": "method",
+   "start": 137.8,
+   "speech": [
+    137.8,
+    150.68
+   ],
+   "text": "Both copies come from one pulse, so the random drift of the crests in an ordinary laser affects them equally and cancels, which means that no special stabilisation is needed.",
+   "words": [
+    {
+     "w": "Both",
+     "t0": 137.8,
+     "t1": 138.04,
+     "key": "both"
+    },
+    {
+     "w": "copies",
+     "t0": 138.2,
+     "t1": 138.68,
+     "key": "copies"
+    },
+    {
+     "w": "come",
+     "t0": 138.76,
+     "t1": 139.0,
+     "key": "come"
+    },
+    {
+     "w": "from",
+     "t0": 139.12,
+     "t1": 139.24,
+     "key": "from"
+    },
+    {
+     "w": "one",
+     "t0": 139.32,
+     "t1": 139.56,
+     "key": "one"
+    },
+    {
+     "w": "pulse,",
+     "t0": 139.64,
+     "t1": 140.56,
+     "key": "pulse"
+    },
+    {
+     "w": "so",
+     "t0": 140.6,
+     "t1": 140.68,
+     "key": "so"
+    },
+    {
+     "w": "the",
+     "t0": 140.76,
+     "t1": 140.84,
+     "key": "the"
+    },
+    {
+     "w": "random",
+     "t0": 140.92,
+     "t1": 141.32,
+     "key": "random"
+    },
+    {
+     "w": "drift",
+     "t0": 141.4,
+     "t1": 141.72,
+     "key": "drift"
+    },
+    {
+     "w": "of",
+     "t0": 141.76,
+     "t1": 141.8,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 141.88,
+     "t1": 141.96,
+     "key": "the"
+    },
+    {
+     "w": "crests",
+     "t0": 142.04,
+     "t1": 142.6,
+     "key": "crests"
+    },
+    {
+     "w": "in",
+     "t0": 142.64,
+     "t1": 142.68,
+     "key": "in"
+    },
+    {
+     "w": "an",
+     "t0": 142.76,
+     "t1": 142.92,
+     "key": "an"
+    },
+    {
+     "w": "ordinary",
+     "t0": 143.0,
+     "t1": 143.48,
+     "key": "ordinary"
+    },
+    {
+     "w": "laser",
+     "t0": 143.52,
+     "t1": 144.2,
+     "key": "laser"
+    },
+    {
+     "w": "affects",
+     "t0": 144.28,
+     "t1": 144.68,
+     "key": "affects"
+    },
+    {
+     "w": "them",
+     "t0": 144.8,
+     "t1": 144.92,
+     "key": "them"
+    },
+    {
+     "w": "equally",
+     "t0": 145.0,
+     "t1": 145.56,
+     "key": "equally"
+    },
+    {
+     "w": "and",
+     "t0": 145.64,
+     "t1": 145.8,
+     "key": "and"
+    },
+    {
+     "w": "cancels,",
+     "t0": 145.84,
+     "t1": 146.88,
+     "key": "cancels"
+    },
+    {
+     "w": "which",
+     "t0": 146.92,
+     "t1": 147.08,
+     "key": "which"
+    },
+    {
+     "w": "means",
+     "t0": 147.24,
+     "t1": 147.4,
+     "key": "means"
+    },
+    {
+     "w": "that",
+     "t0": 147.52,
+     "t1": 147.64,
+     "key": "that"
+    },
+    {
+     "w": "no",
+     "t0": 147.72,
+     "t1": 147.96,
+     "key": "no"
+    },
+    {
+     "w": "special",
+     "t0": 148.12,
+     "t1": 148.44,
+     "key": "special"
+    },
+    {
+     "w": "stabilisation",
+     "t0": 148.52,
+     "t1": 149.4,
+     "key": "stabilisation"
+    },
+    {
+     "w": "is",
+     "t0": 149.48,
+     "t1": 149.64,
+     "key": "is"
+    },
+    {
+     "w": "needed.",
+     "t0": 150.12,
+     "t1": 150.68,
+     "key": "needed"
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "act": "flake",
+   "start": 152.38,
+   "speech": [
+    152.38,
+    165.9
+   ],
+   "text": "Their test object is a thick flake of molybdenum ditelluride, a layered material that absorbs and bends light at this wavelength, so an ordinary image shows it only as a dark shape.",
+   "words": [
+    {
+     "w": "Their",
+     "t0": 152.38,
+     "t1": 152.62,
+     "key": "their"
+    },
+    {
+     "w": "test",
+     "t0": 152.7,
+     "t1": 152.94,
+     "key": "test"
+    },
+    {
+     "w": "object",
+     "t0": 153.02,
+     "t1": 153.5,
+     "key": "object"
+    },
+    {
+     "w": "is",
+     "t0": 153.66,
+     "t1": 153.74,
+     "key": "is"
+    },
+    {
+     "w": "a",
+     "t0": 153.82,
+     "t1": 153.98,
+     "key": "a"
+    },
+    {
+     "w": "thick",
+     "t0": 154.02,
+     "t1": 154.22,
+     "key": "thick"
+    },
+    {
+     "w": "flake",
+     "t0": 154.38,
+     "t1": 154.7,
+     "key": "flake"
+    },
+    {
+     "w": "of",
+     "t0": 154.86,
+     "t1": 154.94,
+     "key": "of"
+    },
+    {
+     "w": "molybdenum",
+     "t0": 155.02,
+     "t1": 155.66,
+     "key": "molybdenum"
+    },
+    {
+     "w": "ditelluride,",
+     "t0": 155.74,
+     "t1": 157.18,
+     "key": "ditelluride"
+    },
+    {
+     "w": "a",
+     "t0": 157.26,
+     "t1": 157.34,
+     "key": "a"
+    },
+    {
+     "w": "layered",
+     "t0": 157.42,
+     "t1": 157.74,
+     "key": "layered"
+    },
+    {
+     "w": "material",
+     "t0": 158.06,
+     "t1": 158.38,
+     "key": "material"
+    },
+    {
+     "w": "that",
+     "t0": 158.54,
+     "t1": 158.62,
+     "key": "that"
+    },
+    {
+     "w": "absorbs",
+     "t0": 158.78,
+     "t1": 159.34,
+     "key": "absorbs"
+    },
+    {
+     "w": "and",
+     "t0": 159.42,
+     "t1": 159.5,
+     "key": "and"
+    },
+    {
+     "w": "bends",
+     "t0": 159.66,
+     "t1": 160.06,
+     "key": "bends"
+    },
+    {
+     "w": "light",
+     "t0": 160.22,
+     "t1": 160.38,
+     "key": "light"
+    },
+    {
+     "w": "at",
+     "t0": 160.46,
+     "t1": 160.54,
+     "key": "at"
+    },
+    {
+     "w": "this",
+     "t0": 160.62,
+     "t1": 160.7,
+     "key": "this"
+    },
+    {
+     "w": "wavelength,",
+     "t0": 160.78,
+     "t1": 161.9,
+     "key": "wavelength"
+    },
+    {
+     "w": "so",
+     "t0": 161.98,
+     "t1": 162.22,
+     "key": "so"
+    },
+    {
+     "w": "an",
+     "t0": 162.38,
+     "t1": 162.54,
+     "key": "an"
+    },
+    {
+     "w": "ordinary",
+     "t0": 162.62,
+     "t1": 163.1,
+     "key": "ordinary"
+    },
+    {
+     "w": "image",
+     "t0": 163.3,
+     "t1": 163.5,
+     "key": "image"
+    },
+    {
+     "w": "shows",
+     "t0": 163.66,
+     "t1": 163.9,
+     "key": "shows"
+    },
+    {
+     "w": "it",
+     "t0": 163.98,
+     "t1": 164.14,
+     "key": "it"
+    },
+    {
+     "w": "only",
+     "t0": 164.22,
+     "t1": 164.54,
+     "key": "only"
+    },
+    {
+     "w": "as",
+     "t0": 164.62,
+     "t1": 164.7,
+     "key": "as"
+    },
+    {
+     "w": "a",
+     "t0": 164.78,
+     "t1": 164.86,
+     "key": "a"
+    },
+    {
+     "w": "dark",
+     "t0": 164.94,
+     "t1": 165.26,
+     "key": "dark"
+    },
+    {
+     "w": "shape.",
+     "t0": 165.34,
+     "t1": 165.9,
+     "key": "shape"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "act": "flake",
+   "start": 166.6,
+   "speech": [
+    166.6,
+    179.4
+   ],
+   "text": "Recorded as a field, the same flake becomes a moving pattern that swings from positive to negative within one cycle, weaker and later wherever the light has passed through it.",
+   "words": [
+    {
+     "w": "Recorded",
+     "t0": 166.6,
+     "t1": 167.16,
+     "key": "recorded"
+    },
+    {
+     "w": "as",
+     "t0": 167.24,
+     "t1": 167.32,
+     "key": "as"
+    },
+    {
+     "w": "a",
+     "t0": 167.4,
+     "t1": 167.56,
+     "key": "a"
+    },
+    {
+     "w": "field,",
+     "t0": 167.92,
+     "t1": 168.32,
+     "key": "field"
+    },
+    {
+     "w": "the",
+     "t0": 168.36,
+     "t1": 168.52,
+     "key": "the"
+    },
+    {
+     "w": "same",
+     "t0": 168.68,
+     "t1": 168.84,
+     "key": "same"
+    },
+    {
+     "w": "flake",
+     "t0": 168.92,
+     "t1": 169.24,
+     "key": "flake"
+    },
+    {
+     "w": "becomes",
+     "t0": 169.32,
+     "t1": 169.64,
+     "key": "becomes"
+    },
+    {
+     "w": "a",
+     "t0": 169.88,
+     "t1": 170.04,
+     "key": "a"
+    },
+    {
+     "w": "moving",
+     "t0": 170.2,
+     "t1": 170.36,
+     "key": "moving"
+    },
+    {
+     "w": "pattern",
+     "t0": 170.76,
+     "t1": 171.16,
+     "key": "pattern"
+    },
+    {
+     "w": "that",
+     "t0": 171.24,
+     "t1": 171.4,
+     "key": "that"
+    },
+    {
+     "w": "swings",
+     "t0": 171.48,
+     "t1": 171.88,
+     "key": "swings"
+    },
+    {
+     "w": "from",
+     "t0": 172.0,
+     "t1": 172.12,
+     "key": "from"
+    },
+    {
+     "w": "positive",
+     "t0": 172.2,
+     "t1": 172.76,
+     "key": "positive"
+    },
+    {
+     "w": "to",
+     "t0": 172.84,
+     "t1": 173.0,
+     "key": "to"
+    },
+    {
+     "w": "negative",
+     "t0": 173.28,
+     "t1": 173.56,
+     "key": "negative"
+    },
+    {
+     "w": "within",
+     "t0": 173.64,
+     "t1": 174.04,
+     "key": "within"
+    },
+    {
+     "w": "one",
+     "t0": 174.12,
+     "t1": 174.36,
+     "key": "one"
+    },
+    {
+     "w": "cycle,",
+     "t0": 174.84,
+     "t1": 175.347,
+     "key": "cycle"
+    },
+    {
+     "w": "weaker",
+     "t0": 175.373,
+     "t1": 175.8,
+     "key": "weaker"
+    },
+    {
+     "w": "and",
+     "t0": 175.88,
+     "t1": 176.04,
+     "key": "and"
+    },
+    {
+     "w": "later",
+     "t0": 176.12,
+     "t1": 176.76,
+     "key": "later"
+    },
+    {
+     "w": "wherever",
+     "t0": 176.84,
+     "t1": 177.16,
+     "key": "wherever"
+    },
+    {
+     "w": "the",
+     "t0": 177.24,
+     "t1": 177.32,
+     "key": "the"
+    },
+    {
+     "w": "light",
+     "t0": 177.48,
+     "t1": 177.64,
+     "key": "light"
+    },
+    {
+     "w": "has",
+     "t0": 177.72,
+     "t1": 177.88,
+     "key": "has"
+    },
+    {
+     "w": "passed",
+     "t0": 178.08,
+     "t1": 178.28,
+     "key": "passed"
+    },
+    {
+     "w": "through",
+     "t0": 178.4,
+     "t1": 178.52,
+     "key": "through"
+    },
+    {
+     "w": "it.",
+     "t0": 178.64,
+     "t1": 179.4,
+     "key": "it"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "act": "flake",
+   "start": 180.1,
+   "speech": [
+    180.1,
+    195.22
+   ],
+   "text": "Splitting each pixel's recording into frequencies also yields its phase, which tells when the crests arrived, and a map of that timing outlines the flake's edges far more sharply than the ordinary image does.",
+   "words": [
+    {
+     "w": "Splitting",
+     "t0": 180.1,
+     "t1": 180.66,
+     "key": "splitting"
+    },
+    {
+     "w": "each",
+     "t0": 180.78,
+     "t1": 180.9,
+     "key": "each"
+    },
+    {
+     "w": "pixel's",
+     "t0": 180.98,
+     "t1": 181.38,
+     "key": "pixel's"
+    },
+    {
+     "w": "recording",
+     "t0": 181.46,
+     "t1": 182.02,
+     "key": "recording"
+    },
+    {
+     "w": "into",
+     "t0": 182.1,
+     "t1": 182.34,
+     "key": "into"
+    },
+    {
+     "w": "frequencies",
+     "t0": 182.42,
+     "t1": 183.46,
+     "key": "frequencies"
+    },
+    {
+     "w": "also",
+     "t0": 183.54,
+     "t1": 183.94,
+     "key": "also"
+    },
+    {
+     "w": "yields",
+     "t0": 184.02,
+     "t1": 184.34,
+     "key": "yields"
+    },
+    {
+     "w": "its",
+     "t0": 184.46,
+     "t1": 184.58,
+     "key": "its"
+    },
+    {
+     "w": "phase,",
+     "t0": 184.66,
+     "t1": 185.58,
+     "key": "phase"
+    },
+    {
+     "w": "which",
+     "t0": 185.62,
+     "t1": 185.78,
+     "key": "which"
+    },
+    {
+     "w": "tells",
+     "t0": 185.86,
+     "t1": 186.18,
+     "key": "tells"
+    },
+    {
+     "w": "when",
+     "t0": 186.26,
+     "t1": 186.42,
+     "key": "when"
+    },
+    {
+     "w": "the",
+     "t0": 186.5,
+     "t1": 186.58,
+     "key": "the"
+    },
+    {
+     "w": "crests",
+     "t0": 186.7,
+     "t1": 187.06,
+     "key": "crests"
+    },
+    {
+     "w": "arrived,",
+     "t0": 187.14,
+     "t1": 188.207,
+     "key": "arrived"
+    },
+    {
+     "w": "and",
+     "t0": 188.233,
+     "t1": 188.26,
+     "key": "and"
+    },
+    {
+     "w": "a",
+     "t0": 188.42,
+     "t1": 188.46,
+     "key": "a"
+    },
+    {
+     "w": "map",
+     "t0": 188.5,
+     "t1": 188.74,
+     "key": "map"
+    },
+    {
+     "w": "of",
+     "t0": 188.78,
+     "t1": 188.82,
+     "key": "of"
+    },
+    {
+     "w": "that",
+     "t0": 188.9,
+     "t1": 189.06,
+     "key": "that"
+    },
+    {
+     "w": "timing",
+     "t0": 189.14,
+     "t1": 189.78,
+     "key": "timing"
+    },
+    {
+     "w": "outlines",
+     "t0": 189.86,
+     "t1": 190.42,
+     "key": "outlines"
+    },
+    {
+     "w": "the",
+     "t0": 190.5,
+     "t1": 190.58,
+     "key": "the"
+    },
+    {
+     "w": "flake's",
+     "t0": 190.7,
+     "t1": 190.98,
+     "key": "flake's"
+    },
+    {
+     "w": "edges",
+     "t0": 191.06,
+     "t1": 191.62,
+     "key": "edges"
+    },
+    {
+     "w": "far",
+     "t0": 191.7,
+     "t1": 191.86,
+     "key": "far"
+    },
+    {
+     "w": "more",
+     "t0": 191.94,
+     "t1": 192.18,
+     "key": "more"
+    },
+    {
+     "w": "sharply",
+     "t0": 192.26,
+     "t1": 192.9,
+     "key": "sharply"
+    },
+    {
+     "w": "than",
+     "t0": 192.98,
+     "t1": 193.06,
+     "key": "than"
+    },
+    {
+     "w": "the",
+     "t0": 193.14,
+     "t1": 193.22,
+     "key": "the"
+    },
+    {
+     "w": "ordinary",
+     "t0": 193.3,
+     "t1": 193.78,
+     "key": "ordinary"
+    },
+    {
+     "w": "image",
+     "t0": 193.86,
+     "t1": 194.1,
+     "key": "image"
+    },
+    {
+     "w": "does.",
+     "t0": 194.18,
+     "t1": 195.22,
+     "key": "does"
+    }
+   ]
+  },
+  {
+   "id": "D1",
+   "act": "ripples",
+   "start": 196.92,
+   "speech": [
+    196.92,
+    208.28
+   ],
+   "text": "Filtering out the slowly varying part of each frame, which is mostly light that went straight through, leaves only the waves scattered sideways by the boundary of the flake.",
+   "words": [
+    {
+     "w": "Filtering",
+     "t0": 196.92,
+     "t1": 197.4,
+     "key": "filtering"
+    },
+    {
+     "w": "out",
+     "t0": 197.48,
+     "t1": 197.72,
+     "key": "out"
+    },
+    {
+     "w": "the",
+     "t0": 197.8,
+     "t1": 197.88,
+     "key": "the"
+    },
+    {
+     "w": "slowly",
+     "t0": 197.96,
+     "t1": 198.44,
+     "key": "slowly"
+    },
+    {
+     "w": "varying",
+     "t0": 198.52,
+     "t1": 199.0,
+     "key": "varying"
+    },
+    {
+     "w": "part",
+     "t0": 199.08,
+     "t1": 199.32,
+     "key": "part"
+    },
+    {
+     "w": "of",
+     "t0": 199.4,
+     "t1": 199.48,
+     "key": "of"
+    },
+    {
+     "w": "each",
+     "t0": 199.6,
+     "t1": 199.72,
+     "key": "each"
+    },
+    {
+     "w": "frame,",
+     "t0": 199.8,
+     "t1": 200.573,
+     "key": "frame"
+    },
+    {
+     "w": "which",
+     "t0": 200.627,
+     "t1": 200.68,
+     "key": "which"
+    },
+    {
+     "w": "is",
+     "t0": 200.76,
+     "t1": 200.92,
+     "key": "is"
+    },
+    {
+     "w": "mostly",
+     "t0": 201.12,
+     "t1": 201.32,
+     "key": "mostly"
+    },
+    {
+     "w": "light",
+     "t0": 201.4,
+     "t1": 201.72,
+     "key": "light"
+    },
+    {
+     "w": "that",
+     "t0": 201.8,
+     "t1": 201.88,
+     "key": "that"
+    },
+    {
+     "w": "went",
+     "t0": 202.0,
+     "t1": 202.12,
+     "key": "went"
+    },
+    {
+     "w": "straight",
+     "t0": 202.2,
+     "t1": 202.52,
+     "key": "straight"
+    },
+    {
+     "w": "through,",
+     "t0": 202.96,
+     "t1": 203.48,
+     "key": "through"
+    },
+    {
+     "w": "leaves",
+     "t0": 203.56,
+     "t1": 203.88,
+     "key": "leaves"
+    },
+    {
+     "w": "only",
+     "t0": 203.96,
+     "t1": 204.28,
+     "key": "only"
+    },
+    {
+     "w": "the",
+     "t0": 204.36,
+     "t1": 204.44,
+     "key": "the"
+    },
+    {
+     "w": "waves",
+     "t0": 204.68,
+     "t1": 204.92,
+     "key": "waves"
+    },
+    {
+     "w": "scattered",
+     "t0": 205.0,
+     "t1": 205.4,
+     "key": "scattered"
+    },
+    {
+     "w": "sideways",
+     "t0": 205.48,
+     "t1": 206.2,
+     "key": "sideways"
+    },
+    {
+     "w": "by",
+     "t0": 206.28,
+     "t1": 206.36,
+     "key": "by"
+    },
+    {
+     "w": "the",
+     "t0": 206.44,
+     "t1": 206.52,
+     "key": "the"
+    },
+    {
+     "w": "boundary",
+     "t0": 206.72,
+     "t1": 206.92,
+     "key": "boundary"
+    },
+    {
+     "w": "of",
+     "t0": 207.0,
+     "t1": 207.08,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 207.16,
+     "t1": 207.24,
+     "key": "the"
+    },
+    {
+     "w": "flake.",
+     "t0": 207.72,
+     "t1": 208.28,
+     "key": "flake"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "act": "ripples",
+   "start": 208.98,
+   "speech": [
+    208.98,
+    220.1
+   ],
+   "text": "Ripples from different sides overlap into standing waves, whose crests turn into troughs half a cycle later while the pattern itself stays in place.",
+   "words": [
+    {
+     "w": "Ripples",
+     "t0": 208.98,
+     "t1": 209.46,
+     "key": "ripples"
+    },
+    {
+     "w": "from",
+     "t0": 209.54,
+     "t1": 209.7,
+     "key": "from"
+    },
+    {
+     "w": "different",
+     "t0": 209.78,
+     "t1": 210.18,
+     "key": "different"
+    },
+    {
+     "w": "sides",
+     "t0": 210.26,
+     "t1": 210.82,
+     "key": "sides"
+    },
+    {
+     "w": "overlap",
+     "t0": 210.9,
+     "t1": 211.46,
+     "key": "overlap"
+    },
+    {
+     "w": "into",
+     "t0": 211.54,
+     "t1": 211.86,
+     "key": "into"
+    },
+    {
+     "w": "standing",
+     "t0": 211.94,
+     "t1": 212.34,
+     "key": "standing"
+    },
+    {
+     "w": "waves,",
+     "t0": 212.42,
+     "t1": 213.18,
+     "key": "waves"
+    },
+    {
+     "w": "whose",
+     "t0": 213.22,
+     "t1": 213.46,
+     "key": "whose"
+    },
+    {
+     "w": "crests",
+     "t0": 213.58,
+     "t1": 214.1,
+     "key": "crests"
+    },
+    {
+     "w": "turn",
+     "t0": 214.18,
+     "t1": 214.34,
+     "key": "turn"
+    },
+    {
+     "w": "into",
+     "t0": 214.42,
+     "t1": 214.66,
+     "key": "into"
+    },
+    {
+     "w": "troughs",
+     "t0": 214.74,
+     "t1": 215.22,
+     "key": "troughs"
+    },
+    {
+     "w": "half",
+     "t0": 215.3,
+     "t1": 215.46,
+     "key": "half"
+    },
+    {
+     "w": "a",
+     "t0": 215.54,
+     "t1": 215.62,
+     "key": "a"
+    },
+    {
+     "w": "cycle",
+     "t0": 215.7,
+     "t1": 216.02,
+     "key": "cycle"
+    },
+    {
+     "w": "later",
+     "t0": 216.1,
+     "t1": 216.82,
+     "key": "later"
+    },
+    {
+     "w": "while",
+     "t0": 216.9,
+     "t1": 216.98,
+     "key": "while"
+    },
+    {
+     "w": "the",
+     "t0": 217.06,
+     "t1": 217.22,
+     "key": "the"
+    },
+    {
+     "w": "pattern",
+     "t0": 217.38,
+     "t1": 217.54,
+     "key": "pattern"
+    },
+    {
+     "w": "itself",
+     "t0": 217.66,
+     "t1": 218.26,
+     "key": "itself"
+    },
+    {
+     "w": "stays",
+     "t0": 218.42,
+     "t1": 218.66,
+     "key": "stays"
+    },
+    {
+     "w": "in",
+     "t0": 218.74,
+     "t1": 218.82,
+     "key": "in"
+    },
+    {
+     "w": "place.",
+     "t0": 218.9,
+     "t1": 220.1,
+     "key": "place"
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "act": "ripples",
+   "start": 220.8,
+   "speech": [
+    220.8,
+    233.76
+   ],
+   "text": "The recording also shows these fine ripples building up later than the main pulse, because the scattered light must first cross the flake before it can interfere, and a standard simulation agrees.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 220.8,
+     "t1": 220.84,
+     "key": "the"
+    },
+    {
+     "w": "recording",
+     "t0": 220.88,
+     "t1": 221.52,
+     "key": "recording"
+    },
+    {
+     "w": "also",
+     "t0": 221.6,
+     "t1": 222.0,
+     "key": "also"
+    },
+    {
+     "w": "shows",
+     "t0": 222.08,
+     "t1": 222.4,
+     "key": "shows"
+    },
+    {
+     "w": "these",
+     "t0": 222.48,
+     "t1": 222.72,
+     "key": "these"
+    },
+    {
+     "w": "fine",
+     "t0": 222.8,
+     "t1": 223.12,
+     "key": "fine"
+    },
+    {
+     "w": "ripples",
+     "t0": 223.2,
+     "t1": 223.76,
+     "key": "ripples"
+    },
+    {
+     "w": "building",
+     "t0": 223.92,
+     "t1": 224.08,
+     "key": "building"
+    },
+    {
+     "w": "up",
+     "t0": 224.16,
+     "t1": 224.32,
+     "key": "up"
+    },
+    {
+     "w": "later",
+     "t0": 224.4,
+     "t1": 224.72,
+     "key": "later"
+    },
+    {
+     "w": "than",
+     "t0": 224.8,
+     "t1": 224.96,
+     "key": "than"
+    },
+    {
+     "w": "the",
+     "t0": 225.04,
+     "t1": 225.12,
+     "key": "the"
+    },
+    {
+     "w": "main",
+     "t0": 225.28,
+     "t1": 225.44,
+     "key": "main"
+    },
+    {
+     "w": "pulse,",
+     "t0": 225.8,
+     "t1": 226.2,
+     "key": "pulse"
+    },
+    {
+     "w": "because",
+     "t0": 226.24,
+     "t1": 226.48,
+     "key": "because"
+    },
+    {
+     "w": "the",
+     "t0": 226.56,
+     "t1": 226.64,
+     "key": "the"
+    },
+    {
+     "w": "scattered",
+     "t0": 226.72,
+     "t1": 227.12,
+     "key": "scattered"
+    },
+    {
+     "w": "light",
+     "t0": 227.28,
+     "t1": 227.44,
+     "key": "light"
+    },
+    {
+     "w": "must",
+     "t0": 227.52,
+     "t1": 227.76,
+     "key": "must"
+    },
+    {
+     "w": "first",
+     "t0": 227.84,
+     "t1": 228.16,
+     "key": "first"
+    },
+    {
+     "w": "cross",
+     "t0": 228.24,
+     "t1": 228.48,
+     "key": "cross"
+    },
+    {
+     "w": "the",
+     "t0": 228.56,
+     "t1": 228.64,
+     "key": "the"
+    },
+    {
+     "w": "flake",
+     "t0": 228.72,
+     "t1": 229.2,
+     "key": "flake"
+    },
+    {
+     "w": "before",
+     "t0": 229.36,
+     "t1": 229.52,
+     "key": "before"
+    },
+    {
+     "w": "it",
+     "t0": 229.56,
+     "t1": 229.6,
+     "key": "it"
+    },
+    {
+     "w": "can",
+     "t0": 229.68,
+     "t1": 229.76,
+     "key": "can"
+    },
+    {
+     "w": "interfere,",
+     "t0": 229.84,
+     "t1": 230.987,
+     "key": "interfere"
+    },
+    {
+     "w": "and",
+     "t0": 231.013,
+     "t1": 231.04,
+     "key": "and"
+    },
+    {
+     "w": "a",
+     "t0": 231.2,
+     "t1": 231.24,
+     "key": "a"
+    },
+    {
+     "w": "standard",
+     "t0": 231.28,
+     "t1": 231.68,
+     "key": "standard"
+    },
+    {
+     "w": "simulation",
+     "t0": 231.76,
+     "t1": 232.4,
+     "key": "simulation"
+    },
+    {
+     "w": "agrees.",
+     "t0": 232.48,
+     "t1": 233.76,
+     "key": "agrees"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "act": "surprise",
+   "start": 235.46,
+   "speech": [
+    235.46,
+    246.34
+   ],
+   "text": "The surprise is the width of the pulse, which varies across the flake in the measurement but not in the simulation, where the refractive index is held fixed.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 235.46,
+     "t1": 235.62,
+     "key": "the"
+    },
+    {
+     "w": "surprise",
+     "t0": 235.74,
+     "t1": 236.34,
+     "key": "surprise"
+    },
+    {
+     "w": "is",
+     "t0": 236.5,
+     "t1": 236.66,
+     "key": "is"
+    },
+    {
+     "w": "the",
+     "t0": 236.74,
+     "t1": 236.82,
+     "key": "the"
+    },
+    {
+     "w": "width",
+     "t0": 236.9,
+     "t1": 237.14,
+     "key": "width"
+    },
+    {
+     "w": "of",
+     "t0": 237.22,
+     "t1": 237.3,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 237.38,
+     "t1": 237.46,
+     "key": "the"
+    },
+    {
+     "w": "pulse,",
+     "t0": 237.54,
+     "t1": 238.26,
+     "key": "pulse"
+    },
+    {
+     "w": "which",
+     "t0": 238.34,
+     "t1": 238.58,
+     "key": "which"
+    },
+    {
+     "w": "varies",
+     "t0": 238.7,
+     "t1": 239.06,
+     "key": "varies"
+    },
+    {
+     "w": "across",
+     "t0": 239.18,
+     "t1": 239.46,
+     "key": "across"
+    },
+    {
+     "w": "the",
+     "t0": 239.54,
+     "t1": 239.7,
+     "key": "the"
+    },
+    {
+     "w": "flake",
+     "t0": 239.86,
+     "t1": 240.02,
+     "key": "flake"
+    },
+    {
+     "w": "in",
+     "t0": 240.06,
+     "t1": 240.1,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 240.18,
+     "t1": 240.26,
+     "key": "the"
+    },
+    {
+     "w": "measurement",
+     "t0": 240.7,
+     "t1": 241.14,
+     "key": "measurement"
+    },
+    {
+     "w": "but",
+     "t0": 241.26,
+     "t1": 241.38,
+     "key": "but"
+    },
+    {
+     "w": "not",
+     "t0": 241.46,
+     "t1": 241.78,
+     "key": "not"
+    },
+    {
+     "w": "in",
+     "t0": 241.82,
+     "t1": 241.86,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 241.94,
+     "t1": 242.02,
+     "key": "the"
+    },
+    {
+     "w": "simulation,",
+     "t0": 242.58,
+     "t1": 243.193,
+     "key": "simulation"
+    },
+    {
+     "w": "where",
+     "t0": 243.247,
+     "t1": 243.3,
+     "key": "where"
+    },
+    {
+     "w": "the",
+     "t0": 243.34,
+     "t1": 243.38,
+     "key": "the"
+    },
+    {
+     "w": "refractive",
+     "t0": 243.5,
+     "t1": 244.02,
+     "key": "refractive"
+    },
+    {
+     "w": "index",
+     "t0": 244.3,
+     "t1": 244.58,
+     "key": "index"
+    },
+    {
+     "w": "is",
+     "t0": 244.66,
+     "t1": 244.74,
+     "key": "is"
+    },
+    {
+     "w": "held",
+     "t0": 244.82,
+     "t1": 245.14,
+     "key": "held"
+    },
+    {
+     "w": "fixed.",
+     "t0": 245.22,
+     "t1": 246.34,
+     "key": "fixed"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "act": "surprise",
+   "start": 247.04,
+   "speech": [
+    247.04,
+    261.44
+   ],
+   "text": "Ordinary dispersion cannot account for that, because the flake is only micrometres in size and the pulse is spectrally narrow, which points instead to the way the material's electrons respond to the light.",
+   "words": [
+    {
+     "w": "Ordinary",
+     "t0": 247.04,
+     "t1": 247.52,
+     "key": "ordinary"
+    },
+    {
+     "w": "dispersion",
+     "t0": 247.6,
+     "t1": 248.4,
+     "key": "dispersion"
+    },
+    {
+     "w": "cannot",
+     "t0": 248.48,
+     "t1": 248.88,
+     "key": "cannot"
+    },
+    {
+     "w": "account",
+     "t0": 249.08,
+     "t1": 249.28,
+     "key": "account"
+    },
+    {
+     "w": "for",
+     "t0": 249.36,
+     "t1": 249.44,
+     "key": "for"
+    },
+    {
+     "w": "that,",
+     "t0": 249.52,
+     "t1": 250.16,
+     "key": "that"
+    },
+    {
+     "w": "because",
+     "t0": 250.28,
+     "t1": 250.4,
+     "key": "because"
+    },
+    {
+     "w": "the",
+     "t0": 250.48,
+     "t1": 250.64,
+     "key": "the"
+    },
+    {
+     "w": "flake",
+     "t0": 250.84,
+     "t1": 251.04,
+     "key": "flake"
+    },
+    {
+     "w": "is",
+     "t0": 251.12,
+     "t1": 251.2,
+     "key": "is"
+    },
+    {
+     "w": "only",
+     "t0": 251.28,
+     "t1": 251.6,
+     "key": "only"
+    },
+    {
+     "w": "micrometres",
+     "t0": 251.72,
+     "t1": 252.32,
+     "key": "micrometres"
+    },
+    {
+     "w": "in",
+     "t0": 252.4,
+     "t1": 252.56,
+     "key": "in"
+    },
+    {
+     "w": "size",
+     "t0": 252.64,
+     "t1": 253.36,
+     "key": "size"
+    },
+    {
+     "w": "and",
+     "t0": 253.44,
+     "t1": 253.52,
+     "key": "and"
+    },
+    {
+     "w": "the",
+     "t0": 253.6,
+     "t1": 253.68,
+     "key": "the"
+    },
+    {
+     "w": "pulse",
+     "t0": 253.76,
+     "t1": 254.16,
+     "key": "pulse"
+    },
+    {
+     "w": "is",
+     "t0": 254.24,
+     "t1": 254.4,
+     "key": "is"
+    },
+    {
+     "w": "spectrally",
+     "t0": 254.48,
+     "t1": 255.04,
+     "key": "spectrally"
+    },
+    {
+     "w": "narrow,",
+     "t0": 255.08,
+     "t1": 256.16,
+     "key": "narrow"
+    },
+    {
+     "w": "which",
+     "t0": 256.24,
+     "t1": 256.32,
+     "key": "which"
+    },
+    {
+     "w": "points",
+     "t0": 256.48,
+     "t1": 256.64,
+     "key": "points"
+    },
+    {
+     "w": "instead",
+     "t0": 257.08,
+     "t1": 257.52,
+     "key": "instead"
+    },
+    {
+     "w": "to",
+     "t0": 257.56,
+     "t1": 257.6,
+     "key": "to"
+    },
+    {
+     "w": "the",
+     "t0": 257.68,
+     "t1": 257.76,
+     "key": "the"
+    },
+    {
+     "w": "way",
+     "t0": 257.84,
+     "t1": 258.0,
+     "key": "way"
+    },
+    {
+     "w": "the",
+     "t0": 258.08,
+     "t1": 258.12,
+     "key": "the"
+    },
+    {
+     "w": "material's",
+     "t0": 258.16,
+     "t1": 258.8,
+     "key": "material's"
+    },
+    {
+     "w": "electrons",
+     "t0": 259.0,
+     "t1": 259.6,
+     "key": "electrons"
+    },
+    {
+     "w": "respond",
+     "t0": 259.88,
+     "t1": 260.16,
+     "key": "respond"
+    },
+    {
+     "w": "to",
+     "t0": 260.2,
+     "t1": 260.24,
+     "key": "to"
+    },
+    {
+     "w": "the",
+     "t0": 260.32,
+     "t1": 260.4,
+     "key": "the"
+    },
+    {
+     "w": "light.",
+     "t0": 260.48,
+     "t1": 261.44,
+     "key": "light"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "act": "surprise",
+   "start": 262.14,
+   "speech": [
+    262.14,
+    276.78
+   ],
+   "text": "The authors suggest that the standing waves drive a polarisation in the flake that takes time to fade, though their present signal-to-noise cannot yet show whether the pulse loses spectrum or gains a chirp.",
+   "words": [
+    {
+     "w": "The",
+     "t0": 262.14,
+     "t1": 262.22,
+     "key": "the"
+    },
+    {
+     "w": "authors",
+     "t0": 262.3,
+     "t1": 262.7,
+     "key": "authors"
+    },
+    {
+     "w": "suggest",
+     "t0": 263.02,
+     "t1": 263.34,
+     "key": "suggest"
+    },
+    {
+     "w": "that",
+     "t0": 263.42,
+     "t1": 263.5,
+     "key": "that"
+    },
+    {
+     "w": "the",
+     "t0": 263.58,
+     "t1": 263.66,
+     "key": "the"
+    },
+    {
+     "w": "standing",
+     "t0": 263.74,
+     "t1": 264.14,
+     "key": "standing"
+    },
+    {
+     "w": "waves",
+     "t0": 264.3,
+     "t1": 264.78,
+     "key": "waves"
+    },
+    {
+     "w": "drive",
+     "t0": 264.86,
+     "t1": 265.1,
+     "key": "drive"
+    },
+    {
+     "w": "a",
+     "t0": 265.18,
+     "t1": 265.26,
+     "key": "a"
+    },
+    {
+     "w": "polarisation",
+     "t0": 265.34,
+     "t1": 266.3,
+     "key": "polarisation"
+    },
+    {
+     "w": "in",
+     "t0": 266.34,
+     "t1": 266.38,
+     "key": "in"
+    },
+    {
+     "w": "the",
+     "t0": 266.46,
+     "t1": 266.54,
+     "key": "the"
+    },
+    {
+     "w": "flake",
+     "t0": 266.62,
+     "t1": 267.18,
+     "key": "flake"
+    },
+    {
+     "w": "that",
+     "t0": 267.26,
+     "t1": 267.34,
+     "key": "that"
+    },
+    {
+     "w": "takes",
+     "t0": 267.42,
+     "t1": 267.74,
+     "key": "takes"
+    },
+    {
+     "w": "time",
+     "t0": 267.82,
+     "t1": 268.14,
+     "key": "time"
+    },
+    {
+     "w": "to",
+     "t0": 268.22,
+     "t1": 268.38,
+     "key": "to"
+    },
+    {
+     "w": "fade,",
+     "t0": 268.46,
+     "t1": 269.473,
+     "key": "fade"
+    },
+    {
+     "w": "though",
+     "t0": 269.527,
+     "t1": 269.58,
+     "key": "though"
+    },
+    {
+     "w": "their",
+     "t0": 269.66,
+     "t1": 269.82,
+     "key": "their"
+    },
+    {
+     "w": "present",
+     "t0": 269.9,
+     "t1": 270.3,
+     "key": "present"
+    },
+    {
+     "w": "signal",
+     "t0": 270.38,
+     "t1": 270.7,
+     "key": "signal"
+    },
+    {
+     "w": "to",
+     "t0": 270.78,
+     "t1": 270.86,
+     "key": "to"
+    },
+    {
+     "w": "noise",
+     "t0": 270.94,
+     "t1": 271.5,
+     "key": "noise"
+    },
+    {
+     "w": "cannot",
+     "t0": 271.58,
+     "t1": 271.9,
+     "key": "cannot"
+    },
+    {
+     "w": "yet",
+     "t0": 272.02,
+     "t1": 272.14,
+     "key": "yet"
+    },
+    {
+     "w": "show",
+     "t0": 272.22,
+     "t1": 272.54,
+     "key": "show"
+    },
+    {
+     "w": "whether",
+     "t0": 272.66,
+     "t1": 272.78,
+     "key": "whether"
+    },
+    {
+     "w": "the",
+     "t0": 272.86,
+     "t1": 273.02,
+     "key": "the"
+    },
+    {
+     "w": "pulse",
+     "t0": 273.22,
+     "t1": 273.42,
+     "key": "pulse"
+    },
+    {
+     "w": "loses",
+     "t0": 273.5,
+     "t1": 273.9,
+     "key": "loses"
+    },
+    {
+     "w": "spectrum",
+     "t0": 273.98,
+     "t1": 274.7,
+     "key": "spectrum"
+    },
+    {
+     "w": "or",
+     "t0": 274.78,
+     "t1": 274.94,
+     "key": "or"
+    },
+    {
+     "w": "gains",
+     "t0": 275.02,
+     "t1": 275.34,
+     "key": "gains"
+    },
+    {
+     "w": "a",
+     "t0": 275.42,
+     "t1": 275.5,
+     "key": "a"
+    },
+    {
+     "w": "chirp.",
+     "t0": 275.58,
+     "t1": 276.78,
+     "key": "chirp"
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "act": "close",
+   "start": 278.48,
+   "speech": [
+    278.48,
+    290.4
+   ],
+   "text": "Rotating the crystal even selects which direction of oscillation is sampled, so two recordings combine into moving field lines that flow around the edge of the flake.",
+   "words": [
+    {
+     "w": "Rotating",
+     "t0": 278.48,
+     "t1": 279.04,
+     "key": "rotating"
+    },
+    {
+     "w": "the",
+     "t0": 279.12,
+     "t1": 279.2,
+     "key": "the"
+    },
+    {
+     "w": "crystal",
+     "t0": 279.28,
+     "t1": 279.84,
+     "key": "crystal"
+    },
+    {
+     "w": "even",
+     "t0": 279.92,
+     "t1": 280.24,
+     "key": "even"
+    },
+    {
+     "w": "selects",
+     "t0": 280.44,
+     "t1": 280.8,
+     "key": "selects"
+    },
+    {
+     "w": "which",
+     "t0": 280.88,
+     "t1": 281.12,
+     "key": "which"
+    },
+    {
+     "w": "direction",
+     "t0": 281.2,
+     "t1": 281.68,
+     "key": "direction"
+    },
+    {
+     "w": "of",
+     "t0": 281.72,
+     "t1": 281.76,
+     "key": "of"
+    },
+    {
+     "w": "oscillation",
+     "t0": 281.84,
+     "t1": 282.48,
+     "key": "oscillation"
+    },
+    {
+     "w": "is",
+     "t0": 282.56,
+     "t1": 282.64,
+     "key": "is"
+    },
+    {
+     "w": "sampled,",
+     "t0": 282.72,
+     "t1": 283.76,
+     "key": "sampled"
+    },
+    {
+     "w": "so",
+     "t0": 283.84,
+     "t1": 284.08,
+     "key": "so"
+    },
+    {
+     "w": "two",
+     "t0": 284.2,
+     "t1": 284.32,
+     "key": "two"
+    },
+    {
+     "w": "recordings",
+     "t0": 284.52,
+     "t1": 285.04,
+     "key": "recordings"
+    },
+    {
+     "w": "combine",
+     "t0": 285.12,
+     "t1": 285.68,
+     "key": "combine"
+    },
+    {
+     "w": "into",
+     "t0": 285.76,
+     "t1": 286.0,
+     "key": "into"
+    },
+    {
+     "w": "moving",
+     "t0": 286.08,
+     "t1": 286.48,
+     "key": "moving"
+    },
+    {
+     "w": "field",
+     "t0": 286.56,
+     "t1": 286.8,
+     "key": "field"
+    },
+    {
+     "w": "lines",
+     "t0": 286.88,
+     "t1": 287.52,
+     "key": "lines"
+    },
+    {
+     "w": "that",
+     "t0": 287.6,
+     "t1": 287.76,
+     "key": "that"
+    },
+    {
+     "w": "flow",
+     "t0": 287.84,
+     "t1": 288.08,
+     "key": "flow"
+    },
+    {
+     "w": "around",
+     "t0": 288.16,
+     "t1": 288.48,
+     "key": "around"
+    },
+    {
+     "w": "the",
+     "t0": 288.6,
+     "t1": 288.72,
+     "key": "the"
+    },
+    {
+     "w": "edge",
+     "t0": 288.8,
+     "t1": 288.96,
+     "key": "edge"
+    },
+    {
+     "w": "of",
+     "t0": 289.04,
+     "t1": 289.12,
+     "key": "of"
+    },
+    {
+     "w": "the",
+     "t0": 289.2,
+     "t1": 289.28,
+     "key": "the"
+    },
+    {
+     "w": "flake.",
+     "t0": 289.36,
+     "t1": 290.4,
+     "key": "flake"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "act": "close",
+   "start": 291.1,
+   "speech": [
+    291.1,
+    302.14
+   ],
+   "text": "By keeping the wave instead of its average, this ripple tank of light gives simulations a ground truth and opens a new way of looking at materials.",
+   "words": [
+    {
+     "w": "By",
+     "t0": 291.1,
+     "t1": 291.34,
+     "key": "by"
+    },
+    {
+     "w": "keeping",
+     "t0": 291.5,
+     "t1": 291.66,
+     "key": "keeping"
+    },
+    {
+     "w": "the",
+     "t0": 291.74,
+     "t1": 291.9,
+     "key": "the"
+    },
+    {
+     "w": "wave",
+     "t0": 292.14,
+     "t1": 292.38,
+     "key": "wave"
+    },
+    {
+     "w": "instead",
+     "t0": 292.54,
+     "t1": 292.94,
+     "key": "instead"
+    },
+    {
+     "w": "of",
+     "t0": 292.98,
+     "t1": 293.02,
+     "key": "of"
+    },
+    {
+     "w": "its",
+     "t0": 293.14,
+     "t1": 293.26,
+     "key": "its"
+    },
+    {
+     "w": "average,",
+     "t0": 293.34,
+     "t1": 294.3,
+     "key": "average"
+    },
+    {
+     "w": "this",
+     "t0": 294.38,
+     "t1": 294.62,
+     "key": "this"
+    },
+    {
+     "w": "ripple",
+     "t0": 294.7,
+     "t1": 295.02,
+     "key": "ripple"
+    },
+    {
+     "w": "tank",
+     "t0": 295.1,
+     "t1": 295.34,
+     "key": "tank"
+    },
+    {
+     "w": "of",
+     "t0": 295.42,
+     "t1": 295.5,
+     "key": "of"
+    },
+    {
+     "w": "light",
+     "t0": 295.58,
+     "t1": 295.98,
+     "key": "light"
+    },
+    {
+     "w": "gives",
+     "t0": 296.06,
+     "t1": 296.3,
+     "key": "gives"
+    },
+    {
+     "w": "simulations",
+     "t0": 296.42,
+     "t1": 297.1,
+     "key": "simulations"
+    },
+    {
+     "w": "a",
+     "t0": 297.18,
+     "t1": 297.34,
+     "key": "a"
+    },
+    {
+     "w": "ground",
+     "t0": 297.42,
+     "t1": 297.82,
+     "key": "ground"
+    },
+    {
+     "w": "truth",
+     "t0": 297.9,
+     "t1": 298.62,
+     "key": "truth"
+    },
+    {
+     "w": "and",
+     "t0": 298.7,
+     "t1": 298.78,
+     "key": "and"
+    },
+    {
+     "w": "opens",
+     "t0": 298.86,
+     "t1": 299.26,
+     "key": "opens"
+    },
+    {
+     "w": "a",
+     "t0": 299.38,
+     "t1": 299.5,
+     "key": "a"
+    },
+    {
+     "w": "new",
+     "t0": 299.62,
+     "t1": 299.74,
+     "key": "new"
+    },
+    {
+     "w": "way",
+     "t0": 299.82,
+     "t1": 300.14,
+     "key": "way"
+    },
+    {
+     "w": "of",
+     "t0": 300.22,
+     "t1": 300.38,
+     "key": "of"
+    },
+    {
+     "w": "looking",
+     "t0": 300.54,
+     "t1": 300.7,
+     "key": "looking"
+    },
+    {
+     "w": "at",
+     "t0": 300.78,
+     "t1": 300.86,
+     "key": "at"
+    },
+    {
+     "w": "materials.",
+     "t0": 301.46,
+     "t1": 302.14,
+     "key": "materials"
+    }
+   ]
+  }
+ ]
+}
