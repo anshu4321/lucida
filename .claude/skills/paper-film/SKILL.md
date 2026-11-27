@@ -22,9 +22,7 @@ and prints the exact next step. Use it when you start or resume a film; `--json`
 ```sh
 scripts/new_film.sh <slug> "<arXiv link | DOI link | journal page | local.pdf>"
 ```
-If the folder already exists because the user ran `./lucida new`, skip this: the paper is fetched, and `BRIEF.md` holds
-what they asked for (length, audience, notes). Pass it on to the paper-reader. This writes `films/<slug>/`, with the
-paper in `sources/`:
+This writes `films/<slug>/`, with the paper in `sources/`:
 - `paper.pdf`
 - `paper.tex`, the flattened LaTeX source, for arXiv papers
 - `paper.txt`
@@ -32,6 +30,9 @@ paper in `sources/`:
 - `meta.json`, with the licence verdict
 
 It also writes a draft timeline, so the demo acts render at once.
+
+If the folder already exists because the user ran `./lucida new`, skip the command: the paper is fetched, and
+`BRIEF.md` holds what they asked for (length, audience, notes). Pass the brief on to the paper-reader.
 - **Licence.** Read it in `meta.json`. It decides whether the paper's figures can be shown. For a non-commercial (NC)
   licence, ask the user before showing figures.
 - **Blocked downloads.** For paywalled or Cloudflare-blocked publishers, see the paper-data skill (download by hand, or

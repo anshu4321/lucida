@@ -3,7 +3,8 @@
 Source paper: Huiwen Zhang, Feng Ye, Chu Ma, *PE-EK-PINN: Physics Embedding with Evolving Kernel for Scalable
 Physics-Informed Neural Networks*, arXiv:2609.38023v1 (submitted 29 Sep 2026; cs.AI; ICLR 2027 submission template,
 17 pages). Department of Electrical & Computer Engineering, University of Wisconsin–Madison (emails @wisc.edu).
-Local copies: `sources/2609.38023v1.pdf`, `sources/paper.tex` (line numbers below refer to paper.tex).
+Local copies (after `tools/fetch_paper.py`): `sources/paper.pdf`, `sources/paper.tex`; line numbers below refer to
+paper.tex.
 
 Legend: **[paper]** stated in the paper · **[paper-extrap]** the paper's own extrapolation, not a run ·
 **[textbook]** standard physics/ML · **[ours]** computed for this film (toy or exact formula) · **[derived]** arithmetic on paper values.
@@ -96,7 +97,7 @@ Legend: **[paper]** stated in the paper · **[paper-extrap]** the paper's own ex
 
 ## Things the film must NOT say
 - Do not say PE-EK-PINN was 4× more accurate on the 256-dipole array: no direct 16×16 run exists. The "fourfold" error
-  reduction (tex 68) is only supported by the two-line cross (13.3 % → 3.34 %).
+  reduction (tex 68) is the two-line cross result (13.3 % → 3.34 %).
 - The 71 h and 17.9 h direct times are **extrapolations**; always label "estimated".
 - The open-shot field is the *exact analytical* field computed by us from F8/F11, not the network's prediction; label it.
 - Field images labelled "PE-EK-PINN" must come from the paper's figures (credited), never from our own computations.

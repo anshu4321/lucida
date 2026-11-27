@@ -138,7 +138,7 @@ def same_as_template(f, name):
 
 
 def stages(d):
-    """Each stage: (key, name, done, detail, how). `how` is the next action when the stage is the first one not done."""
+    """Each stage: (key, name, done, detail, how, cwd). `how` is the next action, to be run in `cwd`."""
     S = load(d / "script.json", {}); T = load(ROOT / "tiers.json", {}); R = load(d / "reading.json")
     tier = str(S.get("tier", 5)); budget = T.get("tiers", {}).get(tier, {})
     meta = load(d / "sources" / "meta.json")
@@ -152,34 +152,36 @@ def stages(d):
     rep = (d / "critic" / "report.md").read_text() if (d / "critic" / "report.md").exists() else ""
     verdict = "SHIP" if re.search(r"Verdict:\s*\**SHIP", rep) else ("FIX" if rep else "")
     lint = "python3 ../../.claude/skills/film-script/scripts/lint_script.py script.json --wpm 138"
+    rel = d.relative_to(ROOT) if d.is_relative_to(ROOT) else d
+    R_, F_ = ROOT, d   # where each next step runs: the repo root, or the film folder
     return [
-        ("fetch", "paper fetched", bool(meta),
-         (meta or {}).get("licence_verdict", ""),
-         "./lucida new <paper>   (or, in the film folder: .venv/bin/python -I tools/fetch_paper.py <link>)"),
+        ("fetch", "paper fetched", bool(meta), (meta or {}).get("licence_verdict", ""),
+         f".venv/bin/python -I tools/fetch_paper.py <arXiv link | DOI | PDF>", F_),
         ("read", "paper read, length chosen", bool(R),
          f"tier {R.get('tier')} min, {len(R.get('ladder', []))} rungs" if R else "",
-         f"Claude Code: /lucida {d.relative_to(ROOT) if d.is_relative_to(ROOT) else d}   ·   API: ./lucida read {d.name}"
-         "   ·   other agents: run .claude/agents/paper-reader.md on your strongest model"),
+         f"Claude Code: /lucida {rel}   ·   API: ./lucida read {d.name}   ·   other agents: run "
+         f".claude/agents/paper-reader.md on your strongest model, on {rel}/", R_),
         ("facts", "FACTS.md written", (d / "FACTS.md").exists() and not same_as_template(d / "FACTS.md", "FACTS.md"), "",
-         "write FACTS.md: every claim with its source line (film-script skill, §1)"),
-        ("script", "script written", bool(S.get("segments")) and S.get("segments") != load(TEMPLATE / "script.json", {}).get("segments"),
-         "",
-         f"write script.json, then: python3 tools/tiers.py script.json  ·  {lint}"),
+         "write FACTS.md: every claim with its source line (../../.claude/skills/film-script/SKILL.md, section 1)", F_),
+        ("script", "script written",
+         bool(S.get("segments")) and S.get("segments") != load(TEMPLATE / "script.json", {}).get("segments"), "",
+         f"write script.json, then: python3 tools/tiers.py script.json  ·  {lint}", F_),
         ("gates", "comprehension gate + referee", gates >= need_g and refs >= need_r,
          f"{gates}/{need_g} gate rounds, {refs}/{need_r} referee passes",
-         "run .claude/agents/first-viewer.md and referee.md as fresh agents; fix the script; repeat"),
+         f"run .claude/agents/first-viewer.md and .claude/agents/referee.md as fresh agents on {rel}/; fix the script; repeat",
+         R_),
         ("voice", "narration recorded", (d / "voice" / "narration.wav").exists() and tl.get("estimated") is False,
          f"{tl.get('duration', 0):.0f} s" if tl.get("estimated") is False else "",
-         ".venv/bin/python voice.py && .venv/bin/python asr_check.py"),
+         ".venv/bin/python voice.py && .venv/bin/python asr_check.py", F_),
         ("score", "score composed", (d / "audio" / "music.wav").exists(), "",
-         ".venv/bin/python make_music_plan.py && python3 ../../.claude/skills/film-music/scripts/compose.py music_plan.json"),
+         ".venv/bin/python make_music_plan.py && python3 ../../.claude/skills/film-music/scripts/compose.py music_plan.json", F_),
         ("storyboard", "storyboard with word times", (d / "STORYBOARD.md").exists(), "",
-         ".venv/bin/python tools/make_storyboard.py"),
+         ".venv/bin/python tools/make_storyboard.py", F_),
         ("acts", "acts rendered", bool(acts) and len(built) == len(acts), f"{len(built)}/{len(acts)}: {''.join(built) or '-'}",
-         f"one act-builder per act (.claude/agents/act-builder.md), then ./lucida render {d.name}"),
-        ("assemble", "film assembled", all(f.exists() for f in finals), "", "./assemble.sh"),
+         f"one act-builder per act (.claude/agents/act-builder.md), then: ./lucida render {d.name}", R_),
+        ("assemble", "film assembled", all(f.exists() for f in finals), "", "./assemble.sh", F_),
         ("qa", "critic verdict SHIP", verdict == "SHIP", verdict,
-         "film-critic skill: critic.py on the final file, sync reviewers, then fix and re-run until SHIP"),
+         "follow ../../.claude/skills/film-critic/SKILL.md (critic.py on the final file, then sync reviewers) until SHIP", F_),
     ]
 
 
@@ -189,7 +191,7 @@ def status(args):
         if len(films) != 1:
             say(bold("Your films") if films else "No films yet. Start one:  ./lucida new <arXiv link | DOI | PDF>")
             for p in films:
-                st = stages(p); done = sum(s[2] for s in st)
+                st = stages(p); done = sum(x[2] for x in st)
                 nxt = next((s[1] for s in st if not s[2]), "done")
                 say(f"  {p.name:28s} {done:2d}/{len(st)}  next: {nxt}")
             if films: say(dim("\n  ./lucida status <film> for the details"))
@@ -197,17 +199,19 @@ def status(args):
     d = film_dir(args.film); st = stages(d)
     nxt = next((s for s in st if not s[2]), None)
     if args.json:
-        print(json.dumps({"film": str(d), "stages": [{"key": k, "name": n, "done": ok, "detail": det} for k, n, ok, det, _ in st],
-                          "next": None if not nxt else {"stage": nxt[0], "do": nxt[4], "run_in": str(d)}}, indent=1))
+        print(json.dumps({"film": str(d), "stages": [{"key": k, "name": n, "done": ok, "detail": det} for k, n, ok, det, _, _ in st],
+                          "next": None if not nxt else {"stage": nxt[0], "do": nxt[4], "run_in": str(nxt[5])}}, indent=1))
         return
     S = load(d / "script.json", {}); title = S.get("title", "")
     where = d.relative_to(ROOT) if d.is_relative_to(ROOT) else d
     say(bold(title if title and title != "Working Title" else d.name) + dim(f"   {where}"))
-    for k, n, ok, det, _ in st:
+    for k, n, ok, det, _, _ in st:
         mark = OK if ok else (BAD if nxt and k == nxt[0] else TODO)
         say(f"  {mark} {n}" + (dim(f"   {det}") if det else ""))
     say()
-    if nxt: say(f"{bold('next')}: {nxt[4]}\n{dim('run it in ' + str(where))}")
+    if nxt:
+        cwd = nxt[5].relative_to(ROOT) if nxt[5].is_relative_to(ROOT) and nxt[5] != ROOT else ("the repo root" if nxt[5] == ROOT else nxt[5])
+        say(f"{bold('next')}: {nxt[4]}\n{dim(f'run it in {cwd}')}")
     else: say(f"{OK} finished: the films and the critic report are in {d}")
 
 

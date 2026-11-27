@@ -52,7 +52,8 @@ The budgets come from films we finished with this pipeline (narrator James, Elev
 | two other short films | 5:17 · 5:22 | 639 · 681 | 20 · 22 | 6 · 7 |
 | two mid-length films | 8:57 · 11:10 | 1,196 · 1,486 | 42 · 40 | 8 · 6 |
 | A Clock Made of Light (`examples/`) | 12:59 | 1,777 | 62 | 9 |
-| two long films | 13:40 · 16:28 | 1,846 · 2,134 | 66 · 70 | 12 · 10 |
+| a long film | 13:40 | 1,846 | 66 | 12 |
+| Learning Waves by Reuse (`examples/`) | 16:28 | 2,133 | 70 | 10 chapters (4 act files) |
 
 Across all of them, the narration averages about 130 words per minute of finished film, pauses and end card included.
 

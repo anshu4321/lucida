@@ -23,14 +23,14 @@ You are given a film folder (`films/<slug>/`). The paper has been fetched into `
 ## 1. Read everything
 1. **`BRIEF.md`, if it exists:** what the user asked for (a length, an audience, notes). A length given there is
    binding (see section 4).
-1. **`sources/meta.json`:** title, authors, date, licence and the licence verdict.
-2. **`sources/paper.tex`, when it exists.** It is the LaTeX source, flattened, and is your primary text: cite it as
+2. **`sources/meta.json`:** title, authors, date, licence and the licence verdict.
+3. **`sources/paper.tex`, when it exists.** It is the LaTeX source, flattened, and is your primary text: cite it as
    `tex L123` (line numbers). Otherwise use `sources/paper.txt` and cite it as `p4 ¶2` (page and paragraph).
-3. **Every page render in `sources/pages/`.** Look at each one with the Read tool: figures, captions, tables, and how
+4. **Every page render in `sources/pages/`.** Look at each one with the Read tool: figures, captions, tables, and how
    the equations are typeset. Note what each figure shows and whether it holds real data that could be re-plotted.
-4. **Appendices and supplements.** Results are often proved there, and caveats are often stated there and not in the
+5. **Appendices and supplements.** Results are often proved there, and caveats are often stated there and not in the
    abstract.
-5. **The paper's background and reception, when it helps:**
+6. **The paper's background and reception, when it helps:**
    - Search the web when a standard concept needs a well-known reference, or to check whether the result is a
      preprint, peer-reviewed, or already discussed by experts.
    - Prefer primary sources. Record what you looked up in `READING.md`.

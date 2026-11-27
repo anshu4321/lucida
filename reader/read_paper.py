@@ -66,6 +66,8 @@ def build_content(film, length):
         notes.append("paper.txt")
     if not parts: sys.exit(f"nothing to read in {src}: run scripts/new_film.sh <slug> <paper> first")
     brief = {"meta": meta, "tiers": json.loads((REPO / "tiers.json").read_text())}
+    if (Path(film) / "BRIEF.md").exists():   # written by ./lucida new: the user's length, audience and notes
+        brief["user_brief"] = (Path(film) / "BRIEF.md").read_text()
     ask = "Read the attached paper and plan the film, following your instructions."
     if length: ask += f" The user asked for a {length}-minute film: use tier {length} and fit the ladder to it."
     parts.append({"type": "text", "text": "<meta_and_tiers>\n" + json.dumps(brief, indent=1) + "\n</meta_and_tiers>\n\n" + ask})
